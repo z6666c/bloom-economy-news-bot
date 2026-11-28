@@ -1,269 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-denali-therapeutics-stock-with-overweight-rating-93CH-5024687",
-    "title": "Wells Fargo initiates Denali Therapeutics stock with overweight rating",
-    "tokens": [
-      "denali",
-      "fargo",
-      "initiates",
-      "overweight",
-      "rating",
-      "stock",
-      "therapeutics",
-      "wells"
-    ],
-    "ts": 1794566347.6490881
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/wells-fargo-initiates-alector-stock-with-overweight-on-alzheimers-drug-potential-93CH-5024685",
-    "title": "Wells Fargo initiates Alector stock with overweight on Alzheimer’s drug potential",
-    "tokens": [
-      "alector",
-      "alzheimer",
-      "drug",
-      "fargo",
-      "initiates",
-      "overweight",
-      "potential",
-      "stock",
-      "wells"
-    ],
-    "ts": 1794566360.59546
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/evercore-isi-cuts-floor--decor-stock-rating-on-weak-demand-outlook-93CH-5024686",
-    "title": "Evercore ISI cuts Floor & Decor stock rating on weak demand outlook",
-    "tokens": [
-      "cuts",
-      "decor",
-      "demand",
-      "evercore",
-      "floor",
-      "isi",
-      "outlook",
-      "rating",
-      "stock",
-      "weak"
-    ],
-    "ts": 1794566370.1301575
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/bofa-downgrades-alexandria-real-estate-stock-rating-on-earnings-concerns-93CH-5024684",
-    "title": "BofA downgrades Alexandria Real Estate stock rating on earnings concerns",
-    "tokens": [
-      "alexandria",
-      "bofa",
-      "concerns",
-      "downgrades",
-      "earnings",
-      "estate",
-      "rating",
-      "real",
-      "stock"
-    ],
-    "ts": 1794566379.4512846
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/loop-capital-upgrades-autodesk-stock-rating-on-improving-fundamentals-93CH-5024682",
-    "title": "Loop Capital upgrades Autodesk stock rating on improving fundamentals",
-    "tokens": [
-      "autodesk",
-      "capital",
-      "fundamentals",
-      "improving",
-      "loop",
-      "rating",
-      "stock",
-      "upgrades"
-    ],
-    "ts": 1794566390.082473
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/evercore-isi-cuts-tractor-supply-stock-rating-on-weak-discretionary-outlook-93CH-5024683",
-    "title": "Evercore ISI cuts Tractor Supply stock rating on weak discretionary outlook",
-    "tokens": [
-      "cuts",
-      "discretionary",
-      "evercore",
-      "isi",
-      "outlook",
-      "rating",
-      "stock",
-      "supply",
-      "tractor",
-      "weak"
-    ],
-    "ts": 1794566400.3873758
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/travel--leisure-co-director-michael-brown-sells-159-million-in-shares-93CH-5024681",
-    "title": "Travel + Leisure Co. director Michael Brown sells $1.59 million in shares",
-    "tokens": [
-      "brown",
-      "director",
-      "leisure",
-      "michael",
-      "million",
-      "sells",
-      "shares",
-      "travel"
-    ],
-    "ts": 1794566409.1089594
-  },
-  {
-    "id": "oilprice-news-46051",
-    "title": "Oil Prices Head for Second Weekly Loss Despite Fresh Middle East Attacks",
-    "tokens": [
-      "attacks",
-      "despite",
-      "east",
-      "fresh",
-      "head",
-      "loss",
-      "middle",
-      "oil",
-      "prices",
-      "second",
-      "weekly"
-    ],
-    "ts": 1794566419.7618032
-  },
-  {
-    "id": "61690de7-f644-403b-bc0e-4fce44691784",
-    "title": "Live news: Bitcoin drops below 200-week moving average as dollar strength pressures risk assets",
-    "tokens": [
-      "200",
-      "assets",
-      "average",
-      "below",
-      "bitcoin",
-      "dollar",
-      "drops",
-      "live",
-      "moving",
-      "news",
-      "pressures",
-      "risk",
-      "strength",
-      "week"
-    ],
-    "ts": 1794566429.5711982
-  },
-  {
-    "id": "cb103776-2460-4714-8cb0-2951b7ef7171",
-    "title": "Ethereum treasury firm BTCS sold ether at a loss to keep $64 million Aave loan healthy",
-    "tokens": [
-      "aave",
-      "btcs",
-      "ether",
-      "ethereum",
-      "firm",
-      "healthy",
-      "keep",
-      "loan",
-      "loss",
-      "million",
-      "sold",
-      "treasury"
-    ],
-    "ts": 1794566438.8881278
-  },
-  {
-    "id": "eb576322-5613-4459-95c3-da1fa9f02aba",
-    "title": "Bitcoin firm Nakamoto owes Kraken $165 million, more than its entire market value",
-    "tokens": [
-      "165",
-      "bitcoin",
-      "entire",
-      "firm",
-      "kraken",
-      "market",
-      "million",
-      "more",
-      "nakamoto",
-      "owes",
-      "value"
-    ],
-    "ts": 1794566447.628733
-  },
-  {
-    "id": "6ab5762b-8b51-49f0-9391-4dcadc0e1405",
-    "title": "Bitcoin ETFs are now down over $1.5 billion in net outflows for the year",
-    "tokens": [
-      "billion",
-      "bitcoin",
-      "etfs",
-      "net",
-      "now",
-      "outflows",
-      "year"
-    ],
-    "ts": 1794566458.4479618
-  },
-  {
-    "id": "04ca0fc4-3be9-43d8-9818-25fdaf0933fd",
-    "title": "SpaceX-Tesla merger talks put 30,000 bitcoin back in focus",
-    "tokens": [
-      "000",
-      "back",
-      "bitcoin",
-      "focus",
-      "merger",
-      "put",
-      "spacex",
-      "talks",
-      "tesla"
-    ],
-    "ts": 1794566467.9089973
-  },
-  {
-    "id": "a735ec2b-1a91-4af6-8fcb-73351b9e9b54",
-    "title": "Bitcoin dips below $70,000 as Dollar Index hits 19-month high",
-    "tokens": [
-      "000",
-      "below",
-      "bitcoin",
-      "dips",
-      "dollar",
-      "high",
-      "hits",
-      "index",
-      "month"
-    ],
-    "ts": 1794566477.9451547
-  },
-  {
-    "id": "https://cointelegraph.com/news/unocoin-withdrawals-halted-bitgo-wallet-transfer-probe",
-    "title": "Unocoin keeps deposits and withdrawals halted over suspect transfers",
-    "tokens": [
-      "deposits",
-      "halted",
-      "keeps",
-      "suspect",
-      "transfers",
-      "unocoin",
-      "withdrawals"
-    ],
-    "ts": 1794566487.9495602
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-returns-200-week-trend-line-analyst-sees-risk-57k-next",
-    "title": "Bitcoin returns to 200-week trend line as analyst sees risk of $57.7K next",
-    "tokens": [
-      "200",
-      "analyst",
-      "bitcoin",
-      "line",
-      "next",
-      "returns",
-      "risk",
-      "sees",
-      "trend",
-      "week"
-    ],
-    "ts": 1794566497.624605
-  },
-  {
     "id": "https://cointelegraph.com/news/doj-12b-north-korean-crypto-seizure-400m-facestealer-scheme",
     "title": "DOJ moves to seize $1.2B from Binance hack, disrupts FaceStealer scam",
     "tokens": [
@@ -23815,5 +23551,256 @@
       "years"
     ],
     "ts": 1795840916.4748185
+  },
+  {
+    "id": "WP-MKTW-0005368675",
+    "title": "These tech stocks may let you play defense without giving up on AI",
+    "tokens": [
+      "defense",
+      "giving",
+      "let",
+      "may",
+      "play",
+      "stocks",
+      "tech",
+      "these",
+      "without",
+      "you"
+    ],
+    "ts": 1795873126.1341727
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/where-does-last-weeks-selloff-stand-in-history-and-whats-driven-bigger-ones-5054320",
+    "title": "Where does last week’s selloff stand in history, and what’s driven bigger ones?",
+    "tokens": [
+      "bigger",
+      "does",
+      "driven",
+      "history",
+      "last",
+      "ones",
+      "selloff",
+      "stand",
+      "week",
+      "what",
+      "where"
+    ],
+    "ts": 1795873134.4625764
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+    "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
+    "tokens": [
+      "activity",
+      "argentina",
+      "bid",
+      "court",
+      "falklands",
+      "international",
+      "near",
+      "oil",
+      "rejected",
+      "stop"
+    ],
+    "ts": 1795873146.0349665
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
+    "title": "From bonds to gold: UBS outlines how to build resilient portfolios for 2027",
+    "tokens": [
+      "2027",
+      "bonds",
+      "build",
+      "gold",
+      "how",
+      "outlines",
+      "portfolios",
+      "resilient",
+      "ubs"
+    ],
+    "ts": 1795873155.6770337
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/157-our-aipicked-stocks-for-december-will-be-out-soon--now-for-60-off-5054307",
+    "title": "+157%: Our AI-picked stocks for December will be out SOON - Now for 60% off",
+    "tokens": [
+      "157",
+      "december",
+      "now",
+      "off",
+      "our",
+      "picked",
+      "soon",
+      "stocks"
+    ],
+    "ts": 1795873165.3132596
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/remitly-global-cfo-sells-541750-in-company-stock-93CH-5054305",
+    "title": "Remitly Global CFO sells $541,750 in company stock",
+    "tokens": [
+      "541",
+      "750",
+      "cfo",
+      "company",
+      "global",
+      "remitly",
+      "sells",
+      "stock"
+    ],
+    "ts": 1795873174.3553655
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
+    "title": "Bitcoin price falls below $60,000 as whales buy dip, ETF outflows mount",
+    "tokens": [
+      "000",
+      "below",
+      "bitcoin",
+      "buy",
+      "dip",
+      "etf",
+      "falls",
+      "mount",
+      "outflows",
+      "price",
+      "whales"
+    ],
+    "ts": 1795873186.603538
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/vericel-director-robert-zerbe-sells-264862-in-company-stock-93CH-5054297",
+    "title": "Vericel director Robert Zerbe sells $264,862 in company stock",
+    "tokens": [
+      "264",
+      "862",
+      "company",
+      "director",
+      "robert",
+      "sells",
+      "stock",
+      "vericel",
+      "zerbe"
+    ],
+    "ts": 1795873196.2176185
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/syra-health-director-buys-719-in-common-stock-93CH-5054296",
+    "title": "Syra Health director buys $719 in common stock",
+    "tokens": [
+      "719",
+      "buys",
+      "common",
+      "director",
+      "health",
+      "stock",
+      "syra"
+    ],
+    "ts": 1795873204.8042443
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/vericel-cfo-sells-151m-in-common-stock-93CH-5054293",
+    "title": "Vericel CFO sells $1.51M in common stock",
+    "tokens": [
+      "51m",
+      "cfo",
+      "common",
+      "sells",
+      "stock",
+      "vericel"
+    ],
+    "ts": 1795873214.1614337
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-spotted-bellring-brands-66-rally-early-93CH-5054287",
+    "title": "InvestingPro’s Fair Value spotted BellRing Brands’ 66% rally early",
+    "tokens": [
+      "bellring",
+      "brands",
+      "early",
+      "fair",
+      "investingpro",
+      "rally",
+      "spotted",
+      "value"
+    ],
+    "ts": 1795873223.929617
+  },
+  {
+    "id": "bd362d9a-d234-417a-8c4e-efe58404a3aa",
+    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+    "tokens": [
+      "asset",
+      "bear",
+      "bitcoin",
+      "btc",
+      "delivering",
+      "digital",
+      "market",
+      "questioning",
+      "value",
+      "veteran"
+    ],
+    "ts": 1795873234.5801718
+  },
+  {
+    "id": "31da3708-85ec-480e-b9ae-a9ecc33eecde",
+    "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+    "tokens": [
+      "crypto",
+      "linked",
+      "lows",
+      "plunges",
+      "record",
+      "token",
+      "trump",
+      "wlfi"
+    ],
+    "ts": 1795873244.2691994
+  },
+  {
+    "id": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
+    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+    "tokens": [
+      "calls",
+      "delisted",
+      "family",
+      "justin",
+      "linked",
+      "sun",
+      "token",
+      "trump",
+      "wlfi"
+    ],
+    "ts": 1795873253.5029762
+  },
+  {
+    "id": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation",
+    "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+    "tokens": [
+      "agrees",
+      "asean",
+      "cooperation",
+      "crypto",
+      "explore",
+      "initiative",
+      "payments"
+    ],
+    "ts": 1795873261.9398103
+  },
+  {
+    "id": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan",
+    "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+    "tokens": [
+      "approval",
+      "asia",
+      "bhutan",
+      "binance",
+      "hub",
+      "plans",
+      "preliminary",
+      "receives"
+    ],
+    "ts": 1795873271.115289
   }
 ]

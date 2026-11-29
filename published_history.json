@@ -1,208 +1,5 @@
 [
   {
-    "id": "oilprice-news-46055",
-    "title": "Iran Says Gas Tanker Hit Mine in Strait of Hormuz",
-    "tokens": [
-      "gas",
-      "hit",
-      "hormuz",
-      "iran",
-      "mine",
-      "strait",
-      "tanker"
-    ],
-    "ts": 1794593499.7849574
-  },
-  {
-    "id": "oilprice-article-46064",
-    "title": "Nvidia Spy Scandal Threatens the Gulf’s AI Ambitions",
-    "tokens": [
-      "ambitions",
-      "gulf",
-      "nvidia",
-      "scandal",
-      "spy",
-      "threatens"
-    ],
-    "ts": 1794593509.5921125
-  },
-  {
-    "id": "oilprice-article-46063",
-    "title": "Why Falling Oil Prices Won't Save America From Inflation",
-    "tokens": [
-      "america",
-      "falling",
-      "inflation",
-      "oil",
-      "prices",
-      "save",
-      "why",
-      "won"
-    ],
-    "ts": 1794593520.6465704
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press593.php",
-    "title": "EIA expects a mixed picture for winter fuel costs this year",
-    "tokens": [
-      "costs",
-      "eia",
-      "expects",
-      "fuel",
-      "mixed",
-      "picture",
-      "winter",
-      "year"
-    ],
-    "ts": 1794593534.2348344
-  },
-  {
-    "id": "269d6366-dcbe-42f9-8611-2eaa521795df",
-    "title": "U.S. Senate Banking Committee races toward hearing on new SEC nominations",
-    "tokens": [
-      "banking",
-      "committee",
-      "hearing",
-      "nominations",
-      "races",
-      "sec",
-      "senate",
-      "toward"
-    ],
-    "ts": 1794593554.1351428
-  },
-  {
-    "id": "ff22a9f4-376b-4060-837a-b40f77059535",
-    "title": "Bitcoin heads for sixth weekly loss as Anthropic’s blockbuster IPO looms",
-    "tokens": [
-      "anthropic",
-      "bitcoin",
-      "blockbuster",
-      "heads",
-      "ipo",
-      "looms",
-      "loss",
-      "sixth",
-      "weekly"
-    ],
-    "ts": 1794593564.7357895
-  },
-  {
-    "id": "dbe8d728-57ca-4b7e-94cb-c57266d8227f",
-    "title": "Kraken parent Payward says expansion outside crypto trading helps cushion revenue decline",
-    "tokens": [
-      "crypto",
-      "cushion",
-      "decline",
-      "expansion",
-      "helps",
-      "kraken",
-      "outside",
-      "parent",
-      "payward",
-      "revenue",
-      "trading"
-    ],
-    "ts": 1794593574.7307484
-  },
-  {
-    "id": "ded660e1-16b7-45d4-a83a-418485b241af",
-    "title": "Bitcoin's momentum gauge is turning red, could send prices back below $60,000",
-    "tokens": [
-      "000",
-      "back",
-      "below",
-      "bitcoin",
-      "could",
-      "gauge",
-      "momentum",
-      "prices",
-      "red",
-      "send",
-      "turning"
-    ],
-    "ts": 1794593584.9542563
-  },
-  {
-    "id": "68c59fc8-bd13-4367-9690-fc6fb642fdd3",
-    "title": "Bitcoin hits 12-week low as dollar rallies on interest-rate outlook, liquidations top $1.6 billion",
-    "tokens": [
-      "billion",
-      "bitcoin",
-      "dollar",
-      "hits",
-      "interest",
-      "liquidations",
-      "low",
-      "outlook",
-      "rallies",
-      "rate",
-      "top",
-      "week"
-    ],
-    "ts": 1794593597.6807766
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-below-70k-stocks-slip-cooler-us-ppi-print",
-    "title": "Bitcoin holds below $70K as stocks slip despite a cooler US PPI print",
-    "tokens": [
-      "70k",
-      "below",
-      "bitcoin",
-      "cooler",
-      "despite",
-      "holds",
-      "ppi",
-      "print",
-      "slip",
-      "stocks"
-    ],
-    "ts": 1794593606.367878
-  },
-  {
-    "id": "https://cointelegraph.com/news/arthur-hayes-coinbase-us-stock-perps-cftc",
-    "title": "Arthur Hayes ‘flattered’ as Coinbase backs US stock perps",
-    "tokens": [
-      "arthur",
-      "backs",
-      "coinbase",
-      "flattered",
-      "hayes",
-      "perps",
-      "stock"
-    ],
-    "ts": 1794593616.4192898
-  },
-  {
-    "id": "https://cointelegraph.com/markets/nakamoto-shares-fall-after-negative-q3-revenue",
-    "title": "Nakamoto shares fall 6% premarket after Q3 revenue turns negative",
-    "tokens": [
-      "fall",
-      "nakamoto",
-      "negative",
-      "premarket",
-      "revenue",
-      "shares",
-      "turns"
-    ],
-    "ts": 1794593630.9151049
-  },
-  {
-    "id": "https://cointelegraph.com/news/israel-police-arrest-five-5m-whatsapp-crypto-scheme",
-    "title": "Israeli police arrest five in $5M WhatsApp crypto trading probe",
-    "tokens": [
-      "arrest",
-      "crypto",
-      "five",
-      "israeli",
-      "police",
-      "probe",
-      "trading",
-      "whatsapp"
-    ],
-    "ts": 1794593642.5955088
-  },
-  {
     "id": "WP-MKTW-0005348972",
     "title": "FAA declares rare nationwide ground stop on flights, with more than 10,000 delayed so far",
     "tokens": [
@@ -23845,5 +23642,201 @@
       "quota"
     ],
     "ts": 1795919346.1377707
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
+    "title": "OPEC+ agrees in principle to keep oil quotas unchanged in Q1 2027 - Bloomberg",
+    "tokens": [
+      "2027",
+      "agrees",
+      "bloomberg",
+      "keep",
+      "oil",
+      "opec",
+      "principle",
+      "quotas",
+      "unchanged"
+    ],
+    "ts": 1795949549.750224
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/uk-netflix-amazon-viewers-could-face-bbc-license-fee-under-reforms--times-5054497",
+    "title": "UK Netflix, Amazon viewers could face BBC license fee under reforms - Times",
+    "tokens": [
+      "amazon",
+      "bbc",
+      "could",
+      "face",
+      "fee",
+      "license",
+      "netflix",
+      "reforms",
+      "times",
+      "under",
+      "viewers"
+    ],
+    "ts": 1795949561.30315
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5053603",
+    "title": "Street Calls of the Week",
+    "tokens": [
+      "calls",
+      "street",
+      "week"
+    ],
+    "ts": 1795949570.7431726
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/pakistan-deploys-troops-to-saudi-arabia-as-regional-security-concerns-mount-5054496",
+    "title": "Pakistan deploys troops to Saudi Arabia as regional security concerns mount",
+    "tokens": [
+      "arabia",
+      "concerns",
+      "deploys",
+      "mount",
+      "pakistan",
+      "regional",
+      "saudi",
+      "security",
+      "troops"
+    ],
+    "ts": 1795949579.903562
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
+    "title": "What’s the GDP impact of the UK-EU reset deal?",
+    "tokens": [
+      "deal",
+      "gdp",
+      "impact",
+      "reset",
+      "what"
+    ],
+    "ts": 1795949588.8976486
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492",
+    "title": "South Korea may double stock rescue fund to $15 billion amid market rout",
+    "tokens": [
+      "billion",
+      "double",
+      "fund",
+      "korea",
+      "market",
+      "may",
+      "rescue",
+      "rout",
+      "south",
+      "stock"
+    ],
+    "ts": 1795949598.1686583
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+    "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
+    "tokens": [
+      "59k",
+      "bitcoin",
+      "bottom",
+      "debate",
+      "fuel",
+      "hovers",
+      "investor",
+      "losses",
+      "near",
+      "price"
+    ],
+    "ts": 1795949606.2293484
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality-5054490",
+    "title": "Swiss vote on easing weapons exports in test of neutrality",
+    "tokens": [
+      "easing",
+      "exports",
+      "neutrality",
+      "swiss",
+      "test",
+      "vote",
+      "weapons"
+    ],
+    "ts": 1795949615.8359046
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489",
+    "title": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
+    "tokens": [
+      "billion",
+      "black",
+      "friday",
+      "jumps",
+      "online",
+      "record",
+      "spending"
+    ],
+    "ts": 1795949624.3609831
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/binance-adds-hong-kong-stock-trading-in-push-beyond-cryptocurrencies-5054487",
+    "title": "Binance adds Hong Kong stock trading in push beyond cryptocurrencies",
+    "tokens": [
+      "adds",
+      "beyond",
+      "binance",
+      "cryptocurrencies",
+      "hong",
+      "kong",
+      "push",
+      "stock",
+      "trading"
+    ],
+    "ts": 1795949633.0155098
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press593.php",
+    "title": "EIA expects a mixed picture for winter fuel costs this year",
+    "tokens": [
+      "costs",
+      "eia",
+      "expects",
+      "fuel",
+      "mixed",
+      "picture",
+      "winter",
+      "year"
+    ],
+    "ts": 1795949642.3289313
+  },
+  {
+    "id": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
+    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+    "tokens": [
+      "71m",
+      "bnb",
+      "chain",
+      "drains",
+      "exploit",
+      "ibs",
+      "money",
+      "pots",
+      "usdt"
+    ],
+    "ts": 1795949650.4631329
+  },
+  {
+    "id": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+    "tokens": [
+      "capacity",
+      "computing",
+      "google",
+      "interested",
+      "more",
+      "musk",
+      "renting",
+      "spacex"
+    ],
+    "ts": 1795949660.284543
   }
 ]

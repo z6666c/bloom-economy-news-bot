@@ -1,437 +1,5 @@
 [
   {
-    "id": "WP-MKTW-0005348972",
-    "title": "FAA declares rare nationwide ground stop on flights, with more than 10,000 delayed so far",
-    "tokens": [
-      "000",
-      "declares",
-      "delayed",
-      "faa",
-      "far",
-      "flights",
-      "ground",
-      "more",
-      "nationwide",
-      "rare",
-      "stop"
-    ],
-    "ts": 1794612819.400752
-  },
-  {
-    "id": "WP-MKTW-0005348885",
-    "title": "Global oil supplies are suddenly flowing. Why a crude glut won’t mean cheaper diesel.",
-    "tokens": [
-      "cheaper",
-      "crude",
-      "diesel",
-      "flowing",
-      "global",
-      "glut",
-      "mean",
-      "oil",
-      "suddenly",
-      "supplies",
-      "why",
-      "won"
-    ],
-    "ts": 1794612830.098559
-  },
-  {
-    "id": "WP-MKTW-0005347341",
-    "title": "Bitcoin is now below $69,000 and could fall even further if investors cash out to buy into the Anthropic IPO",
-    "tokens": [
-      "000",
-      "anthropic",
-      "below",
-      "bitcoin",
-      "buy",
-      "cash",
-      "could",
-      "even",
-      "fall",
-      "further",
-      "investors",
-      "ipo",
-      "now"
-    ],
-    "ts": 1794612841.6827283
-  },
-  {
-    "id": "WP-MKTW-0005348028",
-    "title": "AMD and other chip stocks slide as Wall Street rethinks the AI trade without Jensen Huang",
-    "tokens": [
-      "amd",
-      "chip",
-      "huang",
-      "jensen",
-      "other",
-      "rethinks",
-      "slide",
-      "stocks",
-      "street",
-      "trade",
-      "wall",
-      "without"
-    ],
-    "ts": 1794612852.3681257
-  },
-  {
-    "id": "WP-MKTW-0005339924",
-    "title": "The trillion-dollar mistake corporate America is making about retirement",
-    "tokens": [
-      "about",
-      "america",
-      "corporate",
-      "dollar",
-      "making",
-      "mistake",
-      "retirement",
-      "trillion"
-    ],
-    "ts": 1794612863.558656
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/apollo-global-management-issues-600-million-in-junior-subordinated-notes-93CH-5026739",
-    "title": "Apollo Global Management issues $600 million in junior subordinated notes",
-    "tokens": [
-      "600",
-      "apollo",
-      "global",
-      "issues",
-      "junior",
-      "management",
-      "million",
-      "notes",
-      "subordinated"
-    ],
-    "ts": 1794612874.511783
-  },
-  {
-    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-drops-below-70k-as-crypto-appetite-sours-5024070",
-    "title": "Bitcoin set for worst week since early June after more than 10% slide",
-    "tokens": [
-      "bitcoin",
-      "early",
-      "june",
-      "more",
-      "set",
-      "since",
-      "slide",
-      "week",
-      "worst"
-    ],
-    "ts": 1794612886.0028071
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/flux-power-receives-nasdaq-notice-over-equity-compliance-extends-loan-deadline-93CH-5026738",
-    "title": "Flux Power receives Nasdaq notice over equity compliance, extends loan deadline",
-    "tokens": [
-      "compliance",
-      "deadline",
-      "equity",
-      "extends",
-      "flux",
-      "loan",
-      "nasdaq",
-      "notice",
-      "power",
-      "receives"
-    ],
-    "ts": 1794612897.1978104
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-high-roller-technologies-posts-wider-q3-2026-loss-93CH-5026737",
-    "title": "Earnings call transcript: High Roller Technologies posts wider Q3 2026 loss",
-    "tokens": [
-      "2026",
-      "call",
-      "earnings",
-      "high",
-      "loss",
-      "posts",
-      "roller",
-      "technologies",
-      "transcript",
-      "wider"
-    ],
-    "ts": 1794612908.4327
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/david-kustoff-sells-warner-bros-discovery-stock-93CH-5026736",
-    "title": "David Kustoff sells Warner Bros. Discovery stock",
-    "tokens": [
-      "bros",
-      "david",
-      "discovery",
-      "kustoff",
-      "sells",
-      "stock",
-      "warner"
-    ],
-    "ts": 1794612919.8719127
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/trustbix-closes-227000-private-placement-financing-93CH-5026734",
-    "title": "TrustBIX closes $227,000 private placement financing",
-    "tokens": [
-      "000",
-      "227",
-      "closes",
-      "financing",
-      "placement",
-      "private",
-      "trustbix"
-    ],
-    "ts": 1794612930.969127
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/douglas-elliman-announces-executive-leadership-changes-and-new-appointments-93CH-5026733",
-    "title": "Douglas Elliman announces executive leadership changes and new appointments",
-    "tokens": [
-      "announces",
-      "appointments",
-      "changes",
-      "douglas",
-      "elliman",
-      "executive",
-      "leadership"
-    ],
-    "ts": 1794612942.901554
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/solus-alternative-asset-management-sells-298m-bristow-group-shares-93CH-5026731",
-    "title": "Solus Alternative Asset Management sells $2.98M Bristow Group shares",
-    "tokens": [
-      "98m",
-      "alternative",
-      "asset",
-      "bristow",
-      "group",
-      "management",
-      "sells",
-      "shares",
-      "solus"
-    ],
-    "ts": 1794612954.0685086
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/airwa-inc-announces-15-million-private-placement-of-common-stock-93CH-5026720",
-    "title": "AiRWA Inc. announces $1.5 million private placement of common stock",
-    "tokens": [
-      "airwa",
-      "announces",
-      "common",
-      "inc",
-      "million",
-      "placement",
-      "private",
-      "stock"
-    ],
-    "ts": 1794612966.2323503
-  },
-  {
-    "id": "oilprice-article-46065",
-    "title": "Iran Braces for a Budget Without Oil Revenue",
-    "tokens": [
-      "braces",
-      "budget",
-      "iran",
-      "oil",
-      "revenue",
-      "without"
-    ],
-    "ts": 1794612979.1947386
-  },
-  {
-    "id": "oilprice-article-46069",
-    "title": "Will the Senate's BAAJA Bill Let AI Giants Outmuscle Utilities?",
-    "tokens": [
-      "baaja",
-      "bill",
-      "giants",
-      "let",
-      "outmuscle",
-      "senate",
-      "utilities"
-    ],
-    "ts": 1794612992.019265
-  },
-  {
-    "id": "oilprice-news-46071",
-    "title": "Trump Extends Jones Act Waiver For Another 90 Days",
-    "tokens": [
-      "act",
-      "another",
-      "days",
-      "extends",
-      "jones",
-      "trump",
-      "waiver"
-    ],
-    "ts": 1794613003.2572532
-  },
-  {
-    "id": "oilprice-article-46056",
-    "title": "Beijing Turns to Soft Power as Washington Expands Central Asia Ties",
-    "tokens": [
-      "asia",
-      "beijing",
-      "central",
-      "expands",
-      "power",
-      "soft",
-      "ties",
-      "turns",
-      "washington"
-    ],
-    "ts": 1794613016.6925604
-  },
-  {
-    "id": "oilprice-article-46071",
-    "title": "U.S. Oil Rig Count Holds at 463 as Crude Output Hits Another Record",
-    "tokens": [
-      "463",
-      "another",
-      "count",
-      "crude",
-      "hits",
-      "holds",
-      "oil",
-      "output",
-      "record",
-      "rig"
-    ],
-    "ts": 1794613030.549874
-  },
-  {
-    "id": "oilprice-news-46069",
-    "title": "Iraq’s Oil Production Soars to 2019 High as Hormuz Flows Surge",
-    "tokens": [
-      "2019",
-      "flows",
-      "high",
-      "hormuz",
-      "iraq",
-      "oil",
-      "production",
-      "soars",
-      "surge"
-    ],
-    "ts": 1794613034.5594199
-  },
-  {
-    "id": "oilprice-news-46065",
-    "title": "India's Road Fuel Demand Won't Peak Until 2034",
-    "tokens": [
-      "2034",
-      "demand",
-      "fuel",
-      "india",
-      "peak",
-      "road",
-      "until",
-      "won"
-    ],
-    "ts": 1794613034.568991
-  },
-  {
-    "id": "22ee7c37-de83-49b3-bc27-2b545962ed14",
-    "title": "Bitcoin miners pay Paraguay $350 million a year, but AI is pushing them out",
-    "tokens": [
-      "350",
-      "bitcoin",
-      "million",
-      "miners",
-      "paraguay",
-      "pay",
-      "pushing",
-      "them",
-      "year"
-    ],
-    "ts": 1794613044.1929533
-  },
-  {
-    "id": "4094fb8c-dec2-47da-881f-6013fa8496f0",
-    "title": "Bitcoin plunges to $68,000 as Anthropic IPO frenzy adds to market jitters",
-    "tokens": [
-      "000",
-      "adds",
-      "anthropic",
-      "bitcoin",
-      "frenzy",
-      "ipo",
-      "jitters",
-      "market",
-      "plunges"
-    ],
-    "ts": 1794613056.6656115
-  },
-  {
-    "id": "https://cointelegraph.com/news/openai-ai-payments-chatgpt-wallet-visa-mastercard-amex",
-    "title": "OpenAI launches AI payments in ChatGPT with Visa, Mastercard and Amex",
-    "tokens": [
-      "amex",
-      "chatgpt",
-      "launches",
-      "mastercard",
-      "openai",
-      "payments",
-      "visa"
-    ],
-    "ts": 1794613068.984051
-  },
-  {
-    "id": "https://cointelegraph.com/news/adam-back-simpler-security-blockstream-bitcoin-custody-system",
-    "title": "Adam Back makes case for simpler security as Blockstream launches Bitcoin custody system",
-    "tokens": [
-      "adam",
-      "back",
-      "bitcoin",
-      "blockstream",
-      "case",
-      "custody",
-      "launches",
-      "makes",
-      "security",
-      "simpler",
-      "system"
-    ],
-    "ts": 1794613081.5759578
-  },
-  {
-    "id": "https://cointelegraph.com/news/kraken-parent-payward-gains-market-share-slower-trading-earnings",
-    "title": "Kraken parent Payward gains market share as slower trading weighs on earnings",
-    "tokens": [
-      "earnings",
-      "gains",
-      "kraken",
-      "market",
-      "parent",
-      "payward",
-      "share",
-      "slower",
-      "trading",
-      "weighs"
-    ],
-    "ts": 1794613094.4781861
-  },
-  {
-    "id": "https://cointelegraph.com/news/us-regulators-crypto-trust-charters-senate-scrutiny-grows",
-    "title": "US regulators move ahead on crypto trust charters as Senate scrutiny grows",
-    "tokens": [
-      "ahead",
-      "charters",
-      "crypto",
-      "grows",
-      "move",
-      "regulators",
-      "scrutiny",
-      "senate",
-      "trust"
-    ],
-    "ts": 1794613106.540819
-  },
-  {
     "id": "https://cointelegraph.com/news/metaplanet-swings-170m-loss-bitcoin-sale-earnings",
     "title": "Metaplanet swings to $170M loss as Bitcoin sale hits earnings",
     "tokens": [
@@ -23838,5 +23406,521 @@
       "spacex"
     ],
     "ts": 1795949660.284543
+  },
+  {
+    "id": "WP-MKTW-0005371647",
+    "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+    "tokens": [
+      "bottom",
+      "card",
+      "could",
+      "fed",
+      "forming",
+      "market",
+      "remains",
+      "stock",
+      "wild"
+    ],
+    "ts": 1795978828.8328514
+  },
+  {
+    "id": "WP-MKTW-0005370211",
+    "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+    "tokens": [
+      "check",
+      "coping",
+      "earnings",
+      "give",
+      "how",
+      "salesforce",
+      "software",
+      "status",
+      "stocks",
+      "turmoil"
+    ],
+    "ts": 1795978837.3776653
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+    "title": "Which strategies performed best and worst in Q3 2026?",
+    "tokens": [
+      "2026",
+      "best",
+      "performed",
+      "strategies",
+      "which",
+      "worst"
+    ],
+    "ts": 1795978846.9429314
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/viavi-solutions-officer-sells-429877-in-company-stock-93CH-5054609",
+    "title": "Viavi Solutions officer sells $429,877 in company stock",
+    "tokens": [
+      "429",
+      "877",
+      "company",
+      "officer",
+      "sells",
+      "solutions",
+      "stock",
+      "viavi"
+    ],
+    "ts": 1795978854.8681333
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/magnite-officer-katie-seitz-evans-sells-335928-in-company-stock-93CH-5054608",
+    "title": "Magnite officer Katie Seitz Evans sells $335,928 in company stock",
+    "tokens": [
+      "335",
+      "928",
+      "company",
+      "evans",
+      "katie",
+      "magnite",
+      "officer",
+      "seitz",
+      "sells",
+      "stock"
+    ],
+    "ts": 1795978863.2906604
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/jjill-cfo-mark-w-webb-sells-297298-in-company-stock-93CH-5054602",
+    "title": "J.Jill CFO Mark W. Webb sells $297,298 in company stock",
+    "tokens": [
+      "297",
+      "298",
+      "cfo",
+      "company",
+      "jill",
+      "mark",
+      "sells",
+      "stock",
+      "webb"
+    ],
+    "ts": 1795978871.5381248
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/dst-global-entities-sell-209-million-of-chime-financial-stock-93CH-5054598",
+    "title": "Dst Global entities sell $2.09 million of Chime Financial stock",
+    "tokens": [
+      "chime",
+      "dst",
+      "entities",
+      "financial",
+      "global",
+      "million",
+      "sell",
+      "stock"
+    ],
+    "ts": 1795978880.2173493
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/dst-global-entities-sell-21-million-in-chime-financial-stock-93CH-5054589",
+    "title": "DST Global entities sell $2.1 million in Chime Financial stock",
+    "tokens": [
+      "chime",
+      "dst",
+      "entities",
+      "financial",
+      "global",
+      "million",
+      "sell",
+      "stock"
+    ],
+    "ts": 1795978884.2323468
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/amalgamated-financial-10-owner-group-sells-38m-in-stock-93CH-5054588",
+    "title": "Amalgamated Financial 10% owner group sells $3.8M in stock",
+    "tokens": [
+      "amalgamated",
+      "financial",
+      "group",
+      "owner",
+      "sells",
+      "stock"
+    ],
+    "ts": 1795978888.6078713
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+    "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
+    "tokens": [
+      "2027",
+      "capacity",
+      "decisions",
+      "delays",
+      "iran",
+      "mid",
+      "opec",
+      "output",
+      "until",
+      "war",
+      "year"
+    ],
+    "ts": 1795978897.2893014
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/workers-united-group-sells-38m-in-amalgamated-financial-stock-93CH-5054582",
+    "title": "Workers United group sells $3.8M in Amalgamated Financial stock",
+    "tokens": [
+      "amalgamated",
+      "financial",
+      "group",
+      "sells",
+      "stock",
+      "united",
+      "workers"
+    ],
+    "ts": 1795978901.3040087
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/ensg-deadline-notice-rosen-a-leading-national-firm-encourages-the-ensign-group-inc.-investors-to-secure-counsel-before-important-december-7-deadline-in-securities-class-action-first-filed-by-the-firm-ensg-1036807037",
+    "title": "ENSG DEADLINE NOTICE: ROSEN, A LEADING NATIONAL FIRM, Encourages The Ensign Group, Inc. Investors to Secure Counsel Before Important December 7 Deadline in Securities Class Action First Filed by...",
+    "tokens": [
+      "action",
+      "before",
+      "class",
+      "counsel",
+      "deadline",
+      "december",
+      "encourages",
+      "ensg",
+      "ensign",
+      "filed",
+      "firm",
+      "first",
+      "group",
+      "important",
+      "inc",
+      "investors",
+      "leading",
+      "national",
+      "notice",
+      "rosen",
+      "secure",
+      "securities"
+    ],
+    "ts": 1795978901.9024663
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/carestream-health-receives-fda-510-k-clearance-for-fusion-mobile-rf-system-1036807035",
+    "title": "Carestream Health Receives FDA 510(k) Clearance for Fusion Mobile RF System",
+    "tokens": [
+      "510",
+      "carestream",
+      "clearance",
+      "fda",
+      "fusion",
+      "health",
+      "mobile",
+      "receives",
+      "system"
+    ],
+    "ts": 1795978906.3710635
+  },
+  {
+    "id": "https://www.businessinsider.com/trump-accounts-unclaimed-michael-dell-2026-11",
+    "title": "Michael Dell says over 90% of the Trump Accounts he funded are still unclaimed",
+    "tokens": [
+      "accounts",
+      "dell",
+      "funded",
+      "michael",
+      "still",
+      "trump",
+      "unclaimed"
+    ],
+    "ts": 1795978914.8533666
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-lennar-corporation-len-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036774887",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Lennar Corporation (LEN) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+    "tokens": [
+      "action",
+      "against",
+      "alert",
+      "announces",
+      "bronstein",
+      "class",
+      "contact",
+      "corporation",
+      "encouraged",
+      "firm",
+      "gewirtz",
+      "grossman",
+      "investors",
+      "len",
+      "lennar",
+      "llc",
+      "losses",
+      "shareholder",
+      "suffered",
+      "who"
+    ],
+    "ts": 1795978923.6537454
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-tenax-therapeutics-inc.-tenx-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036686052",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Tenax Therapeutics, Inc. (TENX) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+    "tokens": [
+      "action",
+      "against",
+      "alert",
+      "announces",
+      "bronstein",
+      "class",
+      "contact",
+      "encouraged",
+      "firm",
+      "gewirtz",
+      "grossman",
+      "inc",
+      "investors",
+      "llc",
+      "losses",
+      "shareholder",
+      "suffered",
+      "tenax",
+      "tenx",
+      "therapeutics",
+      "who"
+    ],
+    "ts": 1795978927.668571
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-everest-group-ltd.-eg-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036693006",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Everest Group, Ltd. (EG) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+    "tokens": [
+      "action",
+      "against",
+      "alert",
+      "announces",
+      "bronstein",
+      "class",
+      "contact",
+      "encouraged",
+      "everest",
+      "firm",
+      "gewirtz",
+      "grossman",
+      "group",
+      "investors",
+      "llc",
+      "losses",
+      "ltd",
+      "shareholder",
+      "suffered",
+      "who"
+    ],
+    "ts": 1795978927.683034
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-arbor-realty-trust-inc.-abr-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036756934",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Arbor Realty Trust, Inc. (ABR) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+    "tokens": [
+      "abr",
+      "action",
+      "against",
+      "alert",
+      "announces",
+      "arbor",
+      "bronstein",
+      "class",
+      "contact",
+      "encouraged",
+      "firm",
+      "gewirtz",
+      "grossman",
+      "inc",
+      "investors",
+      "llc",
+      "losses",
+      "realty",
+      "shareholder",
+      "suffered",
+      "trust",
+      "who"
+    ],
+    "ts": 1795978927.6973164
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-eyepoint-inc.-eypt-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036788537",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against EyePoint, Inc. (EYPT) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+    "tokens": [
+      "action",
+      "against",
+      "alert",
+      "announces",
+      "bronstein",
+      "class",
+      "contact",
+      "encouraged",
+      "eyepoint",
+      "eypt",
+      "firm",
+      "gewirtz",
+      "grossman",
+      "inc",
+      "investors",
+      "llc",
+      "losses",
+      "shareholder",
+      "suffered",
+      "who"
+    ],
+    "ts": 1795978927.7115095
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-gildan-activewear-inc.-gil-investors-who-suffered-losses-are-encouraged-to-contact-the-firm.-1036660320",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Gildan Activewear Inc. (GIL) - Investors Who Suffered Losses Are Encouraged to Contact the Firm.",
+    "tokens": [
+      "action",
+      "activewear",
+      "against",
+      "alert",
+      "announces",
+      "bronstein",
+      "class",
+      "contact",
+      "encouraged",
+      "firm",
+      "gewirtz",
+      "gil",
+      "gildan",
+      "grossman",
+      "inc",
+      "investors",
+      "llc",
+      "losses",
+      "shareholder",
+      "suffered",
+      "who"
+    ],
+    "ts": 1795978927.7257628
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-lululemon-athletica-inc.-lulu-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036715720",
+    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Lululemon Athletica Inc. (LULU) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+    "tokens": [
+      "action",
+      "against",
+      "alert",
+      "announces",
+      "athletica",
+      "bronstein",
+      "class",
+      "contact",
+      "encouraged",
+      "firm",
+      "gewirtz",
+      "grossman",
+      "inc",
+      "investors",
+      "llc",
+      "losses",
+      "lulu",
+      "lululemon",
+      "shareholder",
+      "suffered",
+      "who"
+    ],
+    "ts": 1795978927.7399893
+  },
+  {
+    "id": "oilprice-article-46196",
+    "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
+    "tokens": [
+      "cars",
+      "farms",
+      "flopping",
+      "german",
+      "gets",
+      "hydrogen",
+      "second",
+      "shot"
+    ],
+    "ts": 1795978933.4026008
+  },
+  {
+    "id": "oilprice-article-46192",
+    "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
+    "tokens": [
+      "climate",
+      "diplomacy",
+      "energy",
+      "outpacing",
+      "transition",
+      "world"
+    ],
+    "ts": 1795978942.365441
+  },
+  {
+    "id": "81e68752-5508-4426-aca7-16503eff490f",
+    "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+    "tokens": [
+      "breakthroughs",
+      "cryptographers",
+      "encryption",
+      "form",
+      "group",
+      "review",
+      "rumors",
+      "swirl",
+      "top"
+    ],
+    "ts": 1795978951.9295707
+  },
+  {
+    "id": "21c73a15-3247-486b-86b5-c73ba86fd3c8",
+    "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+    "tokens": [
+      "altruists",
+      "binance",
+      "blasts",
+      "false",
+      "founder",
+      "ftx",
+      "netflix",
+      "outrageously",
+      "show"
+    ],
+    "ts": 1795978961.3129482
+  },
+  {
+    "id": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
+    "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+    "tokens": [
+      "atm",
+      "crypto",
+      "deadline",
+      "face",
+      "january",
+      "kiosks",
+      "massachusetts",
+      "potential",
+      "report"
+    ],
+    "ts": 1795978970.6761816
+  },
+  {
+    "id": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong",
+    "title": "AI agents can already move money — who is accountable when they get it wrong?",
+    "tokens": [
+      "accountable",
+      "agents",
+      "already",
+      "can",
+      "get",
+      "money",
+      "move",
+      "they",
+      "when",
+      "who",
+      "wrong"
+    ],
+    "ts": 1795978979.124868
   }
 ]

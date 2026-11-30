@@ -1,937 +1,5 @@
 [
   {
-    "id": "WP-MKTW-0005348269",
-    "title": "What’s the most tax-efficient way to donate to charity?",
-    "tokens": [
-      "charity",
-      "donate",
-      "efficient",
-      "most",
-      "tax",
-      "way",
-      "what"
-    ],
-    "ts": 1794675305.8460467
-  },
-  {
-    "id": "WP-MKTW-0005345011",
-    "title": "Washington can start delivering on affordability by rejecting Trump’s tariffs",
-    "tokens": [
-      "affordability",
-      "can",
-      "delivering",
-      "rejecting",
-      "start",
-      "tariffs",
-      "trump",
-      "washington"
-    ],
-    "ts": 1794675314.9678082
-  },
-  {
-    "id": "WP-MKTW-0005347272",
-    "title": "These 6 battered AI stocks could bounce back big, an analyst says",
-    "tokens": [
-      "analyst",
-      "back",
-      "battered",
-      "big",
-      "bounce",
-      "could",
-      "stocks",
-      "these"
-    ],
-    "ts": 1794675323.9620967
-  },
-  {
-    "id": "WP-MKTW-0005348305",
-    "title": "China’s hottest stocks these days have one thing in common: names that sound like sheep",
-    "tokens": [
-      "china",
-      "common",
-      "days",
-      "hottest",
-      "like",
-      "names",
-      "one",
-      "sheep",
-      "sound",
-      "stocks",
-      "these",
-      "thing"
-    ],
-    "ts": 1794675332.2874572
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/neostellar-capital-director-mazur-buys-30500-in-shares-93CH-5027409",
-    "title": "Neostellar Capital director Mazur buys $30,500 in shares",
-    "tokens": [
-      "500",
-      "buys",
-      "capital",
-      "director",
-      "mazur",
-      "neostellar",
-      "shares"
-    ],
-    "ts": 1794675340.4160147
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/broadridge-director-maura-markus-sells-610210-in-shares-93CH-5027408",
-    "title": "Broadridge director Maura Markus sells $610,210 in shares",
-    "tokens": [
-      "210",
-      "610",
-      "broadridge",
-      "director",
-      "markus",
-      "maura",
-      "sells",
-      "shares"
-    ],
-    "ts": 1794675349.6574962
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/after-midterm-sweep-democrats-split-over-trump-costcutting-agenda-5027405",
-    "title": "After midterm sweep, Democrats split over Trump, cost-cutting agenda",
-    "tokens": [
-      "agenda",
-      "cost",
-      "cutting",
-      "democrats",
-      "midterm",
-      "split",
-      "sweep",
-      "trump"
-    ],
-    "ts": 1794675358.2532983
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/thousands-of-us-flights-canceled-delayed-as-air-travel-system-recovers-from-shutdown-5027394",
-    "title": "Thousands of US flights canceled, delayed as air travel system recovers from shutdown",
-    "tokens": [
-      "air",
-      "canceled",
-      "delayed",
-      "flights",
-      "recovers",
-      "shutdown",
-      "system",
-      "thousands",
-      "travel"
-    ],
-    "ts": 1794675364.8166335
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/feds-collins-says-gradual-rate-hikes-best-to-manage-economic-risks-5027385",
-    "title": "Fed’s Collins says gradual rate hikes best to manage economic risks",
-    "tokens": [
-      "best",
-      "collins",
-      "economic",
-      "fed",
-      "gradual",
-      "hikes",
-      "manage",
-      "rate",
-      "risks"
-    ],
-    "ts": 1794675373.819467
-  },
-  {
-    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-below-68000-as-anthropic-ipo-frenzy-drains-market-liquidity-5027106",
-    "title": "Bitcoin falls below $68,000 as ETF outflows extend to seventh straight day",
-    "tokens": [
-      "000",
-      "below",
-      "bitcoin",
-      "day",
-      "etf",
-      "extend",
-      "falls",
-      "outflows",
-      "seventh",
-      "straight"
-    ],
-    "ts": 1794675382.4854012
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/chemed-corp-executive-vice-president-sells-547610-in-stock-93CH-5027371",
-    "title": "Chemed Corp executive vice president sells $547,610 in stock",
-    "tokens": [
-      "547",
-      "610",
-      "chemed",
-      "corp",
-      "executive",
-      "president",
-      "sells",
-      "stock",
-      "vice"
-    ],
-    "ts": 1794675390.7193153
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/italy-fines-meta-805-million-over-access-to-android-users-photos-5027370",
-    "title": "Italy fines Meta €805 million over access to Android users’ photos",
-    "tokens": [
-      "805",
-      "access",
-      "android",
-      "fines",
-      "italy",
-      "meta",
-      "million",
-      "photos",
-      "users"
-    ],
-    "ts": 1794675400.0899997
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/musk-says-nvidia-will-lose-critical-deals-without-jensen-huang-5027369",
-    "title": "Musk says Nvidia will lose ’critical’ deals without Jensen Huang",
-    "tokens": [
-      "critical",
-      "deals",
-      "huang",
-      "jensen",
-      "lose",
-      "musk",
-      "nvidia",
-      "without"
-    ],
-    "ts": 1794675409.907973
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/as-smog-hangs-over-lahore-pakistans-new-pollution-squad-races-to-douse-stubble-fires-5027213",
-    "title": "As smog hangs over Lahore, Pakistan’s new pollution squad races to douse stubble fires",
-    "tokens": [
-      "douse",
-      "fires",
-      "hangs",
-      "lahore",
-      "pakistan",
-      "pollution",
-      "races",
-      "smog",
-      "squad",
-      "stubble"
-    ],
-    "ts": 1794675419.4891272
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/eureka-ergonomic-s-black-friday-cyber-monday-sale-is-live-a-bulk-office-furniture-buying-guide-with-buy-more-save-more-discounts-of-up-to-an-extra-10-off-1036764272",
-    "title": "Eureka Ergonomic's Black Friday & Cyber Monday Sale Is Live: A Bulk Office Furniture Buying Guide, with Buy More, Save More Discounts of up to an Extra 10% Off",
-    "tokens": [
-      "black",
-      "bulk",
-      "buy",
-      "buying",
-      "cyber",
-      "discounts",
-      "ergonomic",
-      "eureka",
-      "extra",
-      "friday",
-      "furniture",
-      "guide",
-      "live",
-      "monday",
-      "more",
-      "off",
-      "office",
-      "sale",
-      "save"
-    ],
-    "ts": 1794675428.5625014
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/black-friday-cyber-monday-2026-choosing-desks-and-chairs-for-executive-offices-and-home-workspaces-1036764271",
-    "title": "Black Friday & Cyber Monday 2026: Choosing Desks and Chairs for Executive Offices and Home Workspaces",
-    "tokens": [
-      "2026",
-      "black",
-      "chairs",
-      "choosing",
-      "cyber",
-      "desks",
-      "executive",
-      "friday",
-      "home",
-      "monday",
-      "offices",
-      "workspaces"
-    ],
-    "ts": 1794675436.8958135
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/dubois-family-practice-pairs-stemwave-eswt-with-gait-and-diet-pain-strategy-1036764240",
-    "title": "DuBois Family Practice Pairs StemWave ESWT With Gait and Diet Pain Strategy",
-    "tokens": [
-      "diet",
-      "dubois",
-      "eswt",
-      "family",
-      "gait",
-      "pain",
-      "pairs",
-      "practice",
-      "stemwave",
-      "strategy"
-    ],
-    "ts": 1794675445.8859186
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/commercial-office-furniture-a-black-friday-guide-to-multi-workstation-layouts-bulk-buying-and-budgets-1036764270",
-    "title": "Commercial Office Furniture: A Black Friday Guide to Multi-Workstation Layouts, Bulk Buying, and Budgets",
-    "tokens": [
-      "black",
-      "budgets",
-      "bulk",
-      "buying",
-      "commercial",
-      "friday",
-      "furniture",
-      "guide",
-      "layouts",
-      "multi",
-      "office",
-      "workstation"
-    ],
-    "ts": 1794675454.8010383
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/from-gaming-desk-to-home-studio-the-eureka-ergonomic-aero-standing-desk-at-50-000-units-and-counting-1036764269",
-    "title": "From Gaming Desk to Home Studio: The Eureka Ergonomic Aero Standing Desk at 50,000 Units and Counting",
-    "tokens": [
-      "000",
-      "aero",
-      "counting",
-      "desk",
-      "ergonomic",
-      "eureka",
-      "gaming",
-      "home",
-      "standing",
-      "studio",
-      "units"
-    ],
-    "ts": 1794675462.9935699
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/eureka-ergonomic-royal-series-black-friday-2026-eight-leather-executive-chairs-from-299-with-savings-of-up-to-100-1036764266",
-    "title": "Eureka Ergonomic Royal Series Black Friday 2026: Eight Leather Executive Chairs From $299, With Savings of Up to $100",
-    "tokens": [
-      "100",
-      "2026",
-      "299",
-      "black",
-      "chairs",
-      "eight",
-      "ergonomic",
-      "eureka",
-      "executive",
-      "friday",
-      "leather",
-      "royal",
-      "savings",
-      "series"
-    ],
-    "ts": 1794675471.3636189
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/nvda-class-action-update-rosen-law-firm-expands-class-period-to-include-more-nvidia-corporation-investors-in-securities-class-action-first-filed-by-the-firm-nvda-1036764267",
-    "title": "NVDA CLASS ACTION UPDATE: Rosen Law Firm Expands Class Period to Include More NVIDIA Corporation Investors in Securities Class Action First Filed by the Firm - NVDA",
-    "tokens": [
-      "action",
-      "class",
-      "corporation",
-      "expands",
-      "filed",
-      "firm",
-      "first",
-      "include",
-      "investors",
-      "law",
-      "more",
-      "nvda",
-      "nvidia",
-      "period",
-      "rosen",
-      "securities",
-      "update"
-    ],
-    "ts": 1794675479.7160623
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/eureka-ergonomic-introduces-the-arundel-collection-expanding-its-vision-of-contemporary-living-with-modular-wall-systems-1036764259",
-    "title": "Eureka Ergonomic Introduces the Arundel Collection, Expanding Its Vision of Contemporary Living with Modular Wall Systems",
-    "tokens": [
-      "arundel",
-      "collection",
-      "contemporary",
-      "ergonomic",
-      "eureka",
-      "expanding",
-      "introduces",
-      "living",
-      "modular",
-      "systems",
-      "vision",
-      "wall"
-    ],
-    "ts": 1794675488.6655674
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/semper-tax-relief-publishes-new-guide-explaining-irs-fresh-start-rules-ahead-of-2027-1036764258",
-    "title": "Semper Tax Relief Publishes New Guide Explaining IRS Fresh Start Rules Ahead of 2027",
-    "tokens": [
-      "2027",
-      "ahead",
-      "explaining",
-      "fresh",
-      "guide",
-      "irs",
-      "publishes",
-      "relief",
-      "rules",
-      "semper",
-      "start",
-      "tax"
-    ],
-    "ts": 1794675497.338166
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/2026-future-science-prize-week-highlight-three-laureates-honoured-in-hong-kong-at-ceremony-blending-science-and-art-1036764256",
-    "title": "2026 Future Science Prize Week Highlight: Three Laureates Honoured in Hong Kong at Ceremony Blending Science and Art",
-    "tokens": [
-      "2026",
-      "art",
-      "blending",
-      "ceremony",
-      "future",
-      "highlight",
-      "hong",
-      "honoured",
-      "kong",
-      "laureates",
-      "prize",
-      "science",
-      "three",
-      "week"
-    ],
-    "ts": 1794675505.6710308
-  },
-  {
-    "id": "oilprice-article-46057",
-    "title": "America’s Offshore Wind Industry Is Growing Despite Trump’s Crackdown",
-    "tokens": [
-      "america",
-      "crackdown",
-      "despite",
-      "growing",
-      "industry",
-      "offshore",
-      "trump",
-      "wind"
-    ],
-    "ts": 1794675515.0437708
-  },
-  {
-    "id": "cb982b52-ddb8-4db1-b1d6-45321b251835",
-    "title": "Bitcoin slides to 3-month low of $65,000 as analyst flags fourth capitulation wave",
-    "tokens": [
-      "000",
-      "analyst",
-      "bitcoin",
-      "capitulation",
-      "flags",
-      "fourth",
-      "low",
-      "month",
-      "slides",
-      "wave"
-    ],
-    "ts": 1794675523.875088
-  },
-  {
-    "id": "0b8df1d1-4ac4-418e-aa37-4d0f94d56715",
-    "title": "Ethereum scaling project MegaETH slashes staff by 20% as it pursues AI business",
-    "tokens": [
-      "business",
-      "ethereum",
-      "megaeth",
-      "project",
-      "pursues",
-      "scaling",
-      "slashes",
-      "staff"
-    ],
-    "ts": 1794675532.204177
-  },
-  {
-    "id": "6bb7183e-803c-4a11-97b5-e49bd6346899",
-    "title": "Kazakhstan plans tokenized government bonds in first quarter after $22 million note sale",
-    "tokens": [
-      "bonds",
-      "first",
-      "government",
-      "kazakhstan",
-      "million",
-      "note",
-      "plans",
-      "quarter",
-      "sale",
-      "tokenized"
-    ],
-    "ts": 1794675540.2216067
-  },
-  {
-    "id": "8a9d870f-8a89-486f-82e4-08fcf6414844",
-    "title": "UK, Singapore, and Thailand central banks test cross-border FX settlement as stablecoins gain ground",
-    "tokens": [
-      "banks",
-      "border",
-      "central",
-      "cross",
-      "gain",
-      "ground",
-      "settlement",
-      "singapore",
-      "stablecoins",
-      "test",
-      "thailand"
-    ],
-    "ts": 1794675549.3720686
-  },
-  {
-    "id": "da4117b5-ddfe-4acf-909d-cd2b308d8651",
-    "title": "Britain could turn wasted Scottish wind power into bitcoin to cut its $1.3 billion grid bill",
-    "tokens": [
-      "bill",
-      "billion",
-      "bitcoin",
-      "britain",
-      "could",
-      "cut",
-      "grid",
-      "power",
-      "scottish",
-      "turn",
-      "wasted",
-      "wind"
-    ],
-    "ts": 1794675558.1524956
-  },
-  {
-    "id": "8f519e1b-02d4-4ea7-a715-e55ba58bbe3f",
-    "title": "A behind the scenes force may amplify bitcoin and ether price volatility",
-    "tokens": [
-      "amplify",
-      "behind",
-      "bitcoin",
-      "ether",
-      "force",
-      "may",
-      "price",
-      "scenes",
-      "volatility"
-    ],
-    "ts": 1794675566.1915889
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/phio-pharmaceuticals-director-david-deming-buys-10066-in-stock-93CH-5027510",
-    "title": "Phio Pharmaceuticals director David Deming buys $10,066 in stock",
-    "tokens": [
-      "066",
-      "buys",
-      "david",
-      "deming",
-      "director",
-      "pharmaceuticals",
-      "phio",
-      "stock"
-    ],
-    "ts": 1794690450.5762136
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/duffy-investigates-l3harris-over-faa-outage-that-grounded-us-flights-5027454",
-    "title": "Brookfield, CPPIB advance in Uniper sale as Germany plans stake reduction- Reuters",
-    "tokens": [
-      "advance",
-      "brookfield",
-      "cppib",
-      "germany",
-      "plans",
-      "reduction",
-      "reuters",
-      "sale",
-      "stake",
-      "uniper"
-    ],
-    "ts": 1794690461.6199675
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/standard-motor-products-cco-dale-burks-sells-89162-in-smp-stock-93CH-5027505",
-    "title": "Standard Motor Products CCO Dale Burks sells $89,162 in SMP stock",
-    "tokens": [
-      "162",
-      "burks",
-      "cco",
-      "dale",
-      "motor",
-      "products",
-      "sells",
-      "smp",
-      "standard",
-      "stock"
-    ],
-    "ts": 1794690472.4411793
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/standard-motor-products-cio-nicholas-ray-sells-55786-in-shares-93CH-5027500",
-    "title": "Standard Motor Products CIO Nicholas Ray sells $55,786 in shares",
-    "tokens": [
-      "786",
-      "cio",
-      "motor",
-      "nicholas",
-      "products",
-      "ray",
-      "sells",
-      "shares",
-      "standard"
-    ],
-    "ts": 1794690482.8096113
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/standard-motor-products-ceo--president-sills-sells-125307-in-shares-93CH-5027497",
-    "title": "Standard Motor Products CEO & president Sills sells $125,307 in shares",
-    "tokens": [
-      "125",
-      "307",
-      "ceo",
-      "motor",
-      "president",
-      "products",
-      "sells",
-      "shares",
-      "sills",
-      "standard"
-    ],
-    "ts": 1794690494.5899978
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/david-kershaw-svp-sells-50282-in-tompkins-financial-stock-93CH-5027498",
-    "title": "David Kershaw, SVP, sells $50,282 in Tompkins Financial stock",
-    "tokens": [
-      "282",
-      "david",
-      "financial",
-      "kershaw",
-      "sells",
-      "stock",
-      "svp",
-      "tompkins"
-    ],
-    "ts": 1794690504.893981
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/standard-motor-products-clo-sells-75374-in-shares-93CH-5027499",
-    "title": "Standard Motor Products CLO sells $75,374 in shares",
-    "tokens": [
-      "374",
-      "clo",
-      "motor",
-      "products",
-      "sells",
-      "shares",
-      "standard"
-    ],
-    "ts": 1794690515.4154816
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/us-aviation-shutdown-blamed-on-l3-harris-installed-router-5027495",
-    "title": "US aviation shutdown blamed on L3 Harris installed router",
-    "tokens": [
-      "aviation",
-      "blamed",
-      "harris",
-      "installed",
-      "router",
-      "shutdown"
-    ],
-    "ts": 1794690525.7250664
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/comstock-holding-director-david-hirsh-buys-23911-in-shares-93CH-5027483",
-    "title": "Comstock Holding director David Hirsh buys $23,911 in shares",
-    "tokens": [
-      "911",
-      "buys",
-      "comstock",
-      "david",
-      "director",
-      "hirsh",
-      "holding",
-      "shares"
-    ],
-    "ts": 1794690537.671211
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/faa-orders-nationwide-ground-stop-citing-extraordinary-safety-concerns-5026489",
-    "title": "U.S. flight disruptions persist as FAA probes L3Harris role in nationwide outage",
-    "tokens": [
-      "disruptions",
-      "faa",
-      "flight",
-      "l3harris",
-      "nationwide",
-      "outage",
-      "persist",
-      "probes",
-      "role"
-    ],
-    "ts": 1794690549.8809867
-  },
-  {
-    "id": "oilprice-article-46058",
-    "title": "Iran War Accelerates Southeast Asia’s Renewable Energy Push",
-    "tokens": [
-      "accelerates",
-      "asia",
-      "energy",
-      "iran",
-      "push",
-      "renewable",
-      "southeast",
-      "war"
-    ],
-    "ts": 1794690564.1601014
-  },
-  {
-    "id": "oilprice-article-46062",
-    "title": "Singapore Makes a $65 Billion Bet on the Future of Gold",
-    "tokens": [
-      "bet",
-      "billion",
-      "future",
-      "gold",
-      "makes",
-      "singapore"
-    ],
-    "ts": 1794690575.5100408
-  },
-  {
-    "id": "WP-MKTW-0005349635",
-    "title": "SpaceX successfully catches Starship rocket in huge milestone for the space industry",
-    "tokens": [
-      "catches",
-      "huge",
-      "industry",
-      "milestone",
-      "rocket",
-      "space",
-      "spacex",
-      "starship",
-      "successfully"
-    ],
-    "ts": 1794704594.9129739
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/scotts-miraclegro-director-david-evans-sells-176345-in-shares-93CH-5027595",
-    "title": "Scotts Miracle-Gro director David Evans sells $176,345 in shares",
-    "tokens": [
-      "176",
-      "345",
-      "david",
-      "director",
-      "evans",
-      "gro",
-      "miracle",
-      "scotts",
-      "sells",
-      "shares"
-    ],
-    "ts": 1794704604.487581
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/spacex-catches-starship-spacecraft-after-booster-failure-5027589",
-    "title": "SpaceX catches Starship spacecraft after booster failure",
-    "tokens": [
-      "booster",
-      "catches",
-      "failure",
-      "spacecraft",
-      "spacex",
-      "starship"
-    ],
-    "ts": 1794704614.729337
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/intuitive-surgical-evp-sells-183260-in-company-stock-93CH-5027587",
-    "title": "Intuitive Surgical EVP sells $183,260 in company stock",
-    "tokens": [
-      "183",
-      "260",
-      "company",
-      "evp",
-      "intuitive",
-      "sells",
-      "stock",
-      "surgical"
-    ],
-    "ts": 1794704623.9624765
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/sei-investments-director-william-doran-sells-882400-in-stock-93CH-5027580",
-    "title": "Sei Investments director William Doran sells $882,400 in stock",
-    "tokens": [
-      "400",
-      "882",
-      "director",
-      "doran",
-      "investments",
-      "sei",
-      "sells",
-      "stock",
-      "william"
-    ],
-    "ts": 1794704631.9656746
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/wec-energy-group-executive-vp-kelsey-sells-216m-in-shares-93CH-5027574",
-    "title": "wec energy group executive vp Kelsey sells $2.16M in shares",
-    "tokens": [
-      "16m",
-      "energy",
-      "executive",
-      "group",
-      "kelsey",
-      "sells",
-      "shares",
-      "wec"
-    ],
-    "ts": 1794704645.1971104
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/donegal-mutual-insurance-co-buys-424497-in-donegal-group-stock-93CH-5027567",
-    "title": "Donegal Mutual Insurance Co buys $424,497 in Donegal Group stock",
-    "tokens": [
-      "424",
-      "497",
-      "buys",
-      "donegal",
-      "group",
-      "insurance",
-      "mutual",
-      "stock"
-    ],
-    "ts": 1794704655.1816616
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/donegal-group-sr-vp-altshuler-sells-114043-in-stock-93CH-5027566",
-    "title": "Donegal Group sr. vp Altshuler sells $114,043 in stock",
-    "tokens": [
-      "043",
-      "114",
-      "altshuler",
-      "donegal",
-      "group",
-      "sells",
-      "stock"
-    ],
-    "ts": 1794704664.6682432
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/irans-navy-says-three-tankers-on-fire-after-hitting-mines-in-hormuz-5027556",
-    "title": "Iran’s navy says three tankers on fire after hitting mines in Hormuz",
-    "tokens": [
-      "fire",
-      "hitting",
-      "hormuz",
-      "iran",
-      "mines",
-      "navy",
-      "tankers",
-      "three"
-    ],
-    "ts": 1794704675.7810898
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/draftkings-director-gregory-wendt-buys-98800-in-shares-93CH-5027554",
-    "title": "DraftKings director Gregory Wendt buys $98,800 in shares",
-    "tokens": [
-      "800",
-      "buys",
-      "director",
-      "draftkings",
-      "gregory",
-      "shares",
-      "wendt"
-    ],
-    "ts": 1794704685.4434032
-  },
-  {
-    "id": "oilprice-article-46066",
-    "title": "Electrifying Ambitions Meet Tough Reality in Europe",
-    "tokens": [
-      "ambitions",
-      "electrifying",
-      "europe",
-      "meet",
-      "reality",
-      "tough"
-    ],
-    "ts": 1794704694.4334476
-  },
-  {
-    "id": "oilprice-article-46068",
-    "title": "Nvidia Without Huang: What a Pause in AI Deals Means for Metals",
-    "tokens": [
-      "deals",
-      "huang",
-      "means",
-      "metals",
-      "nvidia",
-      "pause",
-      "what",
-      "without"
-    ],
-    "ts": 1794704704.9114776
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ibex-chief-people-officer-sells-100164-in-company-stock-93CH-5027707",
-    "title": "Ibex chief people officer sells $100,164 in company stock",
-    "tokens": [
-      "100",
-      "164",
-      "chief",
-      "company",
-      "ibex",
-      "officer",
-      "people",
-      "sells",
-      "stock"
-    ],
-    "ts": 1794729125.058083
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/marqeta-chief-administrative-officer-sumner-crystal-sells-20487-93CH-5027697",
-    "title": "Marqeta chief administrative officer Sumner Crystal sells $20,487",
-    "tokens": [
-      "487",
-      "administrative",
-      "chief",
-      "crystal",
-      "marqeta",
-      "officer",
-      "sells",
-      "sumner"
-    ],
-    "ts": 1794729133.9406328
-  },
-  {
     "id": "https://www.investing.com/news/company-news/novelis-to-sell-two-china-subsidiaries-for-265-million-5027690",
     "title": "Novelis to sell two China subsidiaries for $265 million",
     "tokens": [
@@ -23922,5 +22990,965 @@
       "year"
     ],
     "ts": 1796032646.3388178
+  },
+  {
+    "id": "WP-MKTW-0005372390",
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "tokens": [
+      "can",
+      "costs",
+      "covers",
+      "dad",
+      "dies",
+      "evict",
+      "father",
+      "free",
+      "her",
+      "his",
+      "housing",
+      "husband",
+      "lives",
+      "rent",
+      "sister",
+      "their",
+      "there",
+      "when",
+      "while"
+    ],
+    "ts": 1796080188.4195035
+  },
+  {
+    "id": "WP-MKTW-0005374120",
+    "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+    "tokens": [
+      "500",
+      "december",
+      "dow",
+      "history",
+      "nasdaq",
+      "shows",
+      "stocks",
+      "what"
+    ],
+    "ts": 1796080196.3782444
+  },
+  {
+    "id": "WP-MKTW-0005372700",
+    "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+    "tokens": [
+      "biotech",
+      "cancer",
+      "drug",
+      "keytruda",
+      "lung",
+      "merck",
+      "outperforms",
+      "rocketed",
+      "stock"
+    ],
+    "ts": 1796080204.396686
+  },
+  {
+    "id": "WP-MKTW-0005373033",
+    "title": "These were the worst-performing stocks during a November marked by market mood swings",
+    "tokens": [
+      "during",
+      "marked",
+      "market",
+      "mood",
+      "november",
+      "performing",
+      "stocks",
+      "swings",
+      "these",
+      "worst"
+    ],
+    "ts": 1796080212.0339227
+  },
+  {
+    "id": "WP-MKTW-0005373997",
+    "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+    "tokens": [
+      "clear",
+      "cracked",
+      "cybersecurity",
+      "digital",
+      "encryption",
+      "isn",
+      "situation",
+      "soaring",
+      "stocks"
+    ],
+    "ts": 1796080219.6534832
+  },
+  {
+    "id": "WP-MKTW-0005374458",
+    "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
+    "tokens": [
+      "200",
+      "500",
+      "anymore",
+      "average",
+      "bear",
+      "broke",
+      "day",
+      "here",
+      "markets",
+      "moving",
+      "predict",
+      "used",
+      "what"
+    ],
+    "ts": 1796080227.89323
+  },
+  {
+    "id": "WP-MKTW-0005374129",
+    "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+    "tokens": [
+      "beating",
+      "change",
+      "could",
+      "december",
+      "fortunes",
+      "here",
+      "how",
+      "micron",
+      "november",
+      "stock",
+      "took"
+    ],
+    "ts": 1796080235.2314641
+  },
+  {
+    "id": "WP-MKTW-0005373896",
+    "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
+    "tokens": [
+      "000",
+      "another",
+      "beyond",
+      "break",
+      "donate",
+      "giving",
+      "great",
+      "reason",
+      "tax",
+      "tuesday"
+    ],
+    "ts": 1796080242.6975482
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/vinfast-stock-rises-on-370m-deal-to-buy-mexico-plant-5057071",
+    "title": "VinFast stock rises on $370M deal to buy Mexico plant",
+    "tokens": [
+      "370m",
+      "buy",
+      "deal",
+      "mexico",
+      "plant",
+      "rises",
+      "stock",
+      "vinfast"
+    ],
+    "ts": 1796080250.6650317
+  },
+  {
+    "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-cybeats-posts-higher-q3-2026-revenue-narrows-loss-93CH-5057070",
+    "title": "Earnings call transcript: Cybeats posts higher Q3 2026 revenue, narrows loss",
+    "tokens": [
+      "2026",
+      "call",
+      "cybeats",
+      "earnings",
+      "higher",
+      "loss",
+      "narrows",
+      "posts",
+      "revenue",
+      "transcript"
+    ],
+    "ts": 1796080258.3751974
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/briacell-therapeutics-files-briapro-subsidiarys-annual-financials-and-mda-93CH-5057068",
+    "title": "BriaCell Therapeutics files BriaPro subsidiary’s annual financials and MD&A",
+    "tokens": [
+      "annual",
+      "briacell",
+      "briapro",
+      "files",
+      "financials",
+      "subsidiary",
+      "therapeutics"
+    ],
+    "ts": 1796080266.1743171
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/bombardier-montrealarea-workers-to-vote-thursday-on-new-company-offer-5057066",
+    "title": "Bombardier Montreal-area workers to vote Thursday on new company offer",
+    "tokens": [
+      "area",
+      "bombardier",
+      "company",
+      "montreal",
+      "offer",
+      "thursday",
+      "vote",
+      "workers"
+    ],
+    "ts": 1796080273.9485066
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-plans-announcement-around-the-security-of-postquantum-encryption-sources-say-5056376",
+    "title": "Exclusive-Anthropic plans announcement around the security of post-quantum encryption, sources say",
+    "tokens": [
+      "announcement",
+      "anthropic",
+      "around",
+      "encryption",
+      "exclusive",
+      "plans",
+      "post",
+      "quantum",
+      "say",
+      "security",
+      "sources"
+    ],
+    "ts": 1796080281.627567
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/ai-trades-wild-november-ride-batters-nasdaq-5056490",
+    "title": "AI trade’s wild November ride batters Nasdaq",
+    "tokens": [
+      "batters",
+      "nasdaq",
+      "november",
+      "ride",
+      "trade",
+      "wild"
+    ],
+    "ts": 1796080288.8430083
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/gold-reserve-bids-121b-for-citgo-seeks-to-void-elliott-sale-93CH-5057064",
+    "title": "Gold Reserve bids $12.1B for CITGO, seeks to void Elliott sale",
+    "tokens": [
+      "bids",
+      "citgo",
+      "elliott",
+      "gold",
+      "reserve",
+      "sale",
+      "seeks",
+      "void"
+    ],
+    "ts": 1796080296.5481172
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/robinhood-director-meyer-malka-purchases-15m-in-company-stock-93CH-5057063",
+    "title": "Robinhood director Meyer Malka purchases $15M in company stock",
+    "tokens": [
+      "15m",
+      "company",
+      "director",
+      "malka",
+      "meyer",
+      "purchases",
+      "robinhood",
+      "stock"
+    ],
+    "ts": 1796080304.6859105
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/denis-arsenault-buys-380-in-jushi-holdings-shares-93CH-5057062",
+    "title": "Denis Arsenault buys $380 in Jushi Holdings shares",
+    "tokens": [
+      "380",
+      "arsenault",
+      "buys",
+      "denis",
+      "holdings",
+      "jushi",
+      "shares"
+    ],
+    "ts": 1796080312.3571553
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/dakota-gold-signs-new-executive-employment-agreements-and-ends-severance-plan-93CH-5057061",
+    "title": "Dakota Gold signs new executive employment agreements and ends severance plan",
+    "tokens": [
+      "agreements",
+      "dakota",
+      "employment",
+      "ends",
+      "executive",
+      "gold",
+      "plan",
+      "severance",
+      "signs"
+    ],
+    "ts": 1796080323.7084694
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/highwire-appoints-jordan-rittenberry-as-chief-business-officer-1036808800",
+    "title": "Highwire Appoints Jordan Rittenberry as Chief Business Officer",
+    "tokens": [
+      "appoints",
+      "business",
+      "chief",
+      "highwire",
+      "jordan",
+      "officer",
+      "rittenberry"
+    ],
+    "ts": 1796080331.439419
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/bright-mountain-technologies-launches-brightstream-to-eliminate-audience-disconnects-between-research-and-media-1036808819",
+    "title": "Bright Mountain Technologies Launches Brightstream to Eliminate Audience Disconnects Between Research and Media",
+    "tokens": [
+      "audience",
+      "between",
+      "bright",
+      "brightstream",
+      "disconnects",
+      "eliminate",
+      "launches",
+      "media",
+      "mountain",
+      "research",
+      "technologies"
+    ],
+    "ts": 1796080338.9706595
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/edible-garden-to-showcase-expanding-portfolio-of-organic-fresh-herbs-and-value-added-food-products-at-the-2026-new-york-produce-show-december-3-at-the-jacob-javits-center-in-new-york-city-1036808803",
+    "title": "Edible Garden to Showcase Expanding Portfolio of Organic Fresh Herbs and Value-Added Food Products at the 2026 New York Produce Show,  December 3 at The Jacob Javits Center in New York City",
+    "tokens": [
+      "2026",
+      "added",
+      "center",
+      "city",
+      "december",
+      "edible",
+      "expanding",
+      "food",
+      "fresh",
+      "garden",
+      "herbs",
+      "jacob",
+      "javits",
+      "organic",
+      "portfolio",
+      "produce",
+      "products",
+      "show",
+      "showcase",
+      "value",
+      "york"
+    ],
+    "ts": 1796080346.71105
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/cnl-releases-2025-2026-sustainability-report-demonstrating-continued-progress-towards-a-more-sustainable-future-1036808807",
+    "title": "CNL Releases 2025-2026 Sustainability Report, Demonstrating Continued Progress Towards A More Sustainable Future",
+    "tokens": [
+      "2025",
+      "2026",
+      "cnl",
+      "continued",
+      "demonstrating",
+      "future",
+      "more",
+      "progress",
+      "releases",
+      "report",
+      "sustainability",
+      "sustainable",
+      "towards"
+    ],
+    "ts": 1796080354.4589572
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/apollo-therapeutics-announces-publication-in-npj-vaccines-demonstrating-broad-cross-reactive-anti-rhinovirus-immunity-with-apl-10456-1036808814",
+    "title": "Apollo Therapeutics Announces Publication in npj Vaccines Demonstrating Broad, Cross-Reactive Anti-Rhinovirus Immunity with APL-10456",
+    "tokens": [
+      "10456",
+      "announces",
+      "anti",
+      "apl",
+      "apollo",
+      "broad",
+      "cross",
+      "demonstrating",
+      "immunity",
+      "npj",
+      "publication",
+      "reactive",
+      "rhinovirus",
+      "therapeutics",
+      "vaccines"
+    ],
+    "ts": 1796080362.965413
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/medicenna-to-present-updated-mdna11-clinical-data-during-oral-sessions-at-the-immunotherapy-bridge-and-melanoma-bridge-conferences-1036808815",
+    "title": "Medicenna to Present Updated MDNA11 Clinical Data During Oral Sessions at the Immunotherapy BRIDGE and Melanoma BRIDGE Conferences",
+    "tokens": [
+      "bridge",
+      "clinical",
+      "conferences",
+      "data",
+      "during",
+      "immunotherapy",
+      "mdna11",
+      "medicenna",
+      "melanoma",
+      "oral",
+      "present",
+      "sessions",
+      "updated"
+    ],
+    "ts": 1796080370.5210087
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/star-bulk-announces-inclusion-in-the-ftse-athex-large-cap-index-and-the-general-index-of-euronext-athens-1036808813",
+    "title": "STAR BULK Announces Inclusion in the FTSE/ATHEX Large Cap Index and the General Index of Euronext Athens",
+    "tokens": [
+      "announces",
+      "athens",
+      "athex",
+      "bulk",
+      "cap",
+      "euronext",
+      "ftse",
+      "general",
+      "inclusion",
+      "index",
+      "large",
+      "star"
+    ],
+    "ts": 1796080378.541079
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/philips-introduces-blueseal-xe-ultra-the-industry-s-highest-gradient-performance-helium-free-1-5t-mri-1036808793",
+    "title": "Philips introduces BlueSeal XE Ultra, the industry’s highest-gradient performance helium-free 1.5T MRI",
+    "tokens": [
+      "blueseal",
+      "free",
+      "gradient",
+      "helium",
+      "highest",
+      "industry",
+      "introduces",
+      "mri",
+      "performance",
+      "philips",
+      "ultra"
+    ],
+    "ts": 1796080386.3792253
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/experience-japanese-craft-culture-and-holiday-traditions-at-japan-house-los-angeles-this-december-1036808801",
+    "title": "Experience Japanese Craft, Culture, and Holiday Traditions  at Japan House Los Angeles this December",
+    "tokens": [
+      "angeles",
+      "craft",
+      "culture",
+      "december",
+      "experience",
+      "holiday",
+      "house",
+      "japan",
+      "japanese",
+      "los",
+      "traditions"
+    ],
+    "ts": 1796080393.7469916
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/claris-biotherapeutics-appoints-kawa-chiu-as-chief-technical-officer-1036808805",
+    "title": "Claris Biotherapeutics Appoints Kawa Chiu as Chief Technical Officer",
+    "tokens": [
+      "appoints",
+      "biotherapeutics",
+      "chief",
+      "chiu",
+      "claris",
+      "kawa",
+      "officer",
+      "technical"
+    ],
+    "ts": 1796080401.1046586
+  },
+  {
+    "id": "oilprice-article-46210",
+    "title": "Big Oil Turns Electricity Supplier to Big Tech",
+    "tokens": [
+      "big",
+      "electricity",
+      "oil",
+      "supplier",
+      "tech",
+      "turns"
+    ],
+    "ts": 1796080408.9590888
+  },
+  {
+    "id": "oilprice-article-46209",
+    "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
+    "tokens": [
+      "corn",
+      "ethanol",
+      "farmers",
+      "gas",
+      "more",
+      "pay",
+      "refiners",
+      "say",
+      "want",
+      "you",
+      "your"
+    ],
+    "ts": 1796080416.7279677
+  },
+  {
+    "id": "oilprice-article-46211",
+    "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
+    "tokens": [
+      "arabia",
+      "houthis",
+      "oman",
+      "peace",
+      "proposal",
+      "saudi",
+      "submit",
+      "through"
+    ],
+    "ts": 1796080424.5062299
+  },
+  {
+    "id": "oilprice-article-46208",
+    "title": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
+    "tokens": [
+      "allowed",
+      "baghdad",
+      "dream",
+      "how",
+      "just",
+      "killed",
+      "kurdistan",
+      "oil",
+      "trump",
+      "why"
+    ],
+    "ts": 1796080432.1977696
+  },
+  {
+    "id": "oilprice-news-46211",
+    "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
+    "tokens": [
+      "barzani",
+      "firms",
+      "government",
+      "iraqi",
+      "kurdish",
+      "oil",
+      "panel",
+      "son",
+      "targets"
+    ],
+    "ts": 1796080440.2206864
+  },
+  {
+    "id": "oilprice-article-46205",
+    "title": "China’s Push for Central Asian Connectivity Gains Speed",
+    "tokens": [
+      "asian",
+      "central",
+      "china",
+      "connectivity",
+      "gains",
+      "push",
+      "speed"
+    ],
+    "ts": 1796080447.7481294
+  },
+  {
+    "id": "oilprice-news-46210",
+    "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+    "tokens": [
+      "billion",
+      "distribution",
+      "grid",
+      "investment",
+      "national",
+      "plans",
+      "power"
+    ],
+    "ts": 1796080455.1718264
+  },
+  {
+    "id": "oilprice-article-46207",
+    "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+    "tokens": [
+      "dispute",
+      "fresh",
+      "iraq",
+      "oil",
+      "opec",
+      "production",
+      "quit",
+      "quotas",
+      "threatens"
+    ],
+    "ts": 1796080463.03228
+  },
+  {
+    "id": "oilprice-news-46209",
+    "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
+    "tokens": [
+      "china",
+      "cnpc",
+      "fields",
+      "niger",
+      "oil",
+      "strips",
+      "undeveloped"
+    ],
+    "ts": 1796080471.1943448
+  },
+  {
+    "id": "oilprice-article-46204",
+    "title": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
+    "tokens": [
+      "bills",
+      "could",
+      "energy",
+      "european",
+      "harsh",
+      "iea",
+      "send",
+      "soaring",
+      "warns",
+      "winter"
+    ],
+    "ts": 1796080478.9599767
+  },
+  {
+    "id": "530602e9-9acf-4b93-a3b6-6271fce14684",
+    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+    "tokens": [
+      "anthropic",
+      "bitcoin",
+      "breakthrough",
+      "claude",
+      "cryptography",
+      "discovers",
+      "ethereum",
+      "major",
+      "researchers",
+      "safe",
+      "say"
+    ],
+    "ts": 1796080486.4147968
+  },
+  {
+    "id": "1828428e-2f3e-4a56-9143-bcd4ae934e5e",
+    "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+    "tokens": [
+      "agents",
+      "black",
+      "friday",
+      "half",
+      "handled",
+      "merchants",
+      "orders",
+      "reached",
+      "shopping",
+      "under"
+    ],
+    "ts": 1796080493.6707847
+  },
+  {
+    "id": "eb6ae456-fbdb-4345-8312-05dd63ec99c6",
+    "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+    "tokens": [
+      "bitcoin",
+      "localhost",
+      "proposed",
+      "quantum",
+      "resistant",
+      "signatures",
+      "wallets"
+    ],
+    "ts": 1796080500.9611032
+  },
+  {
+    "id": "e861e71b-0bf8-4196-9925-95644c026230",
+    "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+    "tokens": [
+      "112",
+      "backed",
+      "cash",
+      "crypto",
+      "cut",
+      "debt",
+      "lenders",
+      "liberty",
+      "million",
+      "other",
+      "struggled",
+      "trump",
+      "while",
+      "withdraw",
+      "world"
+    ],
+    "ts": 1796080508.7165754
+  },
+  {
+    "id": "b2df2c2f-2e74-46de-bd52-0e036608a578",
+    "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+    "tokens": [
+      "103",
+      "deal",
+      "digital",
+      "galaxy",
+      "help",
+      "leads",
+      "lending",
+      "million",
+      "pool",
+      "sky",
+      "stusds",
+      "unfreeze"
+    ],
+    "ts": 1796080516.3907425
+  },
+  {
+    "id": "4528db76-0323-4b0f-96e5-4b79f3a9ff17",
+    "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
+    "tokens": [
+      "activist",
+      "attracting",
+      "can",
+      "dats",
+      "expect",
+      "here",
+      "investors",
+      "shareholders",
+      "what"
+    ],
+    "ts": 1796080524.1324224
+  },
+  {
+    "id": "2a418e91-f6ab-4596-af6d-25a9e944ae38",
+    "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+    "tokens": [
+      "bitcoin",
+      "buy",
+      "compliant",
+      "etf",
+      "first",
+      "gives",
+      "investors",
+      "malaysia",
+      "retail",
+      "shariah",
+      "spot",
+      "way"
+    ],
+    "ts": 1796080531.4190094
+  },
+  {
+    "id": "fb0b605c-4331-4450-8551-5b22b5c5f85f",
+    "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+    "tokens": [
+      "across",
+      "america",
+      "crypto",
+      "daily",
+      "frequently",
+      "knowing",
+      "latin",
+      "payments",
+      "powers",
+      "users",
+      "without"
+    ],
+    "ts": 1796080538.715519
+  },
+  {
+    "id": "cd0d4263-4fa2-4cf7-88ab-24830b8a65fb",
+    "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+    "tokens": [
+      "000",
+      "binance",
+      "bitcoin",
+      "btc",
+      "buying",
+      "emergency",
+      "fund",
+      "months"
+    ],
+    "ts": 1796080545.984259
+  },
+  {
+    "id": "d9fe5027-5e84-47cc-b820-eb7af718513f",
+    "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+    "tokens": [
+      "bitcoin",
+      "exit",
+      "index",
+      "may",
+      "msci",
+      "price",
+      "strategy",
+      "weigh"
+    ],
+    "ts": 1796080552.784621
+  },
+  {
+    "id": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+    "tokens": [
+      "back",
+      "can",
+      "customers",
+      "gate",
+      "get",
+      "peg",
+      "recovered",
+      "their",
+      "time",
+      "tokens",
+      "usd1"
+    ],
+    "ts": 1796080560.0819862
+  },
+  {
+    "id": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+    "title": "Mercado Bitcoin restores more trading services after $49M hack",
+    "tokens": [
+      "49m",
+      "bitcoin",
+      "hack",
+      "mercado",
+      "more",
+      "restores",
+      "services",
+      "trading"
+    ],
+    "ts": 1796080567.230431
+  },
+  {
+    "id": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+    "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+    "tokens": [
+      "103m",
+      "buy",
+      "crunch",
+      "ease",
+      "galaxy",
+      "investors",
+      "led",
+      "liquidity",
+      "sky",
+      "tokens"
+    ],
+    "ts": 1796080574.3616827
+  },
+  {
+    "id": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+    "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+    "tokens": [
+      "announcement",
+      "anthropic",
+      "encryption",
+      "plans",
+      "post",
+      "quantum",
+      "reuters",
+      "security"
+    ],
+    "ts": 1796080581.4889708
+  },
+  {
+    "id": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds",
+    "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+    "tokens": [
+      "10x",
+      "annual",
+      "credit",
+      "fund",
+      "funds",
+      "growth",
+      "led",
+      "ledger",
+      "market",
+      "posts",
+      "tokenized",
+      "xrp"
+    ],
+    "ts": 1796080589.0919607
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
+    "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+    "tokens": [
+      "100",
+      "anthropic",
+      "bitcoin",
+      "misses",
+      "rally",
+      "reclaims",
+      "tech"
+    ],
+    "ts": 1796080596.9966037
+  },
+  {
+    "id": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center",
+    "title": "Core Scientific secures $1.125B loan for AI data center expansion",
+    "tokens": [
+      "125b",
+      "center",
+      "core",
+      "data",
+      "expansion",
+      "loan",
+      "scientific",
+      "secures"
+    ],
+    "ts": 1796080604.5228138
+  },
+  {
+    "id": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal",
+    "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+    "tokens": [
+      "195",
+      "ahead",
+      "bitcoin",
+      "buys",
+      "index",
+      "msci",
+      "removal",
+      "strategy"
+    ],
+    "ts": 1796080612.0792942
+  },
+  {
+    "id": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
+    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+    "tokens": [
+      "000",
+      "add",
+      "binance",
+      "etfs",
+      "hong",
+      "kong",
+      "listed",
+      "stocks",
+      "trading"
+    ],
+    "ts": 1796080619.3097742
   }
 ]

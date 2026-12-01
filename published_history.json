@@ -1,658 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/company-news/novelis-to-sell-two-china-subsidiaries-for-265-million-5027690",
-    "title": "Novelis to sell two China subsidiaries for $265 million",
-    "tokens": [
-      "265",
-      "china",
-      "million",
-      "novelis",
-      "sell",
-      "subsidiaries",
-      "two"
-    ],
-    "ts": 1794729144.1573546
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/cape-verde-votes-for-president-with-emigration-in-focus-5027689",
-    "title": "Cape Verde votes for president with emigration in focus",
-    "tokens": [
-      "cape",
-      "emigration",
-      "focus",
-      "president",
-      "verde",
-      "votes"
-    ],
-    "ts": 1794729153.2091267
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/steven-conine-wayfair-director-sells-713-million-in-stock-93CH-5027685",
-    "title": "Steven Conine, Wayfair director, sells $7.13 million in stock",
-    "tokens": [
-      "conine",
-      "director",
-      "million",
-      "sells",
-      "steven",
-      "stock",
-      "wayfair"
-    ],
-    "ts": 1794729161.5688722
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ibex-chief-legal-officer-sells-395727-in-common-shares-93CH-5027684",
-    "title": "Ibex chief legal officer sells $395,727 in common shares",
-    "tokens": [
-      "395",
-      "727",
-      "chief",
-      "common",
-      "ibex",
-      "legal",
-      "officer",
-      "sells",
-      "shares"
-    ],
-    "ts": 1794729170.5219986
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/eplus-coo-darren-raiguel-disposes-of-79542-in-company-stock-93CH-5027683",
-    "title": "ePlus COO Darren Raiguel disposes of $79,542 in company stock",
-    "tokens": [
-      "542",
-      "company",
-      "coo",
-      "darren",
-      "disposes",
-      "eplus",
-      "raiguel",
-      "stock"
-    ],
-    "ts": 1794729179.8088698
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/wayfair-ceo-niraj-shah-sells-713m-in-company-stock-93CH-5027678",
-    "title": "Wayfair CEO Niraj Shah sells $7.13M in company stock",
-    "tokens": [
-      "13m",
-      "ceo",
-      "company",
-      "niraj",
-      "sells",
-      "shah",
-      "stock",
-      "wayfair"
-    ],
-    "ts": 1794729189.1521244
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/carvana-president-thomas-taira-sells-over-118-million-in-stock-93CH-5027677",
-    "title": "Carvana president Thomas Taira sells over $1.18 million in stock",
-    "tokens": [
-      "carvana",
-      "million",
-      "president",
-      "sells",
-      "stock",
-      "taira",
-      "thomas"
-    ],
-    "ts": 1794729197.2848423
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/iran-claims-fresh-strike-on-us-base-as-hormuz-shipping-crisis-deepens-5027672",
-    "title": "Iran claims fresh strike on U.S. base as Hormuz shipping crisis deepens",
-    "tokens": [
-      "base",
-      "claims",
-      "crisis",
-      "deepens",
-      "fresh",
-      "hormuz",
-      "iran",
-      "shipping",
-      "strike"
-    ],
-    "ts": 1794729205.8800144
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press591.php",
-    "title": "EIA expects highest natural gas inventories in a decade heading into winter",
-    "tokens": [
-      "decade",
-      "eia",
-      "expects",
-      "gas",
-      "heading",
-      "highest",
-      "inventories",
-      "natural",
-      "winter"
-    ],
-    "ts": 1794729215.739638
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press590.php",
-    "title": "EIA increases global oil production forecast after the opening of the Strait of Hormuz",
-    "tokens": [
-      "eia",
-      "forecast",
-      "global",
-      "hormuz",
-      "increases",
-      "oil",
-      "opening",
-      "production",
-      "strait"
-    ],
-    "ts": 1794729224.0138624
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press589.php",
-    "title": "EIA expects a drop in global oil demand will limit price increases from Hormuz disruptions",
-    "tokens": [
-      "demand",
-      "disruptions",
-      "drop",
-      "eia",
-      "expects",
-      "global",
-      "hormuz",
-      "increases",
-      "limit",
-      "oil",
-      "price"
-    ],
-    "ts": 1794729233.040275
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press588.php",
-    "title": "EIA updates forecast amid continued Mideast disruption; will publish new energy security datasets",
-    "tokens": [
-      "continued",
-      "datasets",
-      "disruption",
-      "eia",
-      "energy",
-      "forecast",
-      "mideast",
-      "publish",
-      "security",
-      "updates"
-    ],
-    "ts": 1794729240.8005955
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press587.php",
-    "title": "EIA releases the Annual Energy Outlook 2026",
-    "tokens": [
-      "2026",
-      "annual",
-      "eia",
-      "energy",
-      "outlook",
-      "releases"
-    ],
-    "ts": 1794729250.6393054
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press586.php",
-    "title": "Hormuz closure and related production outages are key drivers in EIA's latest forecast",
-    "tokens": [
-      "closure",
-      "drivers",
-      "eia",
-      "forecast",
-      "hormuz",
-      "key",
-      "latest",
-      "outages",
-      "production",
-      "related"
-    ],
-    "ts": 1794729259.9650908
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press585.php",
-    "title": "EIA launches pilot survey on energy use at data centers",
-    "tokens": [
-      "centers",
-      "data",
-      "eia",
-      "energy",
-      "launches",
-      "pilot",
-      "survey",
-      "use"
-    ],
-    "ts": 1794729268.1264462
-  },
-  {
-    "id": "8dd3e265-033e-4c68-84a6-9f4605bdb788",
-    "title": "XRP crashes to its lowest since November 2024 as money leaves crypto",
-    "tokens": [
-      "2024",
-      "crashes",
-      "crypto",
-      "leaves",
-      "lowest",
-      "money",
-      "november",
-      "since",
-      "xrp"
-    ],
-    "ts": 1794729276.898739
-  },
-  {
-    "id": "https://cointelegraph.com/news/rwa-protocol-stusdt-winds-down-three-years-after-23b-tvl-peak",
-    "title": "RWA protocol stUSDT winds down three years after $2.3B TVL peak",
-    "tokens": [
-      "peak",
-      "protocol",
-      "rwa",
-      "stusdt",
-      "three",
-      "tvl",
-      "winds",
-      "years"
-    ],
-    "ts": 1794729285.9768229
-  },
-  {
-    "id": "WP-MKTW-0005343260",
-    "title": "Nvidia is gearing up for one of Wall Street’s most anticipated earnings calls in years",
-    "tokens": [
-      "anticipated",
-      "calls",
-      "earnings",
-      "gearing",
-      "most",
-      "nvidia",
-      "one",
-      "street",
-      "wall",
-      "years"
-    ],
-    "ts": 1794756204.5639732
-  },
-  {
-    "id": "WP-MKTW-0005347170",
-    "title": "Will the Anthropic IPO create a disturbance in the broader U.S. equity market, like SpaceX did?",
-    "tokens": [
-      "anthropic",
-      "broader",
-      "create",
-      "did",
-      "disturbance",
-      "equity",
-      "ipo",
-      "like",
-      "market",
-      "spacex"
-    ],
-    "ts": 1794756215.6906908
-  },
-  {
-    "id": "WP-MKTW-0005345605",
-    "title": "The U.S. is turning more socialist under Trump 2.0, one analyst says. What could change with a Democratic-run Congress?",
-    "tokens": [
-      "analyst",
-      "change",
-      "congress",
-      "could",
-      "democratic",
-      "more",
-      "one",
-      "run",
-      "socialist",
-      "trump",
-      "turning",
-      "under",
-      "what"
-    ],
-    "ts": 1794756224.3149939
-  },
-  {
-    "id": "WP-MKTW-0005347668",
-    "title": "Gold and silver are supposed to protect against inflation. So why are both metals tumbling instead?",
-    "tokens": [
-      "against",
-      "both",
-      "gold",
-      "inflation",
-      "instead",
-      "metals",
-      "protect",
-      "silver",
-      "supposed",
-      "tumbling",
-      "why"
-    ],
-    "ts": 1794756234.9207087
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/horizon-kinetics-asset-management-buys-2305-in-renn-fund-shares-93CH-5027981",
-    "title": "Horizon Kinetics Asset Management buys $2,305 in RENN Fund shares",
-    "tokens": [
-      "305",
-      "asset",
-      "buys",
-      "fund",
-      "horizon",
-      "kinetics",
-      "management",
-      "renn",
-      "shares"
-    ],
-    "ts": 1794756245.9553056
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/jefferies-reiterates-summit-therapeutics-stock-rating-after-fda-setback-93CH-5027978",
-    "title": "Jefferies reiterates Summit Therapeutics stock rating after FDA setback",
-    "tokens": [
-      "fda",
-      "jefferies",
-      "rating",
-      "reiterates",
-      "setback",
-      "stock",
-      "summit",
-      "therapeutics"
-    ],
-    "ts": 1794756257.1383007
-  },
-  {
-    "id": "https://www.investing.com/news/earnings/driven-brands-earnings-loom-amid-restatement-take-5-concerns-93CH-5027976",
-    "title": "Driven Brands earnings loom amid restatement, Take 5 concerns",
-    "tokens": [
-      "brands",
-      "concerns",
-      "driven",
-      "earnings",
-      "loom",
-      "restatement",
-      "take"
-    ],
-    "ts": 1794756266.546473
-  },
-  {
-    "id": "https://www.investing.com/news/earnings/hub-group-earnings-in-focus-as-accounting-woes-cloud-strong-market-93CH-5027975",
-    "title": "Hub Group earnings in focus as accounting woes cloud strong market",
-    "tokens": [
-      "accounting",
-      "cloud",
-      "earnings",
-      "focus",
-      "group",
-      "hub",
-      "market",
-      "strong",
-      "woes"
-    ],
-    "ts": 1794756276.0591302
-  },
-  {
-    "id": "https://www.investing.com/news/earnings/savara-investors-brace-for-earnings-ahead-of-key-fda-ruling-93CH-5027973",
-    "title": "Savara investors brace for earnings ahead of key FDA ruling",
-    "tokens": [
-      "ahead",
-      "brace",
-      "earnings",
-      "fda",
-      "investors",
-      "key",
-      "ruling",
-      "savara"
-    ],
-    "ts": 1794756285.038155
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/texas-pacific-land-10-owner-horizon-kinetics-buys-370-stock-93CH-5027970",
-    "title": "Texas Pacific Land: 10% owner Horizon Kinetics buys $370 stock",
-    "tokens": [
-      "370",
-      "buys",
-      "horizon",
-      "kinetics",
-      "land",
-      "owner",
-      "pacific",
-      "stock",
-      "texas"
-    ],
-    "ts": 1794756295.2133453
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/verizon-evp-kyle-malady-sells-56309-in-company-stock-93CH-5027969",
-    "title": "Verizon evp Kyle Malady sells $56,309 in company stock",
-    "tokens": [
-      "309",
-      "company",
-      "evp",
-      "kyle",
-      "malady",
-      "sells",
-      "stock",
-      "verizon"
-    ],
-    "ts": 1794756305.145479
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/mt-bank-corp-ceo-rene-jones-sells-464-million-in-shares-93CH-5027966",
-    "title": "M&T Bank Corp CEO Rene Jones sells $4.64 million in shares",
-    "tokens": [
-      "bank",
-      "ceo",
-      "corp",
-      "jones",
-      "million",
-      "rene",
-      "sells",
-      "shares"
-    ],
-    "ts": 1794756314.7145784
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/megaspeed-says-exec-tied-to-exnvidia-ceo-left-in-2025-amid-us-chip-scrutiny-5027830",
-    "title": "Megaspeed says ex-Nvidia CEO-linked executive left in 2025 amid U.S. scrutiny",
-    "tokens": [
-      "2025",
-      "ceo",
-      "executive",
-      "left",
-      "linked",
-      "megaspeed",
-      "nvidia",
-      "scrutiny"
-    ],
-    "ts": 1794756323.7061288
-  },
-  {
-    "id": "afff7995-81bc-49b7-b103-f99e810fe8b0",
-    "title": "Crypto insiders aren't counting on silver linings in Congress' 'lame duck' session",
-    "tokens": [
-      "aren",
-      "congress",
-      "counting",
-      "crypto",
-      "duck",
-      "insiders",
-      "lame",
-      "linings",
-      "session",
-      "silver"
-    ],
-    "ts": 1794756334.114797
-  },
-  {
-    "id": "https://cointelegraph.com/opinion/enterprise-blockchain-come-back-from-dead",
-    "title": "Enterprise blockchain is going to come back from the dead",
-    "tokens": [
-      "back",
-      "blockchain",
-      "come",
-      "dead",
-      "enterprise",
-      "going"
-    ],
-    "ts": 1794756344.715647
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-four-month-low-62k-crypto-market-selloff",
-    "title": "Bitcoin falls to four-month low near $62K as crypto selloff deepens",
-    "tokens": [
-      "62k",
-      "bitcoin",
-      "crypto",
-      "deepens",
-      "falls",
-      "four",
-      "low",
-      "month",
-      "near",
-      "selloff"
-    ],
-    "ts": 1794756355.0451205
-  },
-  {
-    "id": "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information",
-    "title": "Coinone warns of phishing, identity theft after customer data breach",
-    "tokens": [
-      "breach",
-      "coinone",
-      "customer",
-      "data",
-      "identity",
-      "phishing",
-      "theft",
-      "warns"
-    ],
-    "ts": 1794756364.2745132
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/silver-lake-partners-v-de-aiv-sells-2315m-dell-technologies-stock-93CH-5028074",
-    "title": "Silver Lake Partners V DE (AIV) sells $23.15M Dell Technologies stock",
-    "tokens": [
-      "15m",
-      "aiv",
-      "dell",
-      "lake",
-      "partners",
-      "sells",
-      "silver",
-      "stock",
-      "technologies"
-    ],
-    "ts": 1794774552.3183193
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/mission-produce-executive-chairman-barnard-sells-106m-in-stock-93CH-5028073",
-    "title": "Mission Produce executive chairman Barnard sells $1.06M in stock",
-    "tokens": [
-      "06m",
-      "barnard",
-      "chairman",
-      "executive",
-      "mission",
-      "produce",
-      "sells",
-      "stock"
-    ],
-    "ts": 1794774562.9995184
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/dell-technologies-director-silver-lake-sells-904k-in-shares-93CH-5028072",
-    "title": "Dell Technologies director Silver Lake sells $904K in shares",
-    "tokens": [
-      "904k",
-      "dell",
-      "director",
-      "lake",
-      "sells",
-      "shares",
-      "silver",
-      "technologies"
-    ],
-    "ts": 1794774572.8043504
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/diamondback-nears-5-billion-deal-to-buy-drilling-portfolio-from-double-eagle-ft-says-5028067",
-    "title": "Diamondback nears $5 billion deal to buy drilling portfolio from Double Eagle, FT says",
-    "tokens": [
-      "billion",
-      "buy",
-      "deal",
-      "diamondback",
-      "double",
-      "drilling",
-      "eagle",
-      "nears",
-      "portfolio"
-    ],
-    "ts": 1794774583.0114875
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/swedish-opposition-leader-andersson-wins-crucial-backing-to-form-government-5028066",
-    "title": "Swedish opposition leader Andersson wins crucial backing to form government",
-    "tokens": [
-      "andersson",
-      "backing",
-      "crucial",
-      "form",
-      "government",
-      "leader",
-      "opposition",
-      "swedish",
-      "wins"
-    ],
-    "ts": 1794774591.4240494
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/jensen-huang-discusses-comeback-as-nvidia-ceo-with-allies-ft-reports-5028065",
-    "title": "Jensen Huang discusses comeback as Nvidia CEO with allies, FT reports",
-    "tokens": [
-      "allies",
-      "ceo",
-      "comeback",
-      "discusses",
-      "huang",
-      "jensen",
-      "nvidia",
-      "reports"
-    ],
-    "ts": 1794774601.4368834
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/new-maori-generation-seeks-to-reshape-new-zealands-political-landscape-5028055",
-    "title": "New Maori generation seeks to reshape New Zealand’s political landscape",
-    "tokens": [
-      "generation",
-      "landscape",
-      "maori",
-      "political",
-      "reshape",
-      "seeks",
-      "zealand"
-    ],
-    "ts": 1794774611.4911137
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/gaia-director-paul-sutherland-buys-13647-of-company-stock-93CH-5028053",
-    "title": "Gaia director Paul Sutherland buys $13,647 of company stock",
-    "tokens": [
-      "647",
-      "buys",
-      "company",
-      "director",
-      "gaia",
-      "paul",
-      "stock",
-      "sutherland"
-    ],
-    "ts": 1794774620.4229362
-  },
-  {
     "id": "https://www.investing.com/news/economy-news/kansas-city-feds-schmid-says-central-bank-has-work-to-do-on-inflation-5028049",
     "title": "Kansas City Fed’s Schmid says central bank has work to do on inflation",
     "tokens": [
@@ -23950,5 +23297,679 @@
       "trading"
     ],
     "ts": 1796080619.3097742
+  },
+  {
+    "id": "WP-MKTW-0005374967",
+    "title": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+    "tokens": [
+      "already",
+      "bull",
+      "market",
+      "peaked",
+      "rebounds",
+      "run",
+      "stock",
+      "strategist",
+      "trap",
+      "warns",
+      "who"
+    ],
+    "ts": 1796125823.9233203
+  },
+  {
+    "id": "WP-MKTW-0005372431",
+    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+    "tokens": [
+      "000",
+      "bill",
+      "brother",
+      "christmas",
+      "fair",
+      "flights",
+      "hotel",
+      "our",
+      "parents",
+      "split",
+      "wealthy"
+    ],
+    "ts": 1796125832.4188113
+  },
+  {
+    "id": "WP-MKTW-0005374849",
+    "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+    "tokens": [
+      "2027",
+      "500",
+      "ban",
+      "bank",
+      "bear",
+      "bets",
+      "driving",
+      "falling",
+      "human",
+      "include",
+      "market",
+      "one",
+      "outrageous",
+      "resignation",
+      "trump"
+    ],
+    "ts": 1796125841.4333236
+  },
+  {
+    "id": "WP-MKTW-0005374844",
+    "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+    "tokens": [
+      "500",
+      "caught",
+      "fed",
+      "may",
+      "put",
+      "rally",
+      "stall",
+      "stocks",
+      "trap",
+      "why"
+    ],
+    "ts": 1796125849.2450354
+  },
+  {
+    "id": "WP-MKTW-0005374732",
+    "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+    "tokens": [
+      "did",
+      "emptied",
+      "estate",
+      "here",
+      "how",
+      "lawyered",
+      "million",
+      "parents",
+      "she",
+      "sister"
+    ],
+    "ts": 1796125858.341632
+  },
+  {
+    "id": "WP-MKTW-0005372198",
+    "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+    "tokens": [
+      "apartment",
+      "buyer",
+      "finds",
+      "hugh",
+      "jackman",
+      "listed",
+      "million",
+      "york"
+    ],
+    "ts": 1796125867.420962
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/morning-bid-final-hurdles-of-wild-2026-5058086",
+    "title": "Morning Bid: Final hurdles of wild 2026",
+    "tokens": [
+      "2026",
+      "bid",
+      "final",
+      "hurdles",
+      "morning",
+      "wild"
+    ],
+    "ts": 1796125875.2542336
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
+    "title": "Wall St futures climb amid report Trump mulling Nvidia stake",
+    "tokens": [
+      "climb",
+      "futures",
+      "mulling",
+      "nvidia",
+      "report",
+      "stake",
+      "trump",
+      "wall"
+    ],
+    "ts": 1796125883.48417
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-forward-air-stock-slipping-today-93CH-5058108",
+    "title": "Why is Forward Air stock slipping today?",
+    "tokens": [
+      "air",
+      "forward",
+      "slipping",
+      "stock",
+      "today",
+      "why"
+    ],
+    "ts": 1796125890.891903
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-gaining-today-93CH-5058105",
+    "title": "Why is Meta Platforms stock gaining today?",
+    "tokens": [
+      "gaining",
+      "meta",
+      "platforms",
+      "stock",
+      "today",
+      "why"
+    ],
+    "ts": 1796125899.585041
+  },
+  {
+    "id": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-microchip-technology-stock-price-target-to-85-on-spinoff-93CH-5058104",
+    "title": "Mizuho cuts Microchip Technology stock price target to $85 on spinoff",
+    "tokens": [
+      "cuts",
+      "microchip",
+      "mizuho",
+      "price",
+      "spinoff",
+      "stock",
+      "target",
+      "technology"
+    ],
+    "ts": 1796125907.3843505
+  },
+  {
+    "id": "https://www.investing.com/news/analyst-ratings/bloom-energy-stock-price-target-held-at-351-by-mizuho-on-spacex-fuel-cell-deal-93CH-5058103",
+    "title": "Bloom Energy stock price target held at $351 by Mizuho on SpaceX fuel cell deal",
+    "tokens": [
+      "351",
+      "bloom",
+      "cell",
+      "deal",
+      "energy",
+      "fuel",
+      "held",
+      "mizuho",
+      "price",
+      "spacex",
+      "stock",
+      "target"
+    ],
+    "ts": 1796125916.9776313
+  },
+  {
+    "id": "https://www.investing.com/news/analyst-ratings/mizuho-cuts-rubrik-stock-price-target-to-120-from-125-after-f3q-results-93CH-5058102",
+    "title": "Mizuho cuts Rubrik stock price target to $120 from $125 after F3Q results",
+    "tokens": [
+      "120",
+      "125",
+      "cuts",
+      "f3q",
+      "mizuho",
+      "price",
+      "results",
+      "rubrik",
+      "stock",
+      "target"
+    ],
+    "ts": 1796125924.8175542
+  },
+  {
+    "id": "https://www.investing.com/news/analyst-ratings/ladenburg-thalmann-upgrades-hawaiian-electric-stock-rating-to-neutral-on-valuation-93CH-5058100",
+    "title": "Ladenburg Thalmann upgrades Hawaiian Electric stock rating to Neutral on valuation",
+    "tokens": [
+      "electric",
+      "hawaiian",
+      "ladenburg",
+      "neutral",
+      "rating",
+      "stock",
+      "thalmann",
+      "upgrades",
+      "valuation"
+    ],
+    "ts": 1796125932.5892947
+  },
+  {
+    "id": "https://www.investing.com/news/analyst-ratings/crocs-stock-rating-held-at-neutral-by-btig-after-product-preview-93CH-5058101",
+    "title": "Crocs stock rating held at Neutral by BTIG after product preview",
+    "tokens": [
+      "btig",
+      "crocs",
+      "held",
+      "neutral",
+      "preview",
+      "product",
+      "rating",
+      "stock"
+    ],
+    "ts": 1796125940.087293
+  },
+  {
+    "id": "https://www.investing.com/news/analyst-ratings/mizuho-reiterates-align-technology-stock-rating-after-ceo-meeting-93CH-5058099",
+    "title": "Mizuho reiterates Align Technology stock rating after CEO meeting",
+    "tokens": [
+      "align",
+      "ceo",
+      "meeting",
+      "mizuho",
+      "rating",
+      "reiterates",
+      "stock",
+      "technology"
+    ],
+    "ts": 1796125947.5335433
+  },
+  {
+    "id": "oilprice-news-46213",
+    "title": "India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
+    "tokens": [
+      "back",
+      "bank",
+      "central",
+      "dollar",
+      "india",
+      "oil",
+      "refiners",
+      "rolls",
+      "special",
+      "support"
+    ],
+    "ts": 1796125957.037547
+  },
+  {
+    "id": "oilprice-news-46212",
+    "title": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027",
+    "tokens": [
+      "2027",
+      "bpd",
+      "glut",
+      "massive",
+      "million",
+      "oil",
+      "rystad",
+      "warns"
+    ],
+    "ts": 1796125966.1042786
+  },
+  {
+    "id": "oilprice-article-46213",
+    "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+    "tokens": [
+      "banks",
+      "central",
+      "energy",
+      "global",
+      "high",
+      "hike",
+      "interest",
+      "prices",
+      "rates"
+    ],
+    "ts": 1796125975.1883373
+  },
+  {
+    "id": "oilprice-article-46212",
+    "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+    "tokens": [
+      "bulls",
+      "gas",
+      "natural",
+      "party",
+      "spoiling"
+    ],
+    "ts": 1796125983.9144642
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press591.php",
+    "title": "EIA expects highest natural gas inventories in a decade heading into winter",
+    "tokens": [
+      "decade",
+      "eia",
+      "expects",
+      "gas",
+      "heading",
+      "highest",
+      "inventories",
+      "natural",
+      "winter"
+    ],
+    "ts": 1796125992.552622
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press590.php",
+    "title": "EIA increases global oil production forecast after the opening of the Strait of Hormuz",
+    "tokens": [
+      "eia",
+      "forecast",
+      "global",
+      "hormuz",
+      "increases",
+      "oil",
+      "opening",
+      "production",
+      "strait"
+    ],
+    "ts": 1796126000.2281537
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press589.php",
+    "title": "EIA expects a drop in global oil demand will limit price increases from Hormuz disruptions",
+    "tokens": [
+      "demand",
+      "disruptions",
+      "drop",
+      "eia",
+      "expects",
+      "global",
+      "hormuz",
+      "increases",
+      "limit",
+      "oil",
+      "price"
+    ],
+    "ts": 1796126008.22646
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press588.php",
+    "title": "EIA updates forecast amid continued Mideast disruption; will publish new energy security datasets",
+    "tokens": [
+      "continued",
+      "datasets",
+      "disruption",
+      "eia",
+      "energy",
+      "forecast",
+      "mideast",
+      "publish",
+      "security",
+      "updates"
+    ],
+    "ts": 1796126016.042271
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press587.php",
+    "title": "EIA releases the Annual Energy Outlook 2026",
+    "tokens": [
+      "2026",
+      "annual",
+      "eia",
+      "energy",
+      "outlook",
+      "releases"
+    ],
+    "ts": 1796126024.2379577
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press586.php",
+    "title": "Hormuz closure and related production outages are key drivers in EIA's latest forecast",
+    "tokens": [
+      "closure",
+      "drivers",
+      "eia",
+      "forecast",
+      "hormuz",
+      "key",
+      "latest",
+      "outages",
+      "production",
+      "related"
+    ],
+    "ts": 1796126032.6541476
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press585.php",
+    "title": "EIA launches pilot survey on energy use at data centers",
+    "tokens": [
+      "centers",
+      "data",
+      "eia",
+      "energy",
+      "launches",
+      "pilot",
+      "survey",
+      "use"
+    ],
+    "ts": 1796126041.91839
+  },
+  {
+    "id": "8d38ccc6-ccab-471a-a25a-27acd412dad8",
+    "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+    "tokens": [
+      "000",
+      "2022",
+      "above",
+      "bitcoin",
+      "bounces",
+      "day",
+      "etf",
+      "hit",
+      "month",
+      "ninth",
+      "outflows",
+      "since",
+      "worst"
+    ],
+    "ts": 1796126050.5523508
+  },
+  {
+    "id": "07fa034f-c8ee-42ad-a5a0-2ab7ea4f8c4d",
+    "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+    "tokens": [
+      "blocks",
+      "countries",
+      "crypto",
+      "investors",
+      "months",
+      "purchases",
+      "russia",
+      "six",
+      "unfriendly"
+    ],
+    "ts": 1796126058.3517838
+  },
+  {
+    "id": "3da58e06-bed6-4eb6-9b56-99934e48d248",
+    "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+    "tokens": [
+      "approval",
+      "crypto",
+      "operate",
+      "provider",
+      "registered",
+      "regulatory",
+      "wins",
+      "wisdomtree"
+    ],
+    "ts": 1796126065.880996
+  },
+  {
+    "id": "4b2e31b7-8124-41a7-80bd-31cf71cabbc0",
+    "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+    "tokens": [
+      "000",
+      "anthropic",
+      "bitcoin",
+      "encryption",
+      "jumps",
+      "proves",
+      "reclaims",
+      "scare",
+      "theoretical",
+      "zcash"
+    ],
+    "ts": 1796126074.7243917
+  },
+  {
+    "id": "46893f8b-4105-4eaa-985e-e88b5aab5cf9",
+    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+    "tokens": [
+      "blocks",
+      "faster",
+      "favor",
+      "first",
+      "fixes",
+      "foundry",
+      "holders",
+      "mining",
+      "second",
+      "seeks",
+      "zcash"
+    ],
+    "ts": 1796126082.7656229
+  },
+  {
+    "id": "b99a8552-b333-4cc3-b2fc-ed78a4ac958a",
+    "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+    "tokens": [
+      "450",
+      "against",
+      "bitcoin",
+      "borrows",
+      "btc",
+      "buy",
+      "debt",
+      "media",
+      "million",
+      "off",
+      "pay",
+      "trump",
+      "used"
+    ],
+    "ts": 1796126090.161181
+  },
+  {
+    "id": "f668eab3-db5b-4c68-a592-dde797f83d37",
+    "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+    "tokens": [
+      "anthropic",
+      "attack",
+      "consequences",
+      "encryption",
+      "finds",
+      "poses",
+      "real",
+      "way",
+      "world"
+    ],
+    "ts": 1796126098.1261022
+  },
+  {
+    "id": "299264e3-b7e0-4d3e-99f2-1379c704b4e0",
+    "title": "U.S. Senate committee advances CFTC nominees to final vote",
+    "tokens": [
+      "advances",
+      "cftc",
+      "committee",
+      "final",
+      "nominees",
+      "senate",
+      "vote"
+    ],
+    "ts": 1796126107.6170177
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022",
+    "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+    "tokens": [
+      "2022",
+      "61k",
+      "bitcoin",
+      "june",
+      "loss",
+      "monthly",
+      "price",
+      "rebounds",
+      "since",
+      "worst"
+    ],
+    "ts": 1796126115.6744618
+  },
+  {
+    "id": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts",
+    "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+    "tokens": [
+      "133m",
+      "bank",
+      "crypto",
+      "french",
+      "hack",
+      "linked",
+      "november",
+      "peckshield",
+      "thefts",
+      "tops"
+    ],
+    "ts": 1796126123.3705778
+  },
+  {
+    "id": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow",
+    "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+    "tokens": [
+      "bitcoin",
+      "etfs",
+      "month",
+      "outflows",
+      "post",
+      "record",
+      "worst"
+    ],
+    "ts": 1796126131.7605417
+  },
+  {
+    "id": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales",
+    "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+    "tokens": [
+      "450m",
+      "against",
+      "bitcoin",
+      "borrows",
+      "convertible",
+      "debt",
+      "media",
+      "repay",
+      "trump"
+    ],
+    "ts": 1796126139.573136
+  },
+  {
+    "id": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage",
+    "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+    "tokens": [
+      "bitcoin",
+      "cold",
+      "crypto",
+      "cryptoquant",
+      "exchanges",
+      "hold",
+      "outside",
+      "storage"
+    ],
+    "ts": 1796126147.2830768
+  },
+  {
+    "id": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+    "tokens": [
+      "anthropic",
+      "building",
+      "day",
+      "limit",
+      "models",
+      "speed",
+      "successors",
+      "tests"
+    ],
+    "ts": 1796126155.232085
+  },
+  {
+    "id": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+    "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
+    "tokens": [
+      "cosmos",
+      "emergency",
+      "eyes",
+      "hour",
+      "hub",
+      "restart",
+      "shutdown"
+    ],
+    "ts": 1796126163.5649068
   }
 ]

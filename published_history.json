@@ -1,662 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/company-news/api-group-prices-500-million-senior-notes-due-2032-93CH-5034399",
-    "title": "APi Group prices €500 million senior notes due 2032",
-    "tokens": [
-      "2032",
-      "500",
-      "api",
-      "due",
-      "group",
-      "million",
-      "notes",
-      "prices",
-      "senior"
-    ],
-    "ts": 1794962150.6078231
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/saluda-medical-at-bell-potter-healthcare-conference-growth-but-cash-burn-remains-93CH-5034397",
-    "title": "Saluda Medical at Bell Potter Healthcare Conference: growth, but cash burn remains",
-    "tokens": [
-      "bell",
-      "burn",
-      "cash",
-      "conference",
-      "growth",
-      "healthcare",
-      "medical",
-      "potter",
-      "remains",
-      "saluda"
-    ],
-    "ts": 1794962158.976064
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/shionogi-completes-intrabio-acquisition-for-2-billion-93CH-5034395",
-    "title": "Shionogi completes IntraBio acquisition for $2 billion",
-    "tokens": [
-      "acquisition",
-      "billion",
-      "completes",
-      "intrabio",
-      "shionogi"
-    ],
-    "ts": 1794962166.7347083
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/us-stock-futures-jump-as-nvidia-earnings-revive-ai-optimism-5034391",
-    "title": "U.S. stock futures jump as Nvidia earnings revive AI optimism",
-    "tokens": [
-      "earnings",
-      "futures",
-      "jump",
-      "nvidia",
-      "optimism",
-      "revive",
-      "stock"
-    ],
-    "ts": 1794962174.5801272
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/stubhub-director-sameer-bhargava-sells-15-million-in-shares-93CH-5034390",
-    "title": "StubHub director Sameer Bhargava sells $1.5 million in shares",
-    "tokens": [
-      "bhargava",
-      "director",
-      "million",
-      "sameer",
-      "sells",
-      "shares",
-      "stubhub"
-    ],
-    "ts": 1794962182.277987
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/amplitude-ceos-spouse-sells-265-in-class-a-common-stock-93CH-5034388",
-    "title": "Amplitude CEO’s spouse sells $265 in class A common stock",
-    "tokens": [
-      "265",
-      "amplitude",
-      "ceo",
-      "class",
-      "common",
-      "sells",
-      "spouse",
-      "stock"
-    ],
-    "ts": 1794962189.3202016
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/stubhub-director-andrew-raab-buys-205-million-in-shares-93CH-5034387",
-    "title": "StubHub director Andrew Raab buys $2.05 million in shares",
-    "tokens": [
-      "andrew",
-      "buys",
-      "director",
-      "million",
-      "raab",
-      "shares",
-      "stubhub"
-    ],
-    "ts": 1794962197.7999835
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/bloom-energy-chief-commercial-officer-joshi-sells-919k-in-shares-93CH-5034385",
-    "title": "Bloom Energy chief commercial officer Joshi sells $919K in shares",
-    "tokens": [
-      "919k",
-      "bloom",
-      "chief",
-      "commercial",
-      "energy",
-      "joshi",
-      "officer",
-      "sells",
-      "shares"
-    ],
-    "ts": 1794962205.2129724
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/factboxmultiple-tech-systems-have-been-crashing-here-is-how-to-protect-yourself-5034376",
-    "title": "Factbox-Multiple tech systems have been crashing. Here is how to protect yourself",
-    "tokens": [
-      "crashing",
-      "factbox",
-      "here",
-      "how",
-      "multiple",
-      "protect",
-      "systems",
-      "tech",
-      "yourself"
-    ],
-    "ts": 1794962212.4960394
-  },
-  {
-    "id": "oilprice-article-46090",
-    "title": "Europe’s LNG Scramble Sends Shockwaves Through Asian Gas Markets",
-    "tokens": [
-      "asian",
-      "europe",
-      "gas",
-      "lng",
-      "markets",
-      "scramble",
-      "sends",
-      "shockwaves",
-      "through"
-    ],
-    "ts": 1794962221.0519903
-  },
-  {
-    "id": "oilprice-article-46089",
-    "title": "Cuba’s Energy Crisis Turns Into a Goldmine for U.S. Fuel Exporters",
-    "tokens": [
-      "crisis",
-      "cuba",
-      "energy",
-      "exporters",
-      "fuel",
-      "goldmine",
-      "turns"
-    ],
-    "ts": 1794962229.0469396
-  },
-  {
-    "id": "oilprice-article-46092",
-    "title": "UK Carbon Capture Keeps Advancing Despite Critics",
-    "tokens": [
-      "advancing",
-      "capture",
-      "carbon",
-      "critics",
-      "despite",
-      "keeps"
-    ],
-    "ts": 1794962237.8136714
-  },
-  {
-    "id": "oilprice-news-46092",
-    "title": "API Shows Substantial Crude Oil, Gasoline Inventory Builds",
-    "tokens": [
-      "api",
-      "builds",
-      "crude",
-      "gasoline",
-      "inventory",
-      "oil",
-      "shows",
-      "substantial"
-    ],
-    "ts": 1794962245.8738127
-  },
-  {
-    "id": "oilprice-article-46087",
-    "title": "China Tests 250-Mile Electric Plane in Major Aviation Milestone",
-    "tokens": [
-      "250",
-      "aviation",
-      "china",
-      "electric",
-      "major",
-      "mile",
-      "milestone",
-      "plane",
-      "tests"
-    ],
-    "ts": 1794962253.726772
-  },
-  {
-    "id": "oilprice-article-46086",
-    "title": "Are Resource Limits Fueling the World's Growing Conflicts?",
-    "tokens": [
-      "conflicts",
-      "fueling",
-      "growing",
-      "limits",
-      "resource",
-      "world"
-    ],
-    "ts": 1794962262.323864
-  },
-  {
-    "id": "oilprice-article-46085",
-    "title": "Gulf Trade With Central Asia Surges as Energy Ties Deepen",
-    "tokens": [
-      "asia",
-      "central",
-      "deepen",
-      "energy",
-      "gulf",
-      "surges",
-      "ties",
-      "trade"
-    ],
-    "ts": 1794962270.0432422
-  },
-  {
-    "id": "oilprice-news-46090",
-    "title": "Reliance Bets $1.6 Billion on India's Biogas Boom",
-    "tokens": [
-      "bets",
-      "billion",
-      "biogas",
-      "boom",
-      "india",
-      "reliance"
-    ],
-    "ts": 1794962274.0581856
-  },
-  {
-    "id": "5f06df2d-f62e-4072-bde4-2e28283e08c5",
-    "title": "Nvidia tops estimates, issues strong guidance; shares rise",
-    "tokens": [
-      "estimates",
-      "guidance",
-      "issues",
-      "nvidia",
-      "rise",
-      "shares",
-      "strong",
-      "tops"
-    ],
-    "ts": 1794962278.0647888
-  },
-  {
-    "id": "68aa13fa-766f-4e89-bfda-45391129401d",
-    "title": "Coinbase CEO says AI agents will account for '99.9%' of transactions within a decade",
-    "tokens": [
-      "account",
-      "agents",
-      "ceo",
-      "coinbase",
-      "decade",
-      "transactions",
-      "within"
-    ],
-    "ts": 1794962286.4181304
-  },
-  {
-    "id": "efa8ded9-2739-4d26-84a0-666d32662112",
-    "title": "Predictions platform Kalshi complies with order to halt Trump mention contracts",
-    "tokens": [
-      "complies",
-      "contracts",
-      "halt",
-      "kalshi",
-      "mention",
-      "order",
-      "platform",
-      "predictions",
-      "trump"
-    ],
-    "ts": 1794962294.0058155
-  },
-  {
-    "id": "https://cointelegraph.com/markets/nvidia-board-rejects-huang-comeback-amid-record-116b-quarter",
-    "title": "Nvidia board rejects Huang comeback despite record $116B quarter",
-    "tokens": [
-      "116b",
-      "board",
-      "comeback",
-      "despite",
-      "huang",
-      "nvidia",
-      "quarter",
-      "record",
-      "rejects"
-    ],
-    "ts": 1794962301.2636611
-  },
-  {
-    "id": "https://cointelegraph.com/news/cftc-kalshi-trump-mention-markets-review",
-    "title": "CFTC halts some Kalshi Trump mention markets over manipulation concerns",
-    "tokens": [
-      "cftc",
-      "concerns",
-      "halts",
-      "kalshi",
-      "manipulation",
-      "markets",
-      "mention",
-      "some",
-      "trump"
-    ],
-    "ts": 1794962308.6668508
-  },
-  {
-    "id": "https://cointelegraph.com/news/maple-finance-15b-assets-target-2027",
-    "title": "Maple Finance CEO targets up to $15B in assets by the end of 2027",
-    "tokens": [
-      "15b",
-      "2027",
-      "assets",
-      "ceo",
-      "end",
-      "finance",
-      "maple",
-      "targets"
-    ],
-    "ts": 1794962315.794698
-  },
-  {
-    "id": "https://cointelegraph.com/news/eastern-europe-crypto-activity-decline-chainalysis",
-    "title": "Eastern Europe crypto flows fall 7.9% as Ukraine draws $12B in stablecoins",
-    "tokens": [
-      "12b",
-      "crypto",
-      "draws",
-      "eastern",
-      "europe",
-      "fall",
-      "flows",
-      "stablecoins",
-      "ukraine"
-    ],
-    "ts": 1794962323.276658
-  },
-  {
-    "id": "WP-MKTW-0005354846",
-    "title": "CoreWeave’s stock pops — even as Nvidia talks up a ‘disciplined’ approach to financing",
-    "tokens": [
-      "approach",
-      "coreweave",
-      "disciplined",
-      "even",
-      "financing",
-      "nvidia",
-      "pops",
-      "stock",
-      "talks"
-    ],
-    "ts": 1794988676.2634308
-  },
-  {
-    "id": "WP-MKTW-0005354752",
-    "title": "Medicare Part B premiums rise due higher healthcare spending",
-    "tokens": [
-      "due",
-      "healthcare",
-      "higher",
-      "medicare",
-      "part",
-      "premiums",
-      "rise",
-      "spending"
-    ],
-    "ts": 1794988686.0200255
-  },
-  {
-    "id": "WP-MKTW-0005354670",
-    "title": "Nvidia’s stock rises as blowout numbers help ease CEO transition fears",
-    "tokens": [
-      "blowout",
-      "ceo",
-      "ease",
-      "fears",
-      "help",
-      "numbers",
-      "nvidia",
-      "rises",
-      "stock",
-      "transition"
-    ],
-    "ts": 1794988695.044472
-  },
-  {
-    "id": "https://www.investing.com/news/earnings/jet2-cuts-winter-seat-capacity-as-fuel-costs-bite-firsthalf-profit-falls-18-5034988",
-    "title": "Jet2 cuts winter seat capacity as fuel costs bite, first-half profit falls 18%",
-    "tokens": [
-      "bite",
-      "capacity",
-      "costs",
-      "cuts",
-      "falls",
-      "first",
-      "fuel",
-      "half",
-      "jet2",
-      "profit",
-      "seat",
-      "winter"
-    ],
-    "ts": 1794988707.4131427
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-to-support-rupiah-5034987",
-    "title": "Indonesia central bank hikes rates to support rupiah",
-    "tokens": [
-      "bank",
-      "central",
-      "hikes",
-      "indonesia",
-      "rates",
-      "rupiah",
-      "support"
-    ],
-    "ts": 1794988717.10888
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/lumentum-president-wupen-yuen-sells-560155-in-shares-93CH-5034986",
-    "title": "Lumentum president Wupen Yuen sells $560,155 in shares",
-    "tokens": [
-      "155",
-      "560",
-      "lumentum",
-      "president",
-      "sells",
-      "shares",
-      "wupen",
-      "yuen"
-    ],
-    "ts": 1794988727.4239135
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-nvidia-stock-keeps-205-price-target-93CH-5034975",
-    "title": "Stifel reiterates Buy on Nvidia stock, keeps $205 price target",
-    "tokens": [
-      "205",
-      "buy",
-      "keeps",
-      "nvidia",
-      "price",
-      "reiterates",
-      "stifel",
-      "stock",
-      "target"
-    ],
-    "ts": 1794988737.0592167
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/jefferies-cuts-nvidia-stock-price-target-on-ceo-transition-uncertainty-93CH-5034976",
-    "title": "Jefferies cuts Nvidia stock price target on CEO transition uncertainty",
-    "tokens": [
-      "ceo",
-      "cuts",
-      "jefferies",
-      "nvidia",
-      "price",
-      "stock",
-      "target",
-      "transition",
-      "uncertainty"
-    ],
-    "ts": 1794988745.9570534
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/enquest-to-sell-uk-upstream-business-to-neo-next-for-960-mln-5034974",
-    "title": "EnQuest to sell UK upstream business to NEO NEXT+ for $960 mln",
-    "tokens": [
-      "960",
-      "business",
-      "enquest",
-      "mln",
-      "neo",
-      "next",
-      "sell",
-      "upstream"
-    ],
-    "ts": 1794988754.5332236
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/us-fracking-hopeful-hires-american-heavyweights-for-sensitive-western-australia-project-5034973",
-    "title": "US fracking hopeful hires American heavyweights for sensitive Western Australia project",
-    "tokens": [
-      "american",
-      "australia",
-      "fracking",
-      "heavyweights",
-      "hires",
-      "hopeful",
-      "project",
-      "sensitive",
-      "western"
-    ],
-    "ts": 1794988764.4053583
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/analysisdeutsche-bank-leaks-test-ceo-sewings-pledge-to-reform-5033810",
-    "title": "Deutsche Bank leaks test CEO Sewing’s pledge to reform",
-    "tokens": [
-      "bank",
-      "ceo",
-      "deutsche",
-      "leaks",
-      "pledge",
-      "reform",
-      "sewing",
-      "test"
-    ],
-    "ts": 1794988773.244306
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/ukraine-strikes-crimean-bridge-for-second-day-as-russia-pounds-kyiv-bridges-5032113",
-    "title": "Ukraine cripples Crimean road bridge in blow to Putin before meeting with Xi and Trump",
-    "tokens": [
-      "before",
-      "blow",
-      "bridge",
-      "crimean",
-      "cripples",
-      "meeting",
-      "putin",
-      "road",
-      "trump",
-      "ukraine"
-    ],
-    "ts": 1794988781.861501
-  },
-  {
-    "id": "https://www.investing.com/news/forex-news/after-63-billion-crypto-heist-binance-plans-foray-into-5-asian-markets-5034971",
-    "title": "After $6.3 billion crypto heist, Binance plans foray into 5 Asian markets",
-    "tokens": [
-      "asian",
-      "billion",
-      "binance",
-      "crypto",
-      "foray",
-      "heist",
-      "markets",
-      "plans"
-    ],
-    "ts": 1794988791.0218408
-  },
-  {
-    "id": "oilprice-news-46095",
-    "title": "Western Australia Wins Battle Over Federal Gas Reservation Scheme",
-    "tokens": [
-      "australia",
-      "battle",
-      "federal",
-      "gas",
-      "reservation",
-      "scheme",
-      "western",
-      "wins"
-    ],
-    "ts": 1794988800.8340933
-  },
-  {
-    "id": "oilprice-news-46093",
-    "title": "Oil Prices Drop Despite Escalating U.S.-Iran Conflict",
-    "tokens": [
-      "conflict",
-      "despite",
-      "drop",
-      "escalating",
-      "iran",
-      "oil",
-      "prices"
-    ],
-    "ts": 1794988810.5453625
-  },
-  {
-    "id": "oilprice-article-46093",
-    "title": "In 45 Days Defense Giants Must Prove Their Magnets Are China-Free",
-    "tokens": [
-      "china",
-      "days",
-      "defense",
-      "free",
-      "giants",
-      "magnets",
-      "must",
-      "prove",
-      "their"
-    ],
-    "ts": 1794988819.849581
-  },
-  {
-    "id": "oilprice-article-46095",
-    "title": "5 Oil and Gas Stocks That Crushed Third-Quarter Earnings Estimates",
-    "tokens": [
-      "crushed",
-      "earnings",
-      "estimates",
-      "gas",
-      "oil",
-      "quarter",
-      "stocks",
-      "third"
-    ],
-    "ts": 1794988829.0260346
-  },
-  {
-    "id": "59d2567b-cacc-4a9c-a604-4846c48c7a23",
-    "title": "Google finds self-running AI hacking tool with Russian comments in its files",
-    "tokens": [
-      "comments",
-      "files",
-      "finds",
-      "google",
-      "hacking",
-      "running",
-      "russian",
-      "self",
-      "tool"
-    ],
-    "ts": 1794988839.3154306
-  },
-  {
-    "id": "725a5c97-80bd-470f-b232-e5586974fd62",
-    "title": "Live updates: Bitcoin stuck near $65,000 as popular 'basis trade' returns dry up",
-    "tokens": [
-      "000",
-      "basis",
-      "bitcoin",
-      "dry",
-      "live",
-      "near",
-      "popular",
-      "returns",
-      "stuck",
-      "trade",
-      "updates"
-    ],
-    "ts": 1794988847.6684601
-  },
-  {
     "id": "584935b1-7985-4f28-b0bf-a024b3f170d9",
     "title": "U.S. judge says Ethereum has ‘no terms of use,’ clears MIT brothers of $25 million fraud",
     "tokens": [
@@ -24027,5 +23370,693 @@
       "wallet"
     ],
     "ts": 1796404067.7826912
+  },
+  {
+    "id": "WP-MKTW-0005385360",
+    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+    "tokens": [
+      "500",
+      "adding",
+      "energy",
+      "healthcare",
+      "ranks",
+      "sectors",
+      "shaking",
+      "stocks",
+      "these"
+    ],
+    "ts": 1796428068.0420225
+  },
+  {
+    "id": "WP-MKTW-0005384027",
+    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "tokens": [
+      "ahead",
+      "berkshire",
+      "buffett",
+      "fan",
+      "hathaway",
+      "here",
+      "investor",
+      "legendary",
+      "lies",
+      "marketwatch",
+      "passing",
+      "warren",
+      "what"
+    ],
+    "ts": 1796428075.539398
+  },
+  {
+    "id": "WP-MKTW-0005383493",
+    "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+    "tokens": [
+      "bets",
+      "fund",
+      "healthcare",
+      "like",
+      "look",
+      "manager",
+      "sector",
+      "stocks",
+      "strong",
+      "these",
+      "thriving"
+    ],
+    "ts": 1796428083.0160642
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/mediaco-holding-amends-loan-agreement-and-discloses-missed-payment-event-93CH-5068324",
+    "title": "MediaCo Holding amends loan agreement and discloses missed payment event",
+    "tokens": [
+      "agreement",
+      "amends",
+      "discloses",
+      "event",
+      "holding",
+      "loan",
+      "mediaco",
+      "missed",
+      "payment"
+    ],
+    "ts": 1796428090.2591195
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/starfighters-space-appoints-piercarlo-ciacchi-as-chief-operations-officer-93CH-5068322",
+    "title": "Starfighters Space appoints Piercarlo Ciacchi as chief operations officer",
+    "tokens": [
+      "appoints",
+      "chief",
+      "ciacchi",
+      "officer",
+      "operations",
+      "piercarlo",
+      "space",
+      "starfighters"
+    ],
+    "ts": 1796428098.5363572
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712",
+    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
+    "tokens": [
+      "fed",
+      "fragile",
+      "interest",
+      "outlook",
+      "rate",
+      "rebound",
+      "set",
+      "stocks",
+      "test"
+    ],
+    "ts": 1796428106.6392357
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/rush-street-interactive-cfo-kyle-sauers-sells-276000-in-stock-93CH-5068319",
+    "title": "Rush Street Interactive CFO Kyle Sauers sells $276,000 in stock",
+    "tokens": [
+      "000",
+      "276",
+      "cfo",
+      "interactive",
+      "kyle",
+      "rush",
+      "sauers",
+      "sells",
+      "stock",
+      "street"
+    ],
+    "ts": 1796428113.7705367
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/xenergy-announces-director-resignation-and-amends-authorized-share-structure-93CH-5068314",
+    "title": "X-Energy announces director resignation and amends authorized share structure",
+    "tokens": [
+      "amends",
+      "announces",
+      "authorized",
+      "director",
+      "energy",
+      "resignation",
+      "share",
+      "structure"
+    ],
+    "ts": 1796428120.8080091
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/porch-group-director-maurice-tulloch-sells-218m-in-common-stock-93CH-5068312",
+    "title": "Porch Group director Maurice Tulloch sells $2.18M in common stock",
+    "tokens": [
+      "18m",
+      "common",
+      "director",
+      "group",
+      "maurice",
+      "porch",
+      "sells",
+      "stock",
+      "tulloch"
+    ],
+    "ts": 1796428128.4857664
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/stubhub-officer-sells-219m-in-class-a-stock-93CH-5068311",
+    "title": "StubHub officer sells $2.19M in class A stock",
+    "tokens": [
+      "19m",
+      "class",
+      "officer",
+      "sells",
+      "stock",
+      "stubhub"
+    ],
+    "ts": 1796428135.9115853
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/porch-group-cfo-shawn-tabak-sells-85624-in-common-stock-93CH-5068310",
+    "title": "Porch Group CFO Shawn Tabak sells $85,624 in common stock",
+    "tokens": [
+      "624",
+      "cfo",
+      "common",
+      "group",
+      "porch",
+      "sells",
+      "shawn",
+      "stock",
+      "tabak"
+    ],
+    "ts": 1796428143.872846
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/ross-stores-executive-sells-733710-in-common-stock-93CH-5068309",
+    "title": "Ross Stores executive sells $733,710 in common stock",
+    "tokens": [
+      "710",
+      "733",
+      "common",
+      "executive",
+      "ross",
+      "sells",
+      "stock",
+      "stores"
+    ],
+    "ts": 1796428150.9009712
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/ftc-grants-early-termination-of-waiting-period-for-adt-merger-with-abode-parent-93CH-5068308",
+    "title": "FTC grants early termination of waiting period for ADT merger with Abode Parent",
+    "tokens": [
+      "abode",
+      "adt",
+      "early",
+      "ftc",
+      "grants",
+      "merger",
+      "parent",
+      "period",
+      "termination",
+      "waiting"
+    ],
+    "ts": 1796428158.6675959
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/prairie-island-indian-community-sues-companies-behind-pfas-1036826204",
+    "title": "Prairie Island Indian Community Sues Companies Behind PFAS",
+    "tokens": [
+      "behind",
+      "community",
+      "companies",
+      "indian",
+      "island",
+      "pfas",
+      "prairie",
+      "sues"
+    ],
+    "ts": 1796428167.4143524
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/previously-unknown-babe-ruth-game-worn-yankees-cap-makes-auction-debut-at-love-of-the-game-auctions-1036826203",
+    "title": "Previously Unknown Babe Ruth Game-Worn Yankees Cap Makes Auction Debut at Love of the Game Auctions",
+    "tokens": [
+      "auction",
+      "auctions",
+      "babe",
+      "cap",
+      "debut",
+      "game",
+      "love",
+      "makes",
+      "previously",
+      "ruth",
+      "unknown",
+      "worn",
+      "yankees"
+    ],
+    "ts": 1796428175.2022004
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/rosen-a-top-ranked-law-firm-encourages-cardinal-infrastructure-group-inc.-investors-to-inquire-about-securities-class-action-investigation-cdnl-1036826133",
+    "title": "ROSEN, A TOP RANKED LAW FIRM, Encourages Cardinal Infrastructure Group Inc. Investors to Inquire About Securities Class Action Investigation - CDNL",
+    "tokens": [
+      "about",
+      "action",
+      "cardinal",
+      "cdnl",
+      "class",
+      "encourages",
+      "firm",
+      "group",
+      "inc",
+      "infrastructure",
+      "inquire",
+      "investigation",
+      "investors",
+      "law",
+      "ranked",
+      "rosen",
+      "securities",
+      "top"
+    ],
+    "ts": 1796428182.9379501
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/estimated-annual-reinvested-capital-gains-distributions-for-etfs-1036826130",
+    "title": "Estimated Annual Reinvested Capital Gains Distributions for ETFs",
+    "tokens": [
+      "annual",
+      "capital",
+      "distributions",
+      "estimated",
+      "etfs",
+      "gains",
+      "reinvested"
+    ],
+    "ts": 1796428191.0570066
+  },
+  {
+    "id": "https://seekingalpha.com/news/4679693-strategy-coinbase-raised-to-neutral-from-sell-at-monness-crespi-hardt?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+    "title": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt",
+    "tokens": [
+      "coinbase",
+      "crespi",
+      "hardt",
+      "monness",
+      "neutral",
+      "raised",
+      "sell",
+      "strategy"
+    ],
+    "ts": 1796428198.6703763
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/statistiques-de-ngociation-consolides-du-groupe-tmx-pour-novembre-2026-1036826134",
+    "title": "Statistiques de négociation consolidées du Groupe TMX pour novembre 2026",
+    "tokens": [
+      "2026",
+      "consolid",
+      "gociation",
+      "groupe",
+      "novembre",
+      "pour",
+      "statistiques",
+      "tmx"
+    ],
+    "ts": 1796428207.0664804
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/tmx-group-consolidated-trading-statistics-november-2026-1036826135",
+    "title": "TMX Group Consolidated Trading Statistics - November 2026",
+    "tokens": [
+      "2026",
+      "consolidated",
+      "group",
+      "november",
+      "statistics",
+      "tmx",
+      "trading"
+    ],
+    "ts": 1796428214.7191157
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/after-federal-peptide-policy-update-nad-raises-different-questions-for-telehealth-patients-1036826132",
+    "title": "After Federal Peptide Policy Update, NAD+ Raises Different Questions for Telehealth Patients",
+    "tokens": [
+      "different",
+      "federal",
+      "nad",
+      "patients",
+      "peptide",
+      "policy",
+      "questions",
+      "raises",
+      "telehealth",
+      "update"
+    ],
+    "ts": 1796428222.4134617
+  },
+  {
+    "id": "https://www.businessinsider.com/goldman-sachs-ai-stocks-to-buy-nvda-mu-adi-2026-12",
+    "title": "Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking",
+    "tokens": [
+      "boom",
+      "buy",
+      "center",
+      "close",
+      "data",
+      "goldman",
+      "nowhere",
+      "peaking",
+      "stocks",
+      "these"
+    ],
+    "ts": 1796428230.070181
+  },
+  {
+    "id": "https://markets.businessinsider.com/news/stocks/cfp-board-promotes-public-trust-with-22-actions-1036826097",
+    "title": "CFP Board Promotes Public Trust With 22 Actions",
+    "tokens": [
+      "actions",
+      "board",
+      "cfp",
+      "promotes",
+      "public",
+      "trust"
+    ],
+    "ts": 1796428238.103302
+  },
+  {
+    "id": "oilprice-article-46261",
+    "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
+    "tokens": [
+      "across",
+      "extraction",
+      "lithium",
+      "method",
+      "mit",
+      "rock",
+      "tops",
+      "types"
+    ],
+    "ts": 1796428246.0042841
+  },
+  {
+    "id": "oilprice-article-46260",
+    "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
+    "tokens": [
+      "asteroids",
+      "beat",
+      "earth",
+      "finds",
+      "mining",
+      "most",
+      "ores",
+      "report",
+      "space"
+    ],
+    "ts": 1796428253.5870638
+  },
+  {
+    "id": "oilprice-article-46265",
+    "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
+    "tokens": [
+      "count",
+      "gas",
+      "mud",
+      "oil",
+      "rig",
+      "still",
+      "stuck"
+    ],
+    "ts": 1796428261.5421805
+  },
+  {
+    "id": "oilprice-news-46265",
+    "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
+    "tokens": [
+      "generation",
+      "germany",
+      "hit",
+      "power",
+      "record",
+      "renewables",
+      "share"
+    ],
+    "ts": 1796428265.5572727
+  },
+  {
+    "id": "oilprice-news-46261",
+    "title": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
+    "tokens": [
+      "balancing",
+      "changes",
+      "cost",
+      "grid",
+      "mulls",
+      "power",
+      "slash",
+      "trade",
+      "wind"
+    ],
+    "ts": 1796428265.5716176
+  },
+  {
+    "id": "oilprice-news-46260",
+    "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
+    "tokens": [
+      "deterrence",
+      "europe",
+      "fleet",
+      "fuel",
+      "meeting",
+      "russia",
+      "shadow",
+      "supply",
+      "targets"
+    ],
+    "ts": 1796428265.585934
+  },
+  {
+    "id": "7e4b32e1-4c8d-4e18-9e63-c64ab48e505a",
+    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+    "tokens": [
+      "bank",
+      "become",
+      "clears",
+      "crypto",
+      "hurdle",
+      "key",
+      "kraken",
+      "parent",
+      "payward",
+      "trust"
+    ],
+    "ts": 1796428269.8396122
+  },
+  {
+    "id": "7cf9ee4a-6b14-4584-bf7a-d777b6f19a19",
+    "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+    "tokens": [
+      "200",
+      "bitcoin",
+      "liquidation",
+      "loan",
+      "media",
+      "million",
+      "plunge",
+      "raises",
+      "risk",
+      "trump"
+    ],
+    "ts": 1796428277.4035478
+  },
+  {
+    "id": "1c8ad351-4a74-4e7e-bea9-8efb33f92e01",
+    "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+    "tokens": [
+      "cftc",
+      "ensure",
+      "interest",
+      "issues",
+      "markets",
+      "prediction",
+      "public",
+      "rule",
+      "trades"
+    ],
+    "ts": 1796428284.8974333
+  },
+  {
+    "id": "a329e87c-c1dd-4da3-8c6a-be2d76f9f08e",
+    "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+    "tokens": [
+      "000",
+      "adds",
+      "bitcoin",
+      "falling",
+      "first",
+      "nearly",
+      "plunge",
+      "three",
+      "time",
+      "under",
+      "years"
+    ],
+    "ts": 1796428291.9438329
+  },
+  {
+    "id": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+    "tokens": [
+      "back",
+      "bitcoin",
+      "buy",
+      "metaplanet",
+      "might",
+      "sell",
+      "stock",
+      "why"
+    ],
+    "ts": 1796428299.463527
+  },
+  {
+    "id": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+    "tokens": [
+      "ban",
+      "days",
+      "delays",
+      "exchange",
+      "fincen",
+      "mexc",
+      "resolution",
+      "seeks",
+      "transfer"
+    ],
+    "ts": 1796428306.808195
+  },
+  {
+    "id": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+    "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+    "tokens": [
+      "android",
+      "binance",
+      "chrome",
+      "could",
+      "expose",
+      "flaw",
+      "passwords",
+      "saved",
+      "users",
+      "warns"
+    ],
+    "ts": 1796428314.1065192
+  },
+  {
+    "id": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec",
+    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+    "tokens": [
+      "could",
+      "exec",
+      "memecoins",
+      "run",
+      "rwas",
+      "solana",
+      "tokenized",
+      "walk"
+    ],
+    "ts": 1796428321.763202
+  },
+  {
+    "id": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
+    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+    "tokens": [
+      "bitcoin",
+      "collapse",
+      "exchange",
+      "ftx",
+      "highest",
+      "inflows",
+      "level",
+      "reach",
+      "since"
+    ],
+    "ts": 1796428329.2495215
+  },
+  {
+    "id": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
+    "title": "Token Terminal to acquire Artemis’ crypto data business",
+    "tokens": [
+      "acquire",
+      "artemis",
+      "business",
+      "crypto",
+      "data",
+      "terminal",
+      "token"
+    ],
+    "ts": 1796428336.3000922
+  },
+  {
+    "id": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
+    "title": "CFTC sets out public-interest test for prediction markets",
+    "tokens": [
+      "cftc",
+      "interest",
+      "markets",
+      "prediction",
+      "public",
+      "sets",
+      "test"
+    ],
+    "ts": 1796428344.0712674
+  },
+  {
+    "id": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision",
+    "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+    "tokens": [
+      "000",
+      "ahead",
+      "decision",
+      "economy",
+      "fed",
+      "jobs",
+      "loses",
+      "november",
+      "rate"
+    ],
+    "ts": 1796428351.2121956
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes",
+    "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+    "tokens": [
+      "50k",
+      "bitcoin",
+      "defends",
+      "ignore",
+      "jobs",
+      "miss",
+      "nvidia",
+      "stocks",
+      "woes"
+    ],
+    "ts": 1796428358.6017773
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "tokens": [
+      "announces",
+      "application",
+      "approval",
+      "bancorp",
+      "board",
+      "federal",
+      "first",
+      "reserve"
+    ],
+    "ts": 1796428365.652689
   }
 ]

@@ -1,385 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/stock-market-news/sweden-stocks-lower-at-close-of-trade-omx-stockholm-30-down-095-5036708",
-    "title": "Sweden stocks lower at close of trade; OMX Stockholm 30 down 0.95%",
-    "tokens": [
-      "close",
-      "lower",
-      "omx",
-      "stockholm",
-      "stocks",
-      "sweden",
-      "trade"
-    ],
-    "ts": 1795021659.6125097
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/opec-speaks-up-for-fossil-fuels-at-cop31-climate-talks-5036493",
-    "title": "OPEC speaks up for fossil fuels at COP31 climate talks",
-    "tokens": [
-      "climate",
-      "cop31",
-      "fossil",
-      "fuels",
-      "opec",
-      "speaks",
-      "talks"
-    ],
-    "ts": 1795021668.5643792
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/finland-stocks-lower-at-close-of-trade-omx-helsinki-25-down-106-5036705",
-    "title": "Finland stocks lower at close of trade; OMX Helsinki 25 down 1.06%",
-    "tokens": [
-      "close",
-      "finland",
-      "helsinki",
-      "lower",
-      "omx",
-      "stocks",
-      "trade"
-    ],
-    "ts": 1795021677.4537253
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/why-is-comfort-systems-usa-stock-rallying-today-93CH-5036704",
-    "title": "Why is Comfort Systems USA stock rallying today?",
-    "tokens": [
-      "comfort",
-      "rallying",
-      "stock",
-      "systems",
-      "today",
-      "usa",
-      "why"
-    ],
-    "ts": 1795021686.3536687
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/why-is-angel-studios-stock-rallying-today-93CH-5036703",
-    "title": "Why is Angel Studios stock rallying today?",
-    "tokens": [
-      "angel",
-      "rallying",
-      "stock",
-      "studios",
-      "today",
-      "why"
-    ],
-    "ts": 1795021695.2984304
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-synektik-posts-record-q4-2026-year-as-stock-slips-93CH-5036702",
-    "title": "Earnings call transcript: Synektik posts record Q4 2026 year as stock slips",
-    "tokens": [
-      "2026",
-      "call",
-      "earnings",
-      "posts",
-      "record",
-      "slips",
-      "stock",
-      "synektik",
-      "transcript",
-      "year"
-    ],
-    "ts": 1795021704.497781
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/why-is-jumia-technologies-stock-plunging-today-93CH-5036701",
-    "title": "Why is Jumia Technologies stock plunging today?",
-    "tokens": [
-      "jumia",
-      "plunging",
-      "stock",
-      "technologies",
-      "today",
-      "why"
-    ],
-    "ts": 1795021712.753512
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/sirenopt-raises-25m-series-a-to-scale-realtime-materials-characterization-for-advanced-manufacturing-1036778915",
-    "title": "SirenOpt Raises $25M Series A to Scale Real-Time Materials Characterization for Advanced Manufacturing",
-    "tokens": [
-      "25m",
-      "advanced",
-      "characterization",
-      "manufacturing",
-      "materials",
-      "raises",
-      "real",
-      "scale",
-      "series",
-      "sirenopt",
-      "time"
-    ],
-    "ts": 1795021721.7121263
-  },
-  {
-    "id": "https://seekingalpha.com/news/4674146-2x-avalanche-etf-declares-0_0069-dividend?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "2x Avalanche ETF declares $0.0069 dividend",
-    "tokens": [
-      "0069",
-      "avalanche",
-      "declares",
-      "dividend",
-      "etf"
-    ],
-    "ts": 1795021729.8568466
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/asante-announces-comprehensive-strategic-review-alongside-operational-turnaround-plan-1036778920",
-    "title": "Asante Announces Comprehensive Strategic Review Alongside Operational Turnaround Plan",
-    "tokens": [
-      "alongside",
-      "announces",
-      "asante",
-      "comprehensive",
-      "operational",
-      "plan",
-      "review",
-      "strategic",
-      "turnaround"
-    ],
-    "ts": 1795021738.2927427
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/xrp-ledger-becomes-first-public-permissionless-layer-1-blockchain-to-have-gl1-architecture-and-resiliency-principles-independently-verified-1036778901",
-    "title": "XRP Ledger becomes first public, permissionless Layer 1 blockchain to have GL1 Architecture and Resiliency principles independently verified",
-    "tokens": [
-      "architecture",
-      "becomes",
-      "blockchain",
-      "first",
-      "gl1",
-      "independently",
-      "layer",
-      "ledger",
-      "permissionless",
-      "principles",
-      "public",
-      "resiliency",
-      "verified",
-      "xrp"
-    ],
-    "ts": 1795021746.749679
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/moleculin-strengthens-global-intellectual-property-portfolio-around-annamycin-secures-korean-patent-allowance-1036778902",
-    "title": "Moleculin Strengthens Global Intellectual Property Portfolio Around Annamycin, Secures Korean Patent Allowance",
-    "tokens": [
-      "allowance",
-      "annamycin",
-      "around",
-      "global",
-      "intellectual",
-      "korean",
-      "moleculin",
-      "patent",
-      "portfolio",
-      "property",
-      "secures",
-      "strengthens"
-    ],
-    "ts": 1795021756.2964804
-  },
-  {
-    "id": "https://seekingalpha.com/news/4674144-c3is-gaap-eps-of--2267-revenue-of-167m?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "C3is GAAP EPS of -$22.67, revenue of $16.7M",
-    "tokens": [
-      "c3is",
-      "eps",
-      "gaap",
-      "revenue"
-    ],
-    "ts": 1795021765.35411
-  },
-  {
-    "id": "https://seekingalpha.com/news/4674133-housing-starts-jump-more-than-expected-in-october-while-permits-increase-less-than-expected?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Housing starts jump more than expected in October, while permits increase less than expected",
-    "tokens": [
-      "expected",
-      "housing",
-      "increase",
-      "jump",
-      "less",
-      "more",
-      "october",
-      "permits",
-      "starts",
-      "while"
-    ],
-    "ts": 1795021773.3113155
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/sos-limited-announces-postponement-of-effective-date-of-1-for-20-reverse-share-split-1036778904",
-    "title": "SOS LIMITED ANNOUNCES POSTPONEMENT OF EFFECTIVE DATE OF 1-FOR-20 REVERSE SHARE SPLIT",
-    "tokens": [
-      "announces",
-      "date",
-      "effective",
-      "limited",
-      "postponement",
-      "reverse",
-      "share",
-      "sos",
-      "split"
-    ],
-    "ts": 1795021782.6096423
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/by-light-secures-foreign-trade-zone-designation-strengthens-u-s-defense-manufacturing-1036778903",
-    "title": "By Light Secures Foreign-Trade Zone Designation, Strengthens U.S. Defense Manufacturing",
-    "tokens": [
-      "defense",
-      "designation",
-      "foreign",
-      "light",
-      "manufacturing",
-      "secures",
-      "strengthens",
-      "trade",
-      "zone"
-    ],
-    "ts": 1795021790.9020643
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/everyrail-issues-seat-reservation-guidance-following-interrail-pass-consolidation-1036778916",
-    "title": "EveryRail Issues Seat-Reservation Guidance Following Interrail Pass Consolidation",
-    "tokens": [
-      "consolidation",
-      "everyrail",
-      "following",
-      "guidance",
-      "interrail",
-      "issues",
-      "pass",
-      "reservation",
-      "seat"
-    ],
-    "ts": 1795021799.237254
-  },
-  {
-    "id": "oilprice-article-46097",
-    "title": "Democrats Could Slow Venezuela’s Push Toward 3 Million Bpd",
-    "tokens": [
-      "bpd",
-      "could",
-      "democrats",
-      "million",
-      "push",
-      "slow",
-      "toward",
-      "venezuela"
-    ],
-    "ts": 1795021809.1224494
-  },
-  {
-    "id": "oilprice-news-46101",
-    "title": "Iran War Set to Hike 2027 UK Energy Bills to Four-Year High",
-    "tokens": [
-      "2027",
-      "bills",
-      "energy",
-      "four",
-      "high",
-      "hike",
-      "iran",
-      "set",
-      "war",
-      "year"
-    ],
-    "ts": 1795021817.6533525
-  },
-  {
-    "id": "oilprice-article-46101",
-    "title": "US Oil Inventories On the Rise",
-    "tokens": [
-      "inventories",
-      "oil",
-      "rise"
-    ],
-    "ts": 1795021826.340828
-  },
-  {
-    "id": "oilprice-news-46097",
-    "title": "China Gas Upsizes Long-Term LNG Supply with U.S. Venture Global",
-    "tokens": [
-      "china",
-      "gas",
-      "global",
-      "lng",
-      "long",
-      "supply",
-      "term",
-      "upsizes",
-      "venture"
-    ],
-    "ts": 1795021836.3991878
-  },
-  {
-    "id": "oilprice-article-46096",
-    "title": "U.S.-Iran Conflict Flares Again as Gulf Nations Brace for Attacks",
-    "tokens": [
-      "again",
-      "attacks",
-      "brace",
-      "conflict",
-      "flares",
-      "gulf",
-      "iran",
-      "nations"
-    ],
-    "ts": 1795021846.9328628
-  },
-  {
-    "id": "oilprice-news-46096",
-    "title": "Fracking Giants Tapped to Drill Gas Project in Western Australia",
-    "tokens": [
-      "australia",
-      "drill",
-      "fracking",
-      "gas",
-      "giants",
-      "project",
-      "tapped",
-      "western"
-    ],
-    "ts": 1795021855.9251142
-  },
-  {
-    "id": "adc7efbf-c665-4160-bdef-2808cff37242",
-    "title": "Crypto Long & Short: Crypto exchanges shouldn’t double as the vault",
-    "tokens": [
-      "crypto",
-      "double",
-      "exchanges",
-      "long",
-      "short",
-      "shouldn",
-      "vault"
-    ],
-    "ts": 1795021864.9907923
-  },
-  {
-    "id": "cb188464-170e-464a-b42c-fab107817069",
-    "title": "German judge proposes dropping Movie2k case if operator hands over $2.56 billion in bitcoin",
-    "tokens": [
-      "billion",
-      "bitcoin",
-      "case",
-      "dropping",
-      "german",
-      "hands",
-      "judge",
-      "movie2k",
-      "operator",
-      "proposes"
-    ],
-    "ts": 1795021874.2161224
-  },
-  {
     "id": "5f6c976d-b5b2-4b36-80f1-097134f685fb",
     "title": "Hong Kong wants banks to use AI to catch crypto crime before money disappears",
     "tokens": [
@@ -24051,5 +23671,416 @@
       "trump"
     ],
     "ts": 1796451294.7813525
+  },
+  {
+    "id": "WP-MKTW-0005384677",
+    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+    "tokens": [
+      "according",
+      "buy",
+      "chokepoint",
+      "fund",
+      "instead",
+      "manager",
+      "one",
+      "stocks",
+      "these",
+      "tired",
+      "whiplash"
+    ],
+    "ts": 1796485280.1889327
+  },
+  {
+    "id": "WP-MKTW-0005378175",
+    "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+    "tokens": [
+      "drinkers",
+      "live",
+      "longer",
+      "might",
+      "moderate",
+      "more",
+      "shows",
+      "study",
+      "wealth",
+      "wine"
+    ],
+    "ts": 1796485287.83067
+  },
+  {
+    "id": "WP-MKTW-0005378235",
+    "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+    "tokens": [
+      "again",
+      "age",
+      "change",
+      "everyone",
+      "full",
+      "may",
+      "need",
+      "now",
+      "retirement",
+      "security",
+      "social"
+    ],
+    "ts": 1796485295.7573502
+  },
+  {
+    "id": "WP-MKTW-0005383997",
+    "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+    "tokens": [
+      "adults",
+      "also",
+      "aren",
+      "buy",
+      "costs",
+      "gen",
+      "homes",
+      "housing",
+      "just",
+      "parents",
+      "pay",
+      "price",
+      "problem",
+      "their",
+      "when",
+      "young"
+    ],
+    "ts": 1796485303.715776
+  },
+  {
+    "id": "WP-MKTW-0005380953",
+    "title": "How to invest your retirement account like Warren Buffett",
+    "tokens": [
+      "account",
+      "buffett",
+      "how",
+      "invest",
+      "like",
+      "retirement",
+      "warren",
+      "your"
+    ],
+    "ts": 1796485311.2776968
+  },
+  {
+    "id": "WP-MKTW-0005383796",
+    "title": "Why has the stock market’s most famous predictor failed?",
+    "tokens": [
+      "failed",
+      "famous",
+      "market",
+      "most",
+      "predictor",
+      "stock",
+      "why"
+    ],
+    "ts": 1796485319.016689
+  },
+  {
+    "id": "WP-MKTW-0005375779",
+    "title": "What it’s like to study abroad — 40 years after graduating from college",
+    "tokens": [
+      "abroad",
+      "college",
+      "graduating",
+      "like",
+      "study",
+      "what",
+      "years"
+    ],
+    "ts": 1796485326.3344848
+  },
+  {
+    "id": "WP-MKTW-0005375662",
+    "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+    "tokens": [
+      "000",
+      "can",
+      "cost",
+      "cross",
+      "don",
+      "earn",
+      "income",
+      "medicare",
+      "much",
+      "threshold",
+      "too",
+      "you"
+    ],
+    "ts": 1796485334.1447058
+  },
+  {
+    "id": "WP-MKTW-0005378352",
+    "title": "What Warren Buffett can teach families about estate planning",
+    "tokens": [
+      "about",
+      "buffett",
+      "can",
+      "estate",
+      "families",
+      "planning",
+      "teach",
+      "warren",
+      "what"
+    ],
+    "ts": 1796485341.7435217
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+    "title": "Bitcoin tumbles 16% to lowest since Jan 2024 on quantum fears, liquidations",
+    "tokens": [
+      "2024",
+      "bitcoin",
+      "fears",
+      "jan",
+      "liquidations",
+      "lowest",
+      "quantum",
+      "since",
+      "tumbles"
+    ],
+    "ts": 1796485349.321634
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681",
+    "title": "Iran says U.S. achieved none of its war aims, claims F-16 downed by own side",
+    "tokens": [
+      "achieved",
+      "aims",
+      "claims",
+      "downed",
+      "iran",
+      "none",
+      "own",
+      "side",
+      "war"
+    ],
+    "ts": 1796485356.8378851
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-332339-in-company-shares-93CH-5068981",
+    "title": "Ceribell CTO Raymond Woo sells $332,339 in company shares",
+    "tokens": [
+      "332",
+      "339",
+      "ceribell",
+      "company",
+      "cto",
+      "raymond",
+      "sells",
+      "shares",
+      "woo"
+    ],
+    "ts": 1796485363.929235
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/sinclair-coo-robert-weisbord-sells-659744-in-company-stock-93CH-5068980",
+    "title": "Sinclair COO Robert Weisbord sells $659,744 in company stock",
+    "tokens": [
+      "659",
+      "744",
+      "company",
+      "coo",
+      "robert",
+      "sells",
+      "sinclair",
+      "stock",
+      "weisbord"
+    ],
+    "ts": 1796485371.1077282
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+    "tokens": [
+      "cryptographic",
+      "ditch",
+      "google",
+      "move",
+      "mozilla",
+      "nsa",
+      "standard",
+      "used",
+      "warning",
+      "widely"
+    ],
+    "ts": 1796485379.0150075
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/ceribell-cfo-scott-blumberg-sells-258716-in-company-stock-93CH-5068973",
+    "title": "Ceribell CFO Scott Blumberg sells $258,716 in company stock",
+    "tokens": [
+      "258",
+      "716",
+      "blumberg",
+      "ceribell",
+      "cfo",
+      "company",
+      "scott",
+      "sells",
+      "stock"
+    ],
+    "ts": 1796485386.7697918
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/ceribell-ceo-sells-over-522000-in-company-stock-93CH-5068974",
+    "title": "Ceribell CEO sells over $522,000 in company stock",
+    "tokens": [
+      "000",
+      "522",
+      "ceo",
+      "ceribell",
+      "company",
+      "sells",
+      "stock"
+    ],
+    "ts": 1796485394.2836032
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
+    "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
+    "tokens": [
+      "bull",
+      "could",
+      "european",
+      "morgan",
+      "rebound",
+      "set",
+      "signal",
+      "stanley",
+      "stocks",
+      "why"
+    ],
+    "ts": 1796485401.400697
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
+    "title": "Teledyne director Michael T. Smith sells $2.02M in common stock",
+    "tokens": [
+      "02m",
+      "common",
+      "director",
+      "michael",
+      "sells",
+      "smith",
+      "stock",
+      "teledyne"
+    ],
+    "ts": 1796485408.3194327
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+    "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+    "tokens": [
+      "ceo",
+      "huang",
+      "jensen",
+      "lawmakers",
+      "left",
+      "many",
+      "nvidia",
+      "queried",
+      "questions",
+      "unanswered",
+      "when"
+    ],
+    "ts": 1796485416.4049563
+  },
+  {
+    "id": "c9443b4d-cca7-4bf3-b4bd-502953d1a95d",
+    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+    "tokens": [
+      "ban",
+      "concerns",
+      "crypto",
+      "delays",
+      "exchange",
+      "fincen",
+      "laundering",
+      "mexc",
+      "money",
+      "transfer"
+    ],
+    "ts": 1796485424.961962
+  },
+  {
+    "id": "91a677e3-d504-47b1-80fe-d6f966ea60f8",
+    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+    "tokens": [
+      "bis",
+      "demand",
+      "dollar",
+      "lifts",
+      "lowers",
+      "paper",
+      "stablecoin",
+      "treasury",
+      "yields"
+    ],
+    "ts": 1796485432.1357605
+  },
+  {
+    "id": "7e8c3c7f-1251-4817-acd1-2723fcbbd0a8",
+    "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+    "tokens": [
+      "based",
+      "blockchain",
+      "crypto",
+      "global",
+      "lottery",
+      "lottura",
+      "powered",
+      "transparent",
+      "unveils"
+    ],
+    "ts": 1796485439.4321795
+  },
+  {
+    "id": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "tokens": [
+      "announces",
+      "binance",
+      "blockchain",
+      "post",
+      "quantum",
+      "security",
+      "upgrade"
+    ],
+    "ts": 1796485446.701013
+  },
+  {
+    "id": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+    "tokens": [
+      "bronx",
+      "charged",
+      "coinbase",
+      "crypto",
+      "fraud",
+      "impersonation",
+      "man",
+      "theft"
+    ],
+    "ts": 1796485453.9139626
+  },
+  {
+    "id": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
+    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+    "tokens": [
+      "25m",
+      "backed",
+      "bitcoin",
+      "call",
+      "cover",
+      "loan",
+      "margin",
+      "media",
+      "report",
+      "transfers",
+      "trump"
+    ],
+    "ts": 1796485461.8574176
   }
 ]

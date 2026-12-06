@@ -1,204 +1,5 @@
 [
   {
-    "id": "https://markets.businessinsider.com/news/stocks/loblaw-november-food-inflation-report-1036781008",
-    "title": "Loblaw November Food Inflation Report",
-    "tokens": [
-      "food",
-      "inflation",
-      "loblaw",
-      "november",
-      "report"
-    ],
-    "ts": 1795044403.3458173
-  },
-  {
-    "id": "https://seekingalpha.com/news/4674482-innovation-beverage-group-gaap-eps-of-0_91-revenue-of-1_8m?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Innovation Beverage Group GAAP EPS of -$0.91, revenue of $1.8M",
-    "tokens": [
-      "beverage",
-      "eps",
-      "gaap",
-      "group",
-      "innovation",
-      "revenue"
-    ],
-    "ts": 1795044411.347224
-  },
-  {
-    "id": "https://seekingalpha.com/news/4674481-eddy-smart-home-solutions-reports-q3-results?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Eddy Smart Home Solutions reports Q3 results",
-    "tokens": [
-      "eddy",
-      "home",
-      "reports",
-      "results",
-      "smart",
-      "solutions"
-    ],
-    "ts": 1795044418.9353006
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/neuronetics-reports-inducement-grant-under-nasdaq-listing-rule-5635-c-4-1036781007",
-    "title": "Neuronetics Reports Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
-    "tokens": [
-      "5635",
-      "grant",
-      "inducement",
-      "listing",
-      "nasdaq",
-      "neuronetics",
-      "reports",
-      "rule",
-      "under"
-    ],
-    "ts": 1795044426.5172987
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-national-trial-counsel-encourages-kinross-gold-corporation-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-kgc-1036781015",
-    "title": "ROSEN, NATIONAL TRIAL COUNSEL, Encourages Kinross Gold Corporation Investors to Secure Counsel Before Important Deadline in Securities Class Action - KGC",
-    "tokens": [
-      "action",
-      "before",
-      "class",
-      "corporation",
-      "counsel",
-      "deadline",
-      "encourages",
-      "gold",
-      "important",
-      "investors",
-      "kgc",
-      "kinross",
-      "national",
-      "rosen",
-      "secure",
-      "securities",
-      "trial"
-    ],
-    "ts": 1795044434.247324
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/northrop-grumman-board-declares-quarterly-dividend-1036780993",
-    "title": "Northrop Grumman Board Declares Quarterly Dividend",
-    "tokens": [
-      "board",
-      "declares",
-      "dividend",
-      "grumman",
-      "northrop",
-      "quarterly"
-    ],
-    "ts": 1795044438.256931
-  },
-  {
-    "id": "oilprice-article-46102",
-    "title": "Equinor Hack Adds to Wave of Cyberattacks on Energy Companies",
-    "tokens": [
-      "adds",
-      "companies",
-      "cyberattacks",
-      "energy",
-      "equinor",
-      "hack",
-      "wave"
-    ],
-    "ts": 1795044443.6598728
-  },
-  {
-    "id": "oilprice-article-46103",
-    "title": "China Burns Less Oil and Coal as the Iran War Reshapes Its Energy Mix",
-    "tokens": [
-      "burns",
-      "china",
-      "coal",
-      "energy",
-      "iran",
-      "less",
-      "mix",
-      "oil",
-      "reshapes",
-      "war"
-    ],
-    "ts": 1795044451.4758945
-  },
-  {
-    "id": "oilprice-article-46105",
-    "title": "Thames Water's Rescue Deal Comes With a Dirty Catch",
-    "tokens": [
-      "catch",
-      "comes",
-      "deal",
-      "dirty",
-      "rescue",
-      "thames",
-      "water"
-    ],
-    "ts": 1795044459.0697987
-  },
-  {
-    "id": "oilprice-article-46099",
-    "title": "Iraq's Border Shutdown With Iran Threatens a Much Bigger Economic Crisis",
-    "tokens": [
-      "bigger",
-      "border",
-      "crisis",
-      "economic",
-      "iran",
-      "iraq",
-      "much",
-      "shutdown",
-      "threatens"
-    ],
-    "ts": 1795044467.6916747
-  },
-  {
-    "id": "oilprice-article-46098",
-    "title": "China Secures Major Gas Deal as Its Influence Grows Across Central Asia",
-    "tokens": [
-      "across",
-      "asia",
-      "central",
-      "china",
-      "deal",
-      "gas",
-      "grows",
-      "influence",
-      "major",
-      "secures"
-    ],
-    "ts": 1795044477.5841887
-  },
-  {
-    "id": "oilprice-article-46100",
-    "title": "Copper Heads for Longest Weekly Losing Streak in Two Years",
-    "tokens": [
-      "copper",
-      "heads",
-      "longest",
-      "losing",
-      "streak",
-      "two",
-      "weekly",
-      "years"
-    ],
-    "ts": 1795044485.749792
-  },
-  {
-    "id": "oilprice-news-46105",
-    "title": "Thiel Doubles Down on Vaca Muerta as Trump Calls Venezuela an “Acquisition”",
-    "tokens": [
-      "acquisition",
-      "calls",
-      "doubles",
-      "muerta",
-      "thiel",
-      "trump",
-      "vaca",
-      "venezuela"
-    ],
-    "ts": 1795044494.1526728
-  },
-  {
     "id": "oilprice-news-46103",
     "title": "Mozambique Approves Exxon’s Redesigned $30 Billion Rovuma LNG Plan",
     "tokens": [
@@ -24150,5 +23951,209 @@
       "second"
     ],
     "ts": 1796527659.1718683
+  },
+  {
+    "id": "WP-MKTW-0005384664",
+    "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+    "tokens": [
+      "500",
+      "analysts",
+      "earnings",
+      "growth",
+      "history",
+      "next",
+      "overestimate",
+      "record",
+      "see",
+      "shows",
+      "tend",
+      "they",
+      "year"
+    ],
+    "ts": 1796559890.7083807
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608",
+    "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
+    "tokens": [
+      "authentic",
+      "banks",
+      "brands",
+      "ipo",
+      "lines",
+      "news",
+      "reports",
+      "sky",
+      "york"
+    ],
+    "ts": 1796559897.6490796
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/dte-energy-executive-chairman-sells-138m-in-common-stock-93CH-5069602",
+    "title": "DTE Energy executive chairman sells $1.38M in common stock",
+    "tokens": [
+      "38m",
+      "chairman",
+      "common",
+      "dte",
+      "energy",
+      "executive",
+      "sells",
+      "stock"
+    ],
+    "ts": 1796559905.2025144
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/rimini-street-surges-63-after-investingpro-fair-value-signal-93CH-5069596",
+    "title": "Rimini Street surges 63% after InvestingPro Fair Value signal",
+    "tokens": [
+      "fair",
+      "investingpro",
+      "rimini",
+      "signal",
+      "street",
+      "surges",
+      "value"
+    ],
+    "ts": 1796559912.0238245
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-cnl-overvalued-before-44-drop-93CH-5069595",
+    "title": "InvestingPro’s Fair Value called CNL overvalued before 44% drop",
+    "tokens": [
+      "before",
+      "called",
+      "cnl",
+      "drop",
+      "fair",
+      "investingpro",
+      "overvalued",
+      "value"
+    ],
+    "ts": 1796559918.5940661
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
+    "title": "Nvidia faces potential accounting restatement over Megaspeed transactions",
+    "tokens": [
+      "accounting",
+      "faces",
+      "megaspeed",
+      "nvidia",
+      "potential",
+      "restatement",
+      "transactions"
+    ],
+    "ts": 1796559925.9885142
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/lb-foster-senior-vp-gregory-lippard-sells-517829-in-stock-93CH-5069588",
+    "title": "L.B. Foster senior vp Gregory Lippard sells $517,829 in stock",
+    "tokens": [
+      "517",
+      "829",
+      "foster",
+      "gregory",
+      "lippard",
+      "sells",
+      "senior",
+      "stock"
+    ],
+    "ts": 1796559932.593641
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/viva-industries-buys-120000-in-rainmaker-worldwide-stock-93CH-5069583",
+    "title": "Viva Industries buys $120,000 in Rainmaker Worldwide stock",
+    "tokens": [
+      "000",
+      "120",
+      "buys",
+      "industries",
+      "rainmaker",
+      "stock",
+      "viva",
+      "worldwide"
+    ],
+    "ts": 1796559940.8883445
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
+    "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
+    "tokens": [
+      "44k",
+      "above",
+      "bitcoin",
+      "grip",
+      "hovers",
+      "losses",
+      "market",
+      "mounting",
+      "overhaul",
+      "security"
+    ],
+    "ts": 1796559947.9940865
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
+    "title": "Ukrainian drones strike Russian factory as cross-border attacks intensify",
+    "tokens": [
+      "attacks",
+      "border",
+      "cross",
+      "drones",
+      "factory",
+      "intensify",
+      "russian",
+      "strike",
+      "ukrainian"
+    ],
+    "ts": 1796559954.6577682
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/stephen-case-buys-56000-in-maui-land--pineapple-stock-93CH-5069579",
+    "title": "Stephen Case buys $56,000 in Maui Land & Pineapple stock",
+    "tokens": [
+      "000",
+      "buys",
+      "case",
+      "land",
+      "maui",
+      "pineapple",
+      "stephen",
+      "stock"
+    ],
+    "ts": 1796559961.3395333
+  },
+  {
+    "id": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
+    "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+    "tokens": [
+      "accounts",
+      "australia",
+      "ban",
+      "cut",
+      "following",
+      "media",
+      "meta",
+      "reuters",
+      "social",
+      "teen"
+    ],
+    "ts": 1796559969.464701
+  },
+  {
+    "id": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+    "tokens": [
+      "anthropic",
+      "cryptography",
+      "faces",
+      "immediate",
+      "openai",
+      "say",
+      "threat",
+      "weaknesses"
+    ],
+    "ts": 1796559976.2542088
   }
 ]

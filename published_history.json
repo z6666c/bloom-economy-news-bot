@@ -1,220 +1,5 @@
 [
   {
-    "id": "WP-MKTW-0005357067",
-    "title": "Can Anthropic’s IPO do for the stock market what Nvidia’s earnings couldn’t?",
-    "tokens": [
-      "anthropic",
-      "can",
-      "couldn",
-      "earnings",
-      "ipo",
-      "market",
-      "nvidia",
-      "stock",
-      "what"
-    ],
-    "ts": 1795095838.1623926
-  },
-  {
-    "id": "WP-MKTW-0005358156",
-    "title": "Deutsche Bank got its dollar call for 2026 wrong. Why it’s shifting tack now.",
-    "tokens": [
-      "2026",
-      "bank",
-      "call",
-      "deutsche",
-      "dollar",
-      "got",
-      "now",
-      "shifting",
-      "tack",
-      "why",
-      "wrong"
-    ],
-    "ts": 1795095847.6519513
-  },
-  {
-    "id": "WP-MKTW-0005355342",
-    "title": "I have two children. How can I turn them into millionaires by the time they retire?",
-    "tokens": [
-      "can",
-      "children",
-      "how",
-      "millionaires",
-      "retire",
-      "them",
-      "they",
-      "time",
-      "turn",
-      "two"
-    ],
-    "ts": 1795095856.6188903
-  },
-  {
-    "id": "WP-MKTW-0005358135",
-    "title": "Alibaba’s cloud business is thriving. But those profits are completely offset by losses from its AI labs.",
-    "tokens": [
-      "alibaba",
-      "business",
-      "cloud",
-      "completely",
-      "labs",
-      "losses",
-      "offset",
-      "profits",
-      "those",
-      "thriving"
-    ],
-    "ts": 1795095866.2789407
-  },
-  {
-    "id": "WP-MKTW-0005358015",
-    "title": "This closely watched investing guru just sold all of his stocks",
-    "tokens": [
-      "all",
-      "closely",
-      "guru",
-      "his",
-      "investing",
-      "just",
-      "sold",
-      "stocks",
-      "watched"
-    ],
-    "ts": 1795095874.6085122
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/truist-reiterates-hold-on-global-payments-stock-86-target-93CH-5039058",
-    "title": "Truist reiterates Hold on Global Payments stock, $86 target",
-    "tokens": [
-      "global",
-      "hold",
-      "payments",
-      "reiterates",
-      "stock",
-      "target",
-      "truist"
-    ],
-    "ts": 1795095883.0070379
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/truist-reiterates-hold-on-expeditors-stock-after-investor-day-93CH-5039057",
-    "title": "Truist reiterates Hold on Expeditors stock after investor day",
-    "tokens": [
-      "day",
-      "expeditors",
-      "hold",
-      "investor",
-      "reiterates",
-      "stock",
-      "truist"
-    ],
-    "ts": 1795095893.5373168
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/truist-reiterates-buy-on-coreweave-stock-cites-pricing-strength-93CH-5039056",
-    "title": "Truist reiterates Buy on CoreWeave stock, cites pricing strength",
-    "tokens": [
-      "buy",
-      "cites",
-      "coreweave",
-      "pricing",
-      "reiterates",
-      "stock",
-      "strength",
-      "truist"
-    ],
-    "ts": 1795095902.2433078
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/truist-holds-construction-partners-stock-rating-at-hold-90-target-93CH-5039055",
-    "title": "Truist holds Construction Partners stock rating at Hold, $90 target",
-    "tokens": [
-      "construction",
-      "hold",
-      "holds",
-      "partners",
-      "rating",
-      "stock",
-      "target",
-      "truist"
-    ],
-    "ts": 1795095910.4988582
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/orascom-q3-2026-slides-us-backlog-doubles-profit-surges-103-93CH-5039054",
-    "title": "Orascom Q3 2026 slides: U.S. backlog doubles, profit surges 103%",
-    "tokens": [
-      "103",
-      "2026",
-      "backlog",
-      "doubles",
-      "orascom",
-      "profit",
-      "slides",
-      "surges"
-    ],
-    "ts": 1795095919.224936
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/truist-reiterates-buy-on-lumexa-imaging-stock-after-meetings-93CH-5039052",
-    "title": "Truist reiterates Buy on Lumexa Imaging stock after meetings",
-    "tokens": [
-      "buy",
-      "imaging",
-      "lumexa",
-      "meetings",
-      "reiterates",
-      "stock",
-      "truist"
-    ],
-    "ts": 1795095929.2500222
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/truist-reiterates-buy-on-walmart-stock-after-strong-q3-results-93CH-5039053",
-    "title": "Truist reiterates Buy on Walmart stock after strong Q3 results",
-    "tokens": [
-      "buy",
-      "reiterates",
-      "results",
-      "stock",
-      "strong",
-      "truist",
-      "walmart"
-    ],
-    "ts": 1795095939.2280369
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/initial-jobless-claims-rise-slightly-exceeding-forecasts-93CH-5039051",
-    "title": "Initial jobless claims rise slightly, exceeding forecasts",
-    "tokens": [
-      "claims",
-      "exceeding",
-      "forecasts",
-      "initial",
-      "jobless",
-      "rise",
-      "slightly"
-    ],
-    "ts": 1795095948.6211867
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/logitech-at-morgan-stanley-conference-margin-gains-offset-soft-spots-93CH-5039045",
-    "title": "Logitech at Morgan Stanley conference: margin gains offset soft spots",
-    "tokens": [
-      "conference",
-      "gains",
-      "logitech",
-      "margin",
-      "morgan",
-      "offset",
-      "soft",
-      "spots",
-      "stanley"
-    ],
-    "ts": 1795095957.4663267
-  },
-  {
     "id": "https://www.investing.com/news/transcripts/cvrx-at-jefferies-global-healthcare-conference-growth-plan-meets-payer-strain-93CH-5039044",
     "title": "CVRx at Jefferies Global Healthcare Conference: growth plan meets payer strain",
     "tokens": [
@@ -24235,5 +24020,217 @@
       "open"
     ],
     "ts": 1796590320.7548647
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/proposed-us-curbs-force-rethink-of-chinabiotech-deals-5069848",
+    "title": "Proposed US curbs force rethink of China biotech deals",
+    "tokens": [
+      "biotech",
+      "china",
+      "curbs",
+      "deals",
+      "force",
+      "proposed",
+      "rethink"
+    ],
+    "ts": 1796609796.3259702
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports-5069847",
+    "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
+    "tokens": [
+      "agent",
+      "alice",
+      "cbs",
+      "fbi",
+      "foreign",
+      "huang",
+      "investigating",
+      "news",
+      "reports",
+      "violations"
+    ],
+    "ts": 1796609805.4520078
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plunging-today-93CH-5069845",
+    "title": "Why is Ingenia Communities stock plunging today?",
+    "tokens": [
+      "communities",
+      "ingenia",
+      "plunging",
+      "stock",
+      "today",
+      "why"
+    ],
+    "ts": 1796609813.3408768
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843",
+    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+    "tokens": [
+      "almost",
+      "bitcoin",
+      "encryption",
+      "hovers",
+      "hurt",
+      "lowest",
+      "threat",
+      "years"
+    ],
+    "ts": 1796609822.4213393
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/ames-national-subsidiary-bank-president-buys-6630-in-company-stock-93CH-5069842",
+    "title": "Ames National subsidiary bank president buys $6,630 in company stock",
+    "tokens": [
+      "630",
+      "ames",
+      "bank",
+      "buys",
+      "company",
+      "national",
+      "president",
+      "stock",
+      "subsidiary"
+    ],
+    "ts": 1796609831.4598532
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/64-and-a-fresh-high-the-aipicked-stock-that-ignored-fridays-jobs-shock-5069838",
+    "title": "+64% and a fresh high: the AI-picked stock that ignored Friday’s jobs shock",
+    "tokens": [
+      "fresh",
+      "friday",
+      "high",
+      "ignored",
+      "jobs",
+      "picked",
+      "shock",
+      "stock"
+    ],
+    "ts": 1796609838.9204688
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/australias-ingenia-says-warburg-pincus-drops-takeover-bid-shares-slide-5069837",
+    "title": "Australia’s Ingenia says Warburg Pincus drops takeover bid, shares slide",
+    "tokens": [
+      "australia",
+      "bid",
+      "drops",
+      "ingenia",
+      "pincus",
+      "shares",
+      "slide",
+      "takeover",
+      "warburg"
+    ],
+    "ts": 1796609847.1420841
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/honda-shares-rise-29-after-report-shikama-to-become-president-5069836",
+    "title": "Honda shares rise 2.9% after report Shikama to become president",
+    "tokens": [
+      "become",
+      "honda",
+      "president",
+      "report",
+      "rise",
+      "shares",
+      "shikama"
+    ],
+    "ts": 1796609855.524433
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/jpmorgan-backs-five-european-business-services-stocks-for-2027-5069835",
+    "title": "JPMorgan backs five European business services stocks for 2027",
+    "tokens": [
+      "2027",
+      "backs",
+      "business",
+      "european",
+      "five",
+      "jpmorgan",
+      "services",
+      "stocks"
+    ],
+    "ts": 1796609863.2293506
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
+    "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+    "tokens": [
+      "attack",
+      "bomb",
+      "car",
+      "gold",
+      "huge",
+      "mine",
+      "minister",
+      "pakistan",
+      "regional",
+      "used"
+    ],
+    "ts": 1796609870.7617252
+  },
+  {
+    "id": "oilprice-article-46259",
+    "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+    "tokens": [
+      "asia",
+      "buy",
+      "coal",
+      "europe",
+      "expensive",
+      "forced",
+      "lng",
+      "turns"
+    ],
+    "ts": 1796609880.0546808
+  },
+  {
+    "id": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "tokens": [
+      "cryptography",
+      "mulls",
+      "nsa",
+      "powered",
+      "research",
+      "restrictions",
+      "reuters"
+    ],
+    "ts": 1796609888.442393
+  },
+  {
+    "id": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "tokens": [
+      "behind",
+      "can",
+      "cash",
+      "cryptography",
+      "longer",
+      "tornado",
+      "trusted"
+    ],
+    "ts": 1796609896.606158
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
+    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "tokens": [
+      "back",
+      "backdoor",
+      "crypto",
+      "did",
+      "digest",
+      "fights",
+      "find",
+      "hodler",
+      "nsa",
+      "secret"
+    ],
+    "ts": 1796609904.4517744
   }
 ]

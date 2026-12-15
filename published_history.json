@@ -1,782 +1,5 @@
 [
   {
-    "id": "oilprice-article-46146",
-    "title": "Climate Finance Dispute Derails COP31 Negotiations",
-    "tokens": [
-      "climate",
-      "cop31",
-      "derails",
-      "dispute",
-      "finance",
-      "negotiations"
-    ],
-    "ts": 1795509395.2296202
-  },
-  {
-    "id": "oilprice-news-46146",
-    "title": "ConocoPhillips to Exit Norway in $4.43 Billion Deal with Vaar Energi",
-    "tokens": [
-      "billion",
-      "conocophillips",
-      "deal",
-      "energi",
-      "exit",
-      "norway",
-      "vaar"
-    ],
-    "ts": 1795509399.239536
-  },
-  {
-    "id": "2219975b-3614-4ee4-afd4-032830aa7d8c",
-    "title": "U.S. CFTC sets policies on event contract data, using crypto to check financial boxes",
-    "tokens": [
-      "boxes",
-      "cftc",
-      "check",
-      "contract",
-      "crypto",
-      "data",
-      "event",
-      "financial",
-      "policies",
-      "sets",
-      "using"
-    ],
-    "ts": 1795509404.361773
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-etfs-bleed-ibit-shares-gain",
-    "title": "Bitcoin ETFs keep bleeding as BlackRock’s IBIT shares gain nearly 5%",
-    "tokens": [
-      "bitcoin",
-      "blackrock",
-      "bleeding",
-      "etfs",
-      "gain",
-      "ibit",
-      "keep",
-      "nearly",
-      "shares"
-    ],
-    "ts": 1795509413.2048914
-  },
-  {
-    "id": "https://cointelegraph.com/markets/why-42-macro-says-its-waiting-to-buy-the-bitcoin-dip",
-    "title": "Why 42 Macro says it’s waiting to buy the Bitcoin dip",
-    "tokens": [
-      "bitcoin",
-      "buy",
-      "dip",
-      "macro",
-      "waiting",
-      "why"
-    ],
-    "ts": 1795509421.0645478
-  },
-  {
-    "id": "https://cointelegraph.com/news/google-wants-make-you-star-your-own-ai-slop-movies",
-    "title": "Google wants to make you the star of your own AI slop movies",
-    "tokens": [
-      "google",
-      "make",
-      "movies",
-      "own",
-      "slop",
-      "star",
-      "wants",
-      "you",
-      "your"
-    ],
-    "ts": 1795509429.3500931
-  },
-  {
-    "id": "https://cointelegraph.com/news/ethereum-foundation-doubles-protocol-security-team-amid-ai-quantum-overhaul",
-    "title": "Ethereum Foundation doubles protocol security team ahead of overhaul",
-    "tokens": [
-      "ahead",
-      "doubles",
-      "ethereum",
-      "foundation",
-      "overhaul",
-      "protocol",
-      "security",
-      "team"
-    ],
-    "ts": 1795509438.0947735
-  },
-  {
-    "id": "WP-MKTW-0005366790",
-    "title": "Anthropic’s stock just broke below its IPO price for the first time",
-    "tokens": [
-      "anthropic",
-      "below",
-      "broke",
-      "first",
-      "ipo",
-      "just",
-      "price",
-      "stock",
-      "time"
-    ],
-    "ts": 1795549366.0184894
-  },
-  {
-    "id": "WP-MKTW-0005367752",
-    "title": "Many people overlook this crucial piece of retirement planning — and it isn’t money",
-    "tokens": [
-      "crucial",
-      "isn",
-      "many",
-      "money",
-      "overlook",
-      "people",
-      "piece",
-      "planning",
-      "retirement"
-    ],
-    "ts": 1795549373.7264237
-  },
-  {
-    "id": "WP-MKTW-0005367191",
-    "title": "Feeling tired and losing your hair? You might have low iron — even if you’ve tested ‘normal’ before.",
-    "tokens": [
-      "before",
-      "even",
-      "feeling",
-      "hair",
-      "iron",
-      "losing",
-      "low",
-      "might",
-      "normal",
-      "tested",
-      "tired",
-      "you",
-      "your"
-    ],
-    "ts": 1795549381.924014
-  },
-  {
-    "id": "WP-MKTW-0005367361",
-    "title": "Visiting Las Vegas is getting too expensive — but don’t blame airfares",
-    "tokens": [
-      "airfares",
-      "blame",
-      "don",
-      "expensive",
-      "getting",
-      "las",
-      "too",
-      "vegas",
-      "visiting"
-    ],
-    "ts": 1795549389.7897894
-  },
-  {
-    "id": "WP-MKTW-0005367088",
-    "title": "Micron’s stock falls as an analyst warns about a future supply glut",
-    "tokens": [
-      "about",
-      "analyst",
-      "falls",
-      "future",
-      "glut",
-      "micron",
-      "stock",
-      "supply",
-      "warns"
-    ],
-    "ts": 1795549398.004654
-  },
-  {
-    "id": "WP-MKTW-0005367141",
-    "title": "Tesla has a ‘legitimate multitrillion-dollar opportunity’ in robotaxis, says former skeptic",
-    "tokens": [
-      "dollar",
-      "former",
-      "legitimate",
-      "multitrillion",
-      "opportunity",
-      "robotaxis",
-      "skeptic",
-      "tesla"
-    ],
-    "ts": 1795549405.8989947
-  },
-  {
-    "id": "WP-MKTW-0005327650",
-    "title": "The wealthiest 10% of Americans are pulling ahead of everyone else. This is what’s making them richer.",
-    "tokens": [
-      "ahead",
-      "americans",
-      "else",
-      "everyone",
-      "making",
-      "pulling",
-      "richer",
-      "them",
-      "wealthiest",
-      "what"
-    ],
-    "ts": 1795549414.4278398
-  },
-  {
-    "id": "WP-MKTW-0005366978",
-    "title": "The AI debt market isn’t convinced the worst is over for investors",
-    "tokens": [
-      "convinced",
-      "debt",
-      "investors",
-      "isn",
-      "market",
-      "worst"
-    ],
-    "ts": 1795549422.849906
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/nvidia-slips-as-investors-assess-risks-surrounding-huangs-return-as-ceo-5047757",
-    "title": "Nvidia slips as investors assess risks surrounding Huang’s return as CEO",
-    "tokens": [
-      "assess",
-      "ceo",
-      "huang",
-      "investors",
-      "nvidia",
-      "return",
-      "risks",
-      "slips",
-      "surrounding"
-    ],
-    "ts": 1795549430.7534306
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/coastlands-capital-buys-406000-in-ibio-shares-93CH-5048911",
-    "title": "Coastlands Capital buys $406,000 in iBio shares",
-    "tokens": [
-      "000",
-      "406",
-      "buys",
-      "capital",
-      "coastlands",
-      "ibio",
-      "shares"
-    ],
-    "ts": 1795549439.0070817
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/argentina-economic-activity-declines-120-in-september-5048896",
-    "title": "Argentina economic activity declines in September for third straight annual drop",
-    "tokens": [
-      "activity",
-      "annual",
-      "argentina",
-      "declines",
-      "drop",
-      "economic",
-      "september",
-      "straight",
-      "third"
-    ],
-    "ts": 1795549446.2258928
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/democrats-aim-to-reverse-trumps-slashes-to-us-food-aid-but-path-unclear-5048908",
-    "title": "Democrats aim to reverse Trump’s slashes to US food aid, but path unclear",
-    "tokens": [
-      "aid",
-      "aim",
-      "democrats",
-      "food",
-      "path",
-      "reverse",
-      "slashes",
-      "trump",
-      "unclear"
-    ],
-    "ts": 1795549454.5954723
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/coreweave-bonds-hit-record-lows-as-ai-trade-concerns-return-5048907",
-    "title": "CoreWeave bonds hit record lows as AI trade concerns return",
-    "tokens": [
-      "bonds",
-      "concerns",
-      "coreweave",
-      "hit",
-      "lows",
-      "record",
-      "return",
-      "trade"
-    ],
-    "ts": 1795549462.5989442
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/curtisswright-announces-ceo-retirement-and-transition-to-executive-chair-93CH-5048906",
-    "title": "Curtiss-Wright announces CEO retirement and transition to executive chair",
-    "tokens": [
-      "announces",
-      "ceo",
-      "chair",
-      "curtiss",
-      "executive",
-      "retirement",
-      "transition",
-      "wright"
-    ],
-    "ts": 1795549470.022834
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/roivant-sciences-stock-hits-alltime-high-at-4251-usd-93CH-5048905",
-    "title": "Roivant Sciences stock hits all-time high at 42.51 USD",
-    "tokens": [
-      "all",
-      "high",
-      "hits",
-      "roivant",
-      "sciences",
-      "stock",
-      "time",
-      "usd"
-    ],
-    "ts": 1795549478.3478847
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/bunge-global-stock-hits-52week-low-at-8809-usd-93CH-5048902",
-    "title": "Bunge Global stock hits 52-week low at 88.09 USD",
-    "tokens": [
-      "bunge",
-      "global",
-      "hits",
-      "low",
-      "stock",
-      "usd",
-      "week"
-    ],
-    "ts": 1795549486.247473
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/citadel-securities-tops-2025-revenue-record-in-9-months-5048899",
-    "title": "Citadel Securities tops 2025 revenue record in 9 months",
-    "tokens": [
-      "2025",
-      "citadel",
-      "months",
-      "record",
-      "revenue",
-      "securities",
-      "tops"
-    ],
-    "ts": 1795549494.3517423
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/colony-bankcorp-officer-buys-9747-in-company-stock-93CH-5048898",
-    "title": "Colony Bankcorp officer buys $9,747 in company stock",
-    "tokens": [
-      "747",
-      "bankcorp",
-      "buys",
-      "colony",
-      "company",
-      "officer",
-      "stock"
-    ],
-    "ts": 1795549501.3486779
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/thanksgiving-cargo-theft-doubles-from-2021-as-verisk-cargonet-warns-of-fraudulent-hires-and-data-center-hardware-being-targeted-1036797129",
-    "title": "Thanksgiving Cargo Theft Doubles from 2021 as Verisk CargoNet Warns of Fraudulent Hires and Data Center Hardware Being Targeted",
-    "tokens": [
-      "2021",
-      "being",
-      "cargo",
-      "cargonet",
-      "center",
-      "data",
-      "doubles",
-      "fraudulent",
-      "hardware",
-      "hires",
-      "targeted",
-      "thanksgiving",
-      "theft",
-      "verisk",
-      "warns"
-    ],
-    "ts": 1795549509.8020582
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/air-quality-pm2-5--premature-death-claims-analyzed-in-the-journal-of-american-physicians-and-surgeons-aaps-1036797130",
-    "title": "Air Quality (PM2.5)-Premature Death Claims Analyzed in the Journal of American Physicians and Surgeons (AAPS)",
-    "tokens": [
-      "aaps",
-      "air",
-      "american",
-      "analyzed",
-      "claims",
-      "death",
-      "journal",
-      "physicians",
-      "pm2",
-      "premature",
-      "quality",
-      "surgeons"
-    ],
-    "ts": 1795549518.4345884
-  },
-  {
-    "id": "https://www.businessinsider.com/favorite-costco-high-protein-foods-from-athlete-2026-11",
-    "title": "I'm a competitive swimmer who follows a high-protein diet. Here are 7 items I always buy at Costco.",
-    "tokens": [
-      "always",
-      "buy",
-      "competitive",
-      "costco",
-      "diet",
-      "follows",
-      "here",
-      "high",
-      "items",
-      "protein",
-      "swimmer",
-      "who"
-    ],
-    "ts": 1795549526.0332654
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/ds-editing-reaches-milestone-of-more-than-1-000-podcasts-edited-each-month-1036795079",
-    "title": "DS Editing Reaches Milestone of More Than 1,000 Podcasts Edited Each Month",
-    "tokens": [
-      "000",
-      "each",
-      "edited",
-      "editing",
-      "milestone",
-      "month",
-      "more",
-      "podcasts",
-      "reaches"
-    ],
-    "ts": 1795549534.0813181
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/millicom-tigo-completes-issuance-of-7-500-900-million-senior-notes-due-2033-1036797126",
-    "title": "Millicom (Tigo) completes issuance of 7.500% $900 million  Senior Notes due 2033",
-    "tokens": [
-      "2033",
-      "500",
-      "900",
-      "completes",
-      "due",
-      "issuance",
-      "millicom",
-      "million",
-      "notes",
-      "senior",
-      "tigo"
-    ],
-    "ts": 1795549542.0448658
-  },
-  {
-    "id": "https://www.businessinsider.com/jensen-huang-wife-lori-huang-relationship-timeline",
-    "title": "Jensen Huang has been married to his wife, Lori, for 41 years. Here's a timeline of their relationship.",
-    "tokens": [
-      "here",
-      "his",
-      "huang",
-      "jensen",
-      "lori",
-      "married",
-      "relationship",
-      "their",
-      "timeline",
-      "wife",
-      "years"
-    ],
-    "ts": 1795549550.34042
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/issa-show-north-america-closes-2026-event-with-robotics-and-autonomous-cleaning-taking-center-stage-1036797127",
-    "title": "ISSA Show North America Closes 2026 Event with Robotics and Autonomous Cleaning Taking Center Stage",
-    "tokens": [
-      "2026",
-      "america",
-      "autonomous",
-      "center",
-      "cleaning",
-      "closes",
-      "event",
-      "issa",
-      "north",
-      "robotics",
-      "show",
-      "stage",
-      "taking"
-    ],
-    "ts": 1795549563.9801705
-  },
-  {
-    "id": "https://www.businessinsider.com/doj-fbi-jensen-huang-investigation-nvidia-dodged-questions-todd-blanche-2026-11",
-    "title": "DOJ's Blanche on Jensen Huang investigation: 'Nvidia is a good corporate citizen'",
-    "tokens": [
-      "blanche",
-      "citizen",
-      "corporate",
-      "doj",
-      "good",
-      "huang",
-      "investigation",
-      "jensen",
-      "nvidia"
-    ],
-    "ts": 1795549571.761094
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/dp-world-expands-cold-chain-logistics-capabilities-at-punta-cana-air-cargo-hub-1036797075",
-    "title": "DP World Expands Cold-Chain Logistics Capabilities at Punta Cana Air Cargo Hub",
-    "tokens": [
-      "air",
-      "cana",
-      "capabilities",
-      "cargo",
-      "chain",
-      "cold",
-      "expands",
-      "hub",
-      "logistics",
-      "punta",
-      "world"
-    ],
-    "ts": 1795549580.5160096
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/qci-helps-casino-resorts-strengthen-cyber-protection-and-operational-resilience-1036797074",
-    "title": "QCI Helps Casino Resorts Strengthen Cyber Protection and Operational Resilience",
-    "tokens": [
-      "casino",
-      "cyber",
-      "helps",
-      "operational",
-      "protection",
-      "qci",
-      "resilience",
-      "resorts",
-      "strengthen"
-    ],
-    "ts": 1795549588.1617188
-  },
-  {
-    "id": "oilprice-article-46150",
-    "title": "Central Asia Pushes Ahead With Regional Electricity Market",
-    "tokens": [
-      "ahead",
-      "asia",
-      "central",
-      "electricity",
-      "market",
-      "pushes",
-      "regional"
-    ],
-    "ts": 1795549597.0834885
-  },
-  {
-    "id": "oilprice-news-46153",
-    "title": "Iraq Refuses to Accept OPEC+ Assessment of its Production Capacity",
-    "tokens": [
-      "accept",
-      "assessment",
-      "capacity",
-      "iraq",
-      "opec",
-      "production",
-      "refuses"
-    ],
-    "ts": 1795549605.5092885
-  },
-  {
-    "id": "oilprice-article-46151",
-    "title": "Canada’s Oilfield Services Sector Is Gearing Up for a Stronger 2027",
-    "tokens": [
-      "2027",
-      "canada",
-      "gearing",
-      "oilfield",
-      "sector",
-      "services",
-      "stronger"
-    ],
-    "ts": 1795549613.8090546
-  },
-  {
-    "id": "oilprice-article-46152",
-    "title": "Europe’s Gas Prices Jumped 163% in a Year",
-    "tokens": [
-      "163",
-      "europe",
-      "gas",
-      "jumped",
-      "prices",
-      "year"
-    ],
-    "ts": 1795549622.2372015
-  },
-  {
-    "id": "oilprice-news-46152",
-    "title": "Saudi Arabia Sees Smaller Economic Slump as More Oil Reaches Market",
-    "tokens": [
-      "arabia",
-      "economic",
-      "market",
-      "more",
-      "oil",
-      "reaches",
-      "saudi",
-      "sees",
-      "slump",
-      "smaller"
-    ],
-    "ts": 1795549630.4590042
-  },
-  {
-    "id": "oilprice-news-46151",
-    "title": "EU to Seek Overhaul of UN Climate Consensus Decisions After COP31 Failure",
-    "tokens": [
-      "climate",
-      "consensus",
-      "cop31",
-      "decisions",
-      "failure",
-      "overhaul",
-      "seek"
-    ],
-    "ts": 1795549638.3991609
-  },
-  {
-    "id": "oilprice-article-46153",
-    "title": "Libya and Iraq Could Be the Next Big Headache for Oil Markets",
-    "tokens": [
-      "big",
-      "could",
-      "headache",
-      "iraq",
-      "libya",
-      "markets",
-      "next",
-      "oil"
-    ],
-    "ts": 1795549646.630656
-  },
-  {
-    "id": "oilprice-article-46149",
-    "title": "Iran Faces a Deepening Natural Gas Crisis Ahead of Winter",
-    "tokens": [
-      "ahead",
-      "crisis",
-      "deepening",
-      "faces",
-      "gas",
-      "iran",
-      "natural",
-      "winter"
-    ],
-    "ts": 1795549655.5415568
-  },
-  {
-    "id": "oilprice-news-46150",
-    "title": "Iraq Seeks Federal Control Over Disputed Kurdistan Oilfields",
-    "tokens": [
-      "control",
-      "disputed",
-      "federal",
-      "iraq",
-      "kurdistan",
-      "oilfields",
-      "seeks"
-    ],
-    "ts": 1795549663.1474013
-  },
-  {
-    "id": "oilprice-news-46149",
-    "title": "South Korea Says Its Crude Supply Is Stable Through the Winter",
-    "tokens": [
-      "crude",
-      "korea",
-      "south",
-      "stable",
-      "supply",
-      "through",
-      "winter"
-    ],
-    "ts": 1795549670.7030323
-  },
-  {
-    "id": "2f6d7574-b893-4139-ad4c-1a59fb7ec5cb",
-    "title": "Utah moves to drop criminal pursuit of Kalshi after the firm halted services there",
-    "tokens": [
-      "criminal",
-      "drop",
-      "firm",
-      "halted",
-      "kalshi",
-      "moves",
-      "pursuit",
-      "services",
-      "there",
-      "utah"
-    ],
-    "ts": 1795549678.7922308
-  },
-  {
-    "id": "56218c3c-35a1-422b-8230-4034c0a23144",
-    "title": "'AI trade never died': Traders see room for market recovery, but bitcoin's participation is another story",
-    "tokens": [
-      "another",
-      "bitcoin",
-      "died",
-      "market",
-      "never",
-      "participation",
-      "recovery",
-      "room",
-      "see",
-      "story",
-      "trade",
-      "traders"
-    ],
-    "ts": 1795549686.2934623
-  },
-  {
-    "id": "129ce8e1-9358-4dd7-8cbb-4b58b24858eb",
-    "title": "Anchorage Digital to unveil new asset-management subsidiary",
-    "tokens": [
-      "anchorage",
-      "asset",
-      "digital",
-      "management",
-      "subsidiary",
-      "unveil"
-    ],
-    "ts": 1795549694.3777044
-  },
-  {
-    "id": "2beaa2c2-0eb2-4322-bd9d-606c501c54b7",
-    "title": "South Korea proposes ending 2017 ICO ban to boost jobs and onshore crypto investment",
-    "tokens": [
-      "2017",
-      "ban",
-      "boost",
-      "crypto",
-      "ending",
-      "ico",
-      "investment",
-      "jobs",
-      "korea",
-      "onshore",
-      "proposes",
-      "south"
-    ],
-    "ts": 1795549702.377941
-  },
-  {
     "id": "1c0980d0-fb7b-406b-80a9-75b0ccb23d7b",
     "title": "Crypto trader Ansem says his wallet was hacked as $2 million in memecoins were sold",
     "tokens": [
@@ -24220,5 +23443,761 @@
       "vitalik"
     ],
     "ts": 1797232493.4070442
+  },
+  {
+    "id": "WP-MKTW-0005392275",
+    "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+    "tokens": [
+      "ago",
+      "can",
+      "her",
+      "jewelry",
+      "late",
+      "mine",
+      "mother",
+      "now",
+      "promised",
+      "proof",
+      "sister",
+      "wants",
+      "what",
+      "years"
+    ],
+    "ts": 1797306039.5919309
+  },
+  {
+    "id": "WP-MKTW-0005392203",
+    "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+    "tokens": [
+      "000",
+      "450",
+      "buy",
+      "cash",
+      "children",
+      "home",
+      "only",
+      "right",
+      "stressed",
+      "three",
+      "wants",
+      "who",
+      "wife"
+    ],
+    "ts": 1797306048.2405481
+  },
+  {
+    "id": "WP-MKTW-0005392995",
+    "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+    "tokens": [
+      "buffett",
+      "charity",
+      "estate",
+      "his",
+      "left",
+      "most",
+      "part",
+      "surprising",
+      "warren"
+    ],
+    "ts": 1797306056.0229762
+  },
+  {
+    "id": "WP-MKTW-0005392967",
+    "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+    "tokens": [
+      "beat",
+      "bring",
+      "could",
+      "earnings",
+      "good",
+      "news",
+      "oracle",
+      "trade",
+      "why"
+    ],
+    "ts": 1797306063.8245783
+  },
+  {
+    "id": "WP-MKTW-0005392921",
+    "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+    "tokens": [
+      "also",
+      "benefits",
+      "most",
+      "proposal",
+      "raise",
+      "security",
+      "social",
+      "taxes",
+      "vulnerable",
+      "would"
+    ],
+    "ts": 1797306071.321102
+  },
+  {
+    "id": "WP-MKTW-0005392941",
+    "title": "Why this stock-market correction still hasn’t hit bottom",
+    "tokens": [
+      "bottom",
+      "correction",
+      "hasn",
+      "hit",
+      "market",
+      "still",
+      "stock",
+      "why"
+    ],
+    "ts": 1797306079.0234668
+  },
+  {
+    "id": "WP-MKTW-0005392524",
+    "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+    "tokens": [
+      "ahead",
+      "analysts",
+      "breaking",
+      "critical",
+      "few",
+      "imminent",
+      "market",
+      "nearing",
+      "point",
+      "rebound",
+      "see",
+      "selloff",
+      "signs",
+      "stock"
+    ],
+    "ts": 1797306086.4164004
+  },
+  {
+    "id": "WP-MKTW-0005392533",
+    "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+    "tokens": [
+      "boeing",
+      "cash",
+      "engine",
+      "fix",
+      "flow",
+      "hits",
+      "ramp",
+      "threatens",
+      "turbulence",
+      "turnaround"
+    ],
+    "ts": 1797306094.4392881
+  },
+  {
+    "id": "WP-MKTW-0005392684",
+    "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+    "tokens": [
+      "beat",
+      "cloud",
+      "deals",
+      "earnings",
+      "jump",
+      "oracle",
+      "shares"
+    ],
+    "ts": 1797306103.246008
+  },
+  {
+    "id": "WP-MKTW-0005392395",
+    "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+    "tokens": [
+      "analyst",
+      "could",
+      "financing",
+      "higher",
+      "neoclouds",
+      "nvidia",
+      "risk",
+      "struggle"
+    ],
+    "ts": 1797306110.4046187
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/mel-williams-sells-40682-in-ridgepost-capital-shares-93CH-5086310",
+    "title": "Mel Williams sells $40,682 in Ridgepost Capital shares",
+    "tokens": [
+      "682",
+      "capital",
+      "mel",
+      "ridgepost",
+      "sells",
+      "shares",
+      "williams"
+    ],
+    "ts": 1797306118.0766077
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/skydance-director-gerald-cardinale-buys-416m-in-stock-93CH-5086311",
+    "title": "Skydance director Gerald Cardinale buys $4.16M in stock",
+    "tokens": [
+      "16m",
+      "buys",
+      "cardinale",
+      "director",
+      "gerald",
+      "skydance",
+      "stock"
+    ],
+    "ts": 1797306125.101411
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/exclusivejapan-to-delay-replacing-aegis-destroyers-as-budget-pressures-bite-sources-say-5086098",
+    "title": "Exclusive-Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
+    "tokens": [
+      "aegis",
+      "bite",
+      "budget",
+      "delay",
+      "destroyers",
+      "exclusive",
+      "japan",
+      "pressures",
+      "replacing",
+      "say",
+      "sources"
+    ],
+    "ts": 1797306132.7093046
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/cummins-board-approves-3b-share-repurchase-program-93CH-5086303",
+    "title": "Cummins board approves $3B share repurchase program",
+    "tokens": [
+      "approves",
+      "board",
+      "cummins",
+      "program",
+      "repurchase",
+      "share"
+    ],
+    "ts": 1797306140.5066726
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/prokidney-raises-105m-in-dual-stock-offerings-for-ckd-therapy-93CH-5086302",
+    "title": "ProKidney raises $105M in dual stock offerings for CKD therapy",
+    "tokens": [
+      "105m",
+      "ckd",
+      "dual",
+      "offerings",
+      "prokidney",
+      "raises",
+      "stock",
+      "therapy"
+    ],
+    "ts": 1797306147.8091068
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/sb-financial-rejoins-russell-3000-and-russell-2000-indexes-93CH-5086301",
+    "title": "SB Financial rejoins Russell 3000 and Russell 2000 indexes",
+    "tokens": [
+      "2000",
+      "3000",
+      "financial",
+      "indexes",
+      "rejoins",
+      "russell"
+    ],
+    "ts": 1797306155.6136484
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/north-haven-pif-completes-merger-with-pif-a-cuts-management-fee-93CH-5086299",
+    "title": "North Haven PIF completes merger with PIF A, cuts management fee",
+    "tokens": [
+      "completes",
+      "cuts",
+      "fee",
+      "haven",
+      "management",
+      "merger",
+      "north",
+      "pif"
+    ],
+    "ts": 1797306162.8771517
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/erasca-plans-300m-stock-offering-to-fund-rd-93CH-5086300",
+    "title": "Erasca plans $300M stock offering to fund R&D",
+    "tokens": [
+      "300m",
+      "erasca",
+      "fund",
+      "offering",
+      "plans",
+      "stock"
+    ],
+    "ts": 1797306170.932162
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/kodiak-sciences-to-release-peak-phase-3-trial-results-today-93CH-5086296",
+    "title": "Kodiak Sciences to release PEAK Phase 3 trial results today",
+    "tokens": [
+      "kodiak",
+      "peak",
+      "phase",
+      "release",
+      "results",
+      "sciences",
+      "today",
+      "trial"
+    ],
+    "ts": 1797306178.5608664
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/technipfmc-names-new-cfo-as-melin-retires-after-31-years-93CH-5086297",
+    "title": "TechnipFMC names new CFO as Melin retires after 31 years",
+    "tokens": [
+      "cfo",
+      "melin",
+      "names",
+      "retires",
+      "technipfmc",
+      "years"
+    ],
+    "ts": 1797306185.6880884
+  },
+  {
+    "id": "oilprice-article-46336",
+    "title": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+    "tokens": [
+      "china",
+      "crude",
+      "demand",
+      "haven",
+      "imports",
+      "oil",
+      "peaked"
+    ],
+    "ts": 1797306194.5941875
+  },
+  {
+    "id": "oilprice-article-46337",
+    "title": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
+    "tokens": [
+      "chemical",
+      "feeding",
+      "industry",
+      "lng",
+      "plant",
+      "starving",
+      "trinidad"
+    ],
+    "ts": 1797306203.5008044
+  },
+  {
+    "id": "oilprice-article-46334",
+    "title": "China’s Shale Oil Bet Pays Off",
+    "tokens": [
+      "bet",
+      "china",
+      "off",
+      "oil",
+      "pays",
+      "shale"
+    ],
+    "ts": 1797306210.6440651
+  },
+  {
+    "id": "oilprice-article-46333",
+    "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
+    "tokens": [
+      "energy",
+      "gulf",
+      "holiday",
+      "linger",
+      "risks",
+      "stocks",
+      "thins",
+      "trading",
+      "watch"
+    ],
+    "ts": 1797306218.8327827
+  },
+  {
+    "id": "oilprice-article-46331",
+    "title": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?",
+    "tokens": [
+      "billon",
+      "business",
+      "buyer",
+      "north",
+      "owns",
+      "sea",
+      "serica",
+      "who"
+    ],
+    "ts": 1797306226.8791232
+  },
+  {
+    "id": "oilprice-article-46335",
+    "title": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption",
+    "tokens": [
+      "ceyhan",
+      "disruption",
+      "faces",
+      "fresh",
+      "iraq",
+      "kirkuk",
+      "pipeline"
+    ],
+    "ts": 1797306234.248156
+  },
+  {
+    "id": "oilprice-article-46329",
+    "title": "Dr. Copper Is Flashing a Global Recession Warning",
+    "tokens": [
+      "copper",
+      "flashing",
+      "global",
+      "recession",
+      "warning"
+    ],
+    "ts": 1797306242.8787808
+  },
+  {
+    "id": "oilprice-news-46337",
+    "title": "Trump Wants China to Refine American Oil",
+    "tokens": [
+      "american",
+      "china",
+      "oil",
+      "refine",
+      "trump",
+      "wants"
+    ],
+    "ts": 1797306250.8799984
+  },
+  {
+    "id": "oilprice-article-46332",
+    "title": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?",
+    "tokens": [
+      "2018",
+      "iranian",
+      "just",
+      "oil",
+      "really",
+      "repeating",
+      "stopped"
+    ],
+    "ts": 1797306258.145616
+  },
+  {
+    "id": "oilprice-news-46334",
+    "title": "India’s Midwest Energy to Boost Domestic Rare Earth Output",
+    "tokens": [
+      "boost",
+      "domestic",
+      "earth",
+      "energy",
+      "india",
+      "midwest",
+      "output",
+      "rare"
+    ],
+    "ts": 1797306265.8851514
+  },
+  {
+    "id": "d2f064f5-6484-42c4-959f-3391176303b8",
+    "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+    "tokens": [
+      "cftc",
+      "four",
+      "interest",
+      "markets",
+      "prediction",
+      "public",
+      "rule",
+      "states",
+      "sue",
+      "twenty"
+    ],
+    "ts": 1797306274.1148396
+  },
+  {
+    "id": "d45cb4de-510a-4a1e-ae11-9f3a743ac025",
+    "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+    "tokens": [
+      "action",
+      "application",
+      "issuers",
+      "occ",
+      "opens",
+      "rapid",
+      "stablecoin",
+      "urges",
+      "window"
+    ],
+    "ts": 1797306281.64963
+  },
+  {
+    "id": "f32ac3eb-5222-4bae-954b-376dc70fedfd",
+    "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+    "tokens": [
+      "betting",
+      "court",
+      "door",
+      "halt",
+      "kalshi",
+      "massachusetts",
+      "opens",
+      "sports",
+      "state",
+      "top"
+    ],
+    "ts": 1797306289.0540926
+  },
+  {
+    "id": "0808b443-ce8f-4d02-a34b-e62c4038d680",
+    "title": "In the age of AI, cryptography cannot stand still",
+    "tokens": [
+      "age",
+      "cannot",
+      "cryptography",
+      "stand",
+      "still"
+    ],
+    "ts": 1797306296.5236964
+  },
+  {
+    "id": "224d0e72-dfdf-4f00-bd27-478e8a6e5fdc",
+    "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+    "tokens": [
+      "bitcoin",
+      "bounced",
+      "could",
+      "history",
+      "lows",
+      "months",
+      "recovery",
+      "suggests",
+      "take"
+    ],
+    "ts": 1797306305.146177
+  },
+  {
+    "id": "cc461e14-486e-4eb3-85f0-9b06a961c4f1",
+    "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+    "tokens": [
+      "2027",
+      "bank",
+      "could",
+      "crypto",
+      "firms",
+      "houlihan",
+      "investment",
+      "ipo",
+      "lokey",
+      "market",
+      "more",
+      "push",
+      "sell",
+      "tough"
+    ],
+    "ts": 1797306312.7758763
+  },
+  {
+    "id": "9c228b20-acdb-4b64-b531-99748edfc0f8",
+    "title": "The bond market is trying to tell us something. Risk assets may not like it",
+    "tokens": [
+      "assets",
+      "bond",
+      "like",
+      "market",
+      "may",
+      "risk",
+      "something",
+      "tell",
+      "trying"
+    ],
+    "ts": 1797306321.0692835
+  },
+  {
+    "id": "a32ccf1b-d9b3-430e-ab19-8899d36faa16",
+    "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+    "tokens": [
+      "bitmart",
+      "board",
+      "cayman",
+      "control",
+      "court",
+      "hands",
+      "islands",
+      "liquidators",
+      "power",
+      "provisional",
+      "strips"
+    ],
+    "ts": 1797306328.6852086
+  },
+  {
+    "id": "6c28905c-b082-467f-9ece-ec40a33a98cb",
+    "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+    "tokens": [
+      "backed",
+      "billion",
+      "imports",
+      "kremlin",
+      "pay",
+      "russian",
+      "tether",
+      "took",
+      "usdt"
+    ],
+    "ts": 1797306335.870866
+  },
+  {
+    "id": "4b6de954-6c30-4f5b-b511-be5f9300f7a9",
+    "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+    "tokens": [
+      "ahead",
+      "bank",
+      "central",
+      "crypto",
+      "decisions",
+      "ethereum",
+      "glamsterdam",
+      "rate",
+      "test",
+      "week"
+    ],
+    "ts": 1797306343.630732
+  },
+  {
+    "id": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule",
+    "title": "US states sue to block CFTC’s new prediction market rule",
+    "tokens": [
+      "block",
+      "cftc",
+      "market",
+      "prediction",
+      "rule",
+      "states",
+      "sue"
+    ],
+    "ts": 1797306351.6688302
+  },
+  {
+    "id": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers",
+    "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+    "tokens": [
+      "114k",
+      "affecting",
+      "customers",
+      "data",
+      "leaked",
+      "more",
+      "skladon",
+      "trezor"
+    ],
+    "ts": 1797306359.548023
+  },
+  {
+    "id": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
+    "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+    "tokens": [
+      "ban",
+      "contracts",
+      "court",
+      "kalshi",
+      "massachusetts",
+      "sports",
+      "top",
+      "upholds"
+    ],
+    "ts": 1797306367.0032318
+  },
+  {
+    "id": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules",
+    "title": "US regulator kicks off stablecoin licensing under new federal rules",
+    "tokens": [
+      "federal",
+      "kicks",
+      "licensing",
+      "off",
+      "regulator",
+      "rules",
+      "stablecoin",
+      "under"
+    ],
+    "ts": 1797306374.4163034
+  },
+  {
+    "id": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network",
+    "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+    "tokens": [
+      "akira",
+      "disrupts",
+      "following",
+      "network",
+      "ransomware",
+      "seizure",
+      "usdt"
+    ],
+    "ts": 1797306381.6321561
+  },
+  {
+    "id": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities",
+    "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+    "tokens": [
+      "breach",
+      "discloses",
+      "etherscan",
+      "linked",
+      "microsoft",
+      "server",
+      "vulnerabilities"
+    ],
+    "ts": 1797306388.6680903
+  },
+  {
+    "id": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down",
+    "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+    "tokens": [
+      "150m",
+      "apart",
+      "drift",
+      "exchange",
+      "falls",
+      "plan",
+      "recovery",
+      "shuts",
+      "successor"
+    ],
+    "ts": 1797306396.3663478
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
+    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+    "tokens": [
+      "47k",
+      "ahead",
+      "below",
+      "bitcoin",
+      "rise",
+      "slips",
+      "stocks",
+      "talks",
+      "trump"
+    ],
+    "ts": 1797306404.4393666
+  },
+  {
+    "id": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+    "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+    "tokens": [
+      "500",
+      "bitcoin",
+      "buyback",
+      "buys",
+      "limit",
+      "preferred",
+      "raises",
+      "stock",
+      "strategy"
+    ],
+    "ts": 1797306412.660238
   }
 ]

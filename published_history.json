@@ -1,211 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/stock-market-news/exclusivealice-huanglinked-firms-listed-270-million-in-ai-servers-in-china-records-show-5049792",
-    "title": "Exclusive-Alice Huang-linked firms listed $270 million in AI servers in China, records show",
-    "tokens": [
-      "270",
-      "alice",
-      "china",
-      "exclusive",
-      "firms",
-      "huang",
-      "linked",
-      "listed",
-      "million",
-      "records",
-      "servers",
-      "show"
-    ],
-    "ts": 1795666264.7442787
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/gold-eases-as-us-inflation-data-reinforces-fed-ratehike-bets-5051964",
-    "title": "Gold eases as U.S. inflation data reinforces Fed rate-hike bets",
-    "tokens": [
-      "bets",
-      "data",
-      "eases",
-      "fed",
-      "gold",
-      "hike",
-      "inflation",
-      "rate",
-      "reinforces"
-    ],
-    "ts": 1795666274.189172
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/asia-shares-bounce-ai-and-tariffs-lurk-in-background-5051871",
-    "title": "Stocks rally in Asia, unrocked by US tariffs",
-    "tokens": [
-      "asia",
-      "rally",
-      "stocks",
-      "tariffs",
-      "unrocked"
-    ],
-    "ts": 1795666283.9967096
-  },
-  {
-    "id": "oilprice-article-46168",
-    "title": "Labor Shortages Could Derail Canada’s Oil and Gas Growth Momentum",
-    "tokens": [
-      "canada",
-      "could",
-      "derail",
-      "gas",
-      "growth",
-      "labor",
-      "momentum",
-      "oil",
-      "shortages"
-    ],
-    "ts": 1795666294.3218398
-  },
-  {
-    "id": "oilprice-article-46172",
-    "title": "South Africa Eyeing SMRs to Supply 5.2 GW of Nuclear Capacity",
-    "tokens": [
-      "africa",
-      "capacity",
-      "eyeing",
-      "nuclear",
-      "smrs",
-      "south",
-      "supply"
-    ],
-    "ts": 1795666305.1768477
-  },
-  {
-    "id": "oilprice-article-46169",
-    "title": "Oil Traders Ignore Growing Threat to Persian Gulf Supply",
-    "tokens": [
-      "growing",
-      "gulf",
-      "ignore",
-      "oil",
-      "persian",
-      "supply",
-      "threat",
-      "traders"
-    ],
-    "ts": 1795666314.9464695
-  },
-  {
-    "id": "oilprice-news-46172",
-    "title": "U.S.-Backed Consortium Signs Deal for Lukoil's International Oil Empire",
-    "tokens": [
-      "backed",
-      "consortium",
-      "deal",
-      "empire",
-      "international",
-      "lukoil",
-      "oil",
-      "signs"
-    ],
-    "ts": 1795666318.9590237
-  },
-  {
-    "id": "https://cointelegraph.com/news/ai-labs-likely-sitting-on-cryptography-bombshells-computer-scientist-says",
-    "title": "AI labs likely sitting on cryptography ‘bombshells,’ computer scientist says",
-    "tokens": [
-      "bombshells",
-      "computer",
-      "cryptography",
-      "labs",
-      "likely",
-      "scientist",
-      "sitting"
-    ],
-    "ts": 1795666325.1383784
-  },
-  {
-    "id": "WP-MKTW-0005370820",
-    "title": "Futures point to Black Friday gains for Wall Street as global markets welcome U.S. resilience.",
-    "tokens": [
-      "black",
-      "friday",
-      "futures",
-      "gains",
-      "global",
-      "markets",
-      "point",
-      "resilience",
-      "street",
-      "wall",
-      "welcome"
-    ],
-    "ts": 1795701248.218562
-  },
-  {
-    "id": "WP-MKTW-0005365827",
-    "title": "Roth IRA conversions aren’t free money. Watch out for these 5 costly mistakes.",
-    "tokens": [
-      "aren",
-      "conversions",
-      "costly",
-      "free",
-      "ira",
-      "mistakes",
-      "money",
-      "roth",
-      "these",
-      "watch"
-    ],
-    "ts": 1795701256.846146
-  },
-  {
-    "id": "WP-MKTW-0005370948",
-    "title": "Capital preservation rather than chasing the market higher is how hedge funds are negotiating market volatility",
-    "tokens": [
-      "capital",
-      "chasing",
-      "funds",
-      "hedge",
-      "higher",
-      "how",
-      "market",
-      "negotiating",
-      "preservation",
-      "rather",
-      "volatility"
-    ],
-    "ts": 1795701264.5954673
-  },
-  {
-    "id": "WP-MKTW-0005370860",
-    "title": "The tech rout should bottom soon, with a 25% rally for the S&P 500 to follow, says Deutsche Bank",
-    "tokens": [
-      "500",
-      "bank",
-      "bottom",
-      "deutsche",
-      "follow",
-      "rally",
-      "rout",
-      "should",
-      "soon",
-      "tech"
-    ],
-    "ts": 1795701273.0371184
-  },
-  {
-    "id": "WP-MKTW-0005370809",
-    "title": "Is the stock market open for Thanksgiving? The answer might surprise you.",
-    "tokens": [
-      "answer",
-      "market",
-      "might",
-      "open",
-      "stock",
-      "surprise",
-      "thanksgiving",
-      "you"
-    ],
-    "ts": 1795701280.5672069
-  },
-  {
     "id": "https://www.investing.com/news/economy-news/ecb-minutes-show-large-number-of-members-could-have-backed-rate-hike-in-october-5052521",
     "title": "ECB minutes show ’large’ number of members could have backed rate hike in October",
     "tokens": [
@@ -24210,5 +24004,201 @@
       "thresholds"
     ],
     "ts": 1797471312.3187099
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796",
+    "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+    "tokens": [
+      "altria",
+      "bid",
+      "billion",
+      "brands",
+      "imperial",
+      "japan",
+      "rejects",
+      "takeover",
+      "tobacco"
+    ],
+    "ts": 1797493601.4684963
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/australias-anz-escapes-third-strike-over-executive-pay-5091581",
+    "title": "Australia’s ANZ escapes third ’strike’ over executive pay",
+    "tokens": [
+      "anz",
+      "australia",
+      "escapes",
+      "executive",
+      "pay",
+      "strike",
+      "third"
+    ],
+    "ts": 1797493609.9502168
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
+    "title": "ECB to hike interest rates again as investors look ahead to 2027",
+    "tokens": [
+      "2027",
+      "again",
+      "ahead",
+      "ecb",
+      "hike",
+      "interest",
+      "investors",
+      "look",
+      "rates"
+    ],
+    "ts": 1797493618.0906682
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/spacex-eases-musk-lockup-restrictions-so-he-can-fund-child-trump-accounts-5091600",
+    "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
+    "tokens": [
+      "can",
+      "children",
+      "gift",
+      "lock",
+      "musk",
+      "shares",
+      "spacex",
+      "waiver"
+    ],
+    "ts": 1797493626.6487448
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/oxford-industries-evp-buys-267471-in-company-stock-93CH-5091793",
+    "title": "Oxford Industries evp buys $267,471 in company stock",
+    "tokens": [
+      "267",
+      "471",
+      "buys",
+      "company",
+      "evp",
+      "industries",
+      "oxford",
+      "stock"
+    ],
+    "ts": 1797493635.399668
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/odyssey-marine-exploration-director-buys-50040-in-stock-93CH-5091780",
+    "title": "Odyssey Marine Exploration director buys $50,040 in stock",
+    "tokens": [
+      "040",
+      "buys",
+      "director",
+      "exploration",
+      "marine",
+      "odyssey",
+      "stock"
+    ],
+    "ts": 1797493642.6766307
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/abacus-global-management-cao-sells-6445-in-company-stock-93CH-5091779",
+    "title": "Abacus Global Management CAO sells $6,445 in company stock",
+    "tokens": [
+      "445",
+      "abacus",
+      "cao",
+      "company",
+      "global",
+      "management",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797493650.857162
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/leclanche-files-for-debt-restructuring-moratorium-in-switzerland-93CH-5091778",
+    "title": "Leclanché files for debt restructuring moratorium in Switzerland",
+    "tokens": [
+      "debt",
+      "files",
+      "leclanch",
+      "moratorium",
+      "restructuring",
+      "switzerland"
+    ],
+    "ts": 1797493659.4000316
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/stocks-rally-ahead-on-cues-from-wall-street-central-banks-loom-5091426",
+    "title": "Asian stocks rally as AI trades roar back, central banks loom",
+    "tokens": [
+      "asian",
+      "back",
+      "banks",
+      "central",
+      "loom",
+      "rally",
+      "roar",
+      "stocks",
+      "trades"
+    ],
+    "ts": 1797493668.324445
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/peacemakers-turned-preppers-nordics-unite-air-power-to-deter-russia-5091765",
+    "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
+    "tokens": [
+      "air",
+      "deter",
+      "nordics",
+      "peacemakers",
+      "power",
+      "preppers",
+      "russia",
+      "turned",
+      "unite"
+    ],
+    "ts": 1797493676.2785106
+  },
+  {
+    "id": "oilprice-news-46357",
+    "title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+    "tokens": [
+      "day",
+      "drones",
+      "hit",
+      "iraq",
+      "jumps",
+      "off",
+      "oil",
+      "second",
+      "tankers"
+    ],
+    "ts": 1797493681.2387018
+  },
+  {
+    "id": "5c165901-c4b1-492d-969a-67f3c4266a76",
+    "title": "Major privacy coin debuts quantum defenses on its mainnet",
+    "tokens": [
+      "coin",
+      "debuts",
+      "defenses",
+      "mainnet",
+      "major",
+      "privacy",
+      "quantum"
+    ],
+    "ts": 1797493686.0038261
+  },
+  {
+    "id": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+    "tokens": [
+      "cash",
+      "coming",
+      "days",
+      "drake",
+      "exit",
+      "justin",
+      "tornado",
+      "urges",
+      "users"
+    ],
+    "ts": 1797493694.0629108
   }
 ]

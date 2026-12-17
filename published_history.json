@@ -1,452 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/economy-news/ecb-minutes-show-large-number-of-members-could-have-backed-rate-hike-in-october-5052521",
-    "title": "ECB minutes show ’large’ number of members could have backed rate hike in October",
-    "tokens": [
-      "backed",
-      "could",
-      "ecb",
-      "hike",
-      "large",
-      "members",
-      "minutes",
-      "number",
-      "october",
-      "rate",
-      "show"
-    ],
-    "ts": 1795701288.4841938
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/brazils-grupo-fictor-former-bidder-for-banco-master-investigated-in-fraud-probe-source-says-5052520",
-    "title": "Brazil’s Grupo Fictor, former bidder for Banco Master, investigated in fraud probe, source says",
-    "tokens": [
-      "banco",
-      "bidder",
-      "brazil",
-      "fictor",
-      "former",
-      "fraud",
-      "grupo",
-      "investigated",
-      "master",
-      "probe",
-      "source"
-    ],
-    "ts": 1795701295.9679143
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-fluoguide-q3-2024-shares-fall-as-financing-gap-looms-93CH-5052516",
-    "title": "Earnings call transcript: FluoGuide Q3 2024 shares fall as financing gap looms",
-    "tokens": [
-      "2024",
-      "call",
-      "earnings",
-      "fall",
-      "financing",
-      "fluoguide",
-      "gap",
-      "looms",
-      "shares",
-      "transcript"
-    ],
-    "ts": 1795701304.4586418
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/itron-svp-christopher-ware-sells-19638-in-common-stock-93CH-5052515",
-    "title": "Itron svp Christopher Ware sells $19,638 in common stock",
-    "tokens": [
-      "638",
-      "christopher",
-      "common",
-      "itron",
-      "sells",
-      "stock",
-      "svp",
-      "ware"
-    ],
-    "ts": 1795701311.742068
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/itron-executive-donald-l-reeves-iii-sells-56799-in-stock-93CH-5052514",
-    "title": "Itron executive Donald L. Reeves III sells $56,799 in stock",
-    "tokens": [
-      "799",
-      "donald",
-      "executive",
-      "iii",
-      "itron",
-      "reeves",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795701319.448598
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/itron-officer-sells-17368-in-common-stock-93CH-5052513",
-    "title": "Itron officer sells $17,368 in common stock",
-    "tokens": [
-      "368",
-      "common",
-      "itron",
-      "officer",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795701327.250686
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/dollar-steady-as-sliding-yields-temper-safehaven-bid-5051883",
-    "title": "Dollar rally pauses for Thanksgiving",
-    "tokens": [
-      "dollar",
-      "pauses",
-      "rally",
-      "thanksgiving"
-    ],
-    "ts": 1795701334.790142
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/altria-weighs-possible-offer-for-uks-imperial-brands-5052505",
-    "title": "Altria weighs possible offer for UK’s Imperial Brands",
-    "tokens": [
-      "altria",
-      "brands",
-      "imperial",
-      "offer",
-      "possible",
-      "weighs"
-    ],
-    "ts": 1795701342.7554722
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/itron-executive-sells-25066-in-company-stock-93CH-5052509",
-    "title": "Itron executive sells $25,066 in company stock",
-    "tokens": [
-      "066",
-      "company",
-      "executive",
-      "itron",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795701350.9465103
-  },
-  {
-    "id": "oilprice-news-46176",
-    "title": "Dutch Gas Network Operator Proposes Creation of Strategic Reserve",
-    "tokens": [
-      "creation",
-      "dutch",
-      "gas",
-      "network",
-      "operator",
-      "proposes",
-      "reserve",
-      "strategic"
-    ],
-    "ts": 1795701361.0220375
-  },
-  {
-    "id": "oilprice-article-46176",
-    "title": "Oil Prices Rebound as Middle East Supply Fears Return",
-    "tokens": [
-      "east",
-      "fears",
-      "middle",
-      "oil",
-      "prices",
-      "rebound",
-      "return",
-      "supply"
-    ],
-    "ts": 1795701370.087267
-  },
-  {
-    "id": "oilprice-news-46169",
-    "title": "Libya Plans New Oil Bidding Rounds Despite Mounting Security Risks",
-    "tokens": [
-      "bidding",
-      "despite",
-      "libya",
-      "mounting",
-      "oil",
-      "plans",
-      "risks",
-      "rounds",
-      "security"
-    ],
-    "ts": 1795701379.2191927
-  },
-  {
-    "id": "oilprice-news-46168",
-    "title": "Enbridge Eyes $1 Billion Pipeline Deal With Indigenous Communities",
-    "tokens": [
-      "billion",
-      "communities",
-      "deal",
-      "enbridge",
-      "eyes",
-      "indigenous",
-      "pipeline"
-    ],
-    "ts": 1795701387.879879
-  },
-  {
-    "id": "oilprice-news-46167",
-    "title": "Oil Rallies as Hormuz Mine Strikes Rattle Global Markets",
-    "tokens": [
-      "global",
-      "hormuz",
-      "markets",
-      "mine",
-      "oil",
-      "rallies",
-      "rattle",
-      "strikes"
-    ],
-    "ts": 1795701396.7114398
-  },
-  {
-    "id": "51b4bfe9-87dc-4863-a8cd-71dfd7a34f10",
-    "title": "Standard Chartered's Zodia Custody suffers data breach, exposing client information",
-    "tokens": [
-      "breach",
-      "chartered",
-      "client",
-      "custody",
-      "data",
-      "exposing",
-      "information",
-      "standard",
-      "suffers",
-      "zodia"
-    ],
-    "ts": 1795701405.1517045
-  },
-  {
-    "id": "47a460b7-ca39-42d8-9871-47f11cff489c",
-    "title": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
-    "tokens": [
-      "bitcoin",
-      "bleeding",
-      "cash",
-      "etfs",
-      "fed",
-      "help",
-      "unlikely"
-    ],
-    "ts": 1795701413.103792
-  },
-  {
-    "id": "1fab6b4c-e0ff-4eb6-a0c2-5734ea45339c",
-    "title": "Hong Kong-based crypto trading firm Auros is winding down operations",
-    "tokens": [
-      "auros",
-      "based",
-      "crypto",
-      "firm",
-      "hong",
-      "kong",
-      "operations",
-      "trading",
-      "winding"
-    ],
-    "ts": 1795701420.5355732
-  },
-  {
-    "id": "000095d8-36dd-46ea-ba6e-9630312d61f3",
-    "title": "Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving",
-    "tokens": [
-      "bitcoin",
-      "bounce",
-      "changed",
-      "defi",
-      "lead",
-      "little",
-      "marks",
-      "thanksgiving",
-      "tokens"
-    ],
-    "ts": 1795701428.8451996
-  },
-  {
-    "id": "62a16917-e6c1-4ead-99b7-c446af7df3a0",
-    "title": "Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure",
-    "tokens": [
-      "chip",
-      "curbs",
-      "freeze",
-      "nvidia",
-      "pressure",
-      "put",
-      "shipment",
-      "stocks",
-      "under"
-    ],
-    "ts": 1795701437.440186
-  },
-  {
-    "id": "828428a9-80f7-45fc-a651-770b43aa7ba2",
-    "title": "New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech",
-    "tokens": [
-      "against",
-      "attorney",
-      "billion",
-      "crypto",
-      "firm",
-      "founders",
-      "general",
-      "novatech",
-      "ruling",
-      "trading",
-      "wins",
-      "york"
-    ],
-    "ts": 1795701445.5524635
-  },
-  {
-    "id": "8ae8714c-5ddc-484a-9079-727d6fb10143",
-    "title": "$7 billion of bitcoin options expire Friday, and the biggest bets look starkly different from October",
-    "tokens": [
-      "bets",
-      "biggest",
-      "billion",
-      "bitcoin",
-      "different",
-      "expire",
-      "friday",
-      "look",
-      "october",
-      "options",
-      "starkly"
-    ],
-    "ts": 1795701453.3058083
-  },
-  {
-    "id": "bfdf2d36-d2ba-4924-bcc4-dde8d13a0f52",
-    "title": "Zcash developers want users to move $300 million out of an older privacy system",
-    "tokens": [
-      "300",
-      "developers",
-      "million",
-      "move",
-      "older",
-      "privacy",
-      "system",
-      "users",
-      "want",
-      "zcash"
-    ],
-    "ts": 1795701461.0346923
-  },
-  {
-    "id": "fae17de0-92c1-4a31-a8dd-a70d571909f1",
-    "title": "Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route",
-    "tokens": [
-      "000",
-      "bitcoin",
-      "fake",
-      "internet",
-      "miners",
-      "route",
-      "thief",
-      "tricked",
-      "working"
-    ],
-    "ts": 1795701468.739933
-  },
-  {
-    "id": "333fbf70-a260-41d7-8af6-7ad26b61c65a",
-    "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
-    "tokens": [
-      "300",
-      "another",
-      "filings",
-      "fund",
-      "one",
-      "ripple",
-      "sec",
-      "share",
-      "show",
-      "worth"
-    ],
-    "ts": 1795701476.8255463
-  },
-  {
-    "id": "https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities",
-    "title": "Nasdaq exec pushes for common EU rules on tokenized securities",
-    "tokens": [
-      "common",
-      "exec",
-      "nasdaq",
-      "pushes",
-      "rules",
-      "securities",
-      "tokenized"
-    ],
-    "ts": 1795701484.9552581
-  },
-  {
-    "id": "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on",
-    "title": "7 bizarre things crypto whales spent a fortune on",
-    "tokens": [
-      "bizarre",
-      "crypto",
-      "fortune",
-      "spent",
-      "things",
-      "whales"
-    ],
-    "ts": 1795701492.417094
-  },
-  {
-    "id": "https://cointelegraph.com/news/vitalik-buterin-verifiable-chips-hardware-wallet-threats-evolve",
-    "title": "Vitalik Buterin calls for verifiable chips as hardware wallet threats evolve",
-    "tokens": [
-      "buterin",
-      "calls",
-      "chips",
-      "evolve",
-      "hardware",
-      "threats",
-      "verifiable",
-      "vitalik",
-      "wallet"
-    ],
-    "ts": 1795701500.2810745
-  },
-  {
-    "id": "https://cointelegraph.com/news/standard-chartered-zodia-suffers-data-breach",
-    "title": "Standard Chartered’s Zodia Custody suffers data breach",
-    "tokens": [
-      "breach",
-      "chartered",
-      "custody",
-      "data",
-      "standard",
-      "suffers",
-      "zodia"
-    ],
-    "ts": 1795701504.2922924
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-price-talos-warns-thin-thanksgiving-liquidity",
-    "title": "Bitcoin price eyes $61K as Talos warns of thin Thanksgiving liquidity",
-    "tokens": [
-      "61k",
-      "bitcoin",
-      "eyes",
-      "liquidity",
-      "price",
-      "talos",
-      "thanksgiving",
-      "thin",
-      "warns"
-    ],
-    "ts": 1795701508.5283997
-  },
-  {
     "id": "https://cointelegraph.com/news/zcash-users-migrate-zec-supply-sapling-pool-retirement",
     "title": "Zcash devs urge users to migrate 2% of ZEC supply to accelerate Sapling pool retirement",
     "tokens": [
@@ -24200,5 +23753,481 @@
       "users"
     ],
     "ts": 1797493694.0629108
+  },
+  {
+    "id": "WP-MKTW-0005394950",
+    "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+    "tokens": [
+      "bank",
+      "divided",
+      "ecb",
+      "england",
+      "fed",
+      "hikes",
+      "key",
+      "officials",
+      "one",
+      "pauses",
+      "question",
+      "split",
+      "they",
+      "too"
+    ],
+    "ts": 1797519221.3128955
+  },
+  {
+    "id": "WP-MKTW-0005394423",
+    "title": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
+    "tokens": [
+      "aisle",
+      "america",
+      "getting",
+      "makeover",
+      "protein",
+      "quest",
+      "soup",
+      "thanks",
+      "unyielding"
+    ],
+    "ts": 1797519230.3556273
+  },
+  {
+    "id": "WP-MKTW-0005394781",
+    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "tokens": [
+      "000",
+      "brother",
+      "buy",
+      "christmas",
+      "foolish",
+      "gifts",
+      "give",
+      "him",
+      "his",
+      "kids",
+      "money",
+      "needs",
+      "say",
+      "thinks",
+      "wife"
+    ],
+    "ts": 1797519239.7047076
+  },
+  {
+    "id": "WP-MKTW-0005394674",
+    "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+    "tokens": [
+      "could",
+      "future",
+      "here",
+      "huang",
+      "jensen",
+      "lutnick",
+      "matters",
+      "months",
+      "nvidia",
+      "shape",
+      "testimony",
+      "two",
+      "why"
+    ],
+    "ts": 1797519248.433191
+  },
+  {
+    "id": "WP-MKTW-0005394250",
+    "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
+    "tokens": [
+      "advanced",
+      "chips",
+      "defends",
+      "handling",
+      "hearing",
+      "his",
+      "lutnick",
+      "much",
+      "nvidia",
+      "rules",
+      "senate",
+      "stronger",
+      "touting"
+    ],
+    "ts": 1797519257.704124
+  },
+  {
+    "id": "WP-MKTW-0005394908",
+    "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+    "tokens": [
+      "acting",
+      "billion",
+      "fined",
+      "infinite",
+      "just",
+      "kill",
+      "like",
+      "machine",
+      "ordered",
+      "scroll",
+      "slot",
+      "tiktok",
+      "why"
+    ],
+    "ts": 1797519267.9317145
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-cipher-digital-stock-surging-today-93CH-5092974",
+    "title": "Why is Cipher Digital stock surging today?",
+    "tokens": [
+      "cipher",
+      "digital",
+      "stock",
+      "surging",
+      "today",
+      "why"
+    ],
+    "ts": 1797519276.3003833
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/exxon-totalenergies-santosapprove-14-billion-investment-for-papua-lng-project-5092973",
+    "title": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project",
+    "tokens": [
+      "approve",
+      "billion",
+      "exxon",
+      "investment",
+      "lng",
+      "papua",
+      "project",
+      "santos",
+      "totalenergies"
+    ],
+    "ts": 1797519284.8494077
+  },
+  {
+    "id": "https://www.investing.com/news/economic-indicators/us-singlefamily-housing-starts-dive-to-612year-low-in-november-5092963",
+    "title": "US single-family housing starts dive to 6-1/2-year low in November",
+    "tokens": [
+      "dive",
+      "family",
+      "housing",
+      "low",
+      "november",
+      "single",
+      "starts",
+      "year"
+    ],
+    "ts": 1797519293.936782
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/roth-bullish-on-nxp-semiconductors-sees-20-annual-eps-growth-to-2028-5092972",
+    "title": "Roth bullish on NXP Semiconductors, sees 20% annual EPS growth to 2028",
+    "tokens": [
+      "2028",
+      "annual",
+      "bullish",
+      "eps",
+      "growth",
+      "nxp",
+      "roth",
+      "sees",
+      "semiconductors"
+    ],
+    "ts": 1797519303.3091998
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909",
+    "title": "Brazilian director’s death at 30 puts mpox outbreak in spotlight",
+    "tokens": [
+      "brazilian",
+      "death",
+      "director",
+      "mpox",
+      "outbreak",
+      "puts",
+      "spotlight"
+    ],
+    "ts": 1797519311.740116
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/ingles-markets-stock-hits-52week-low-at-6778-usd-93CH-5092971",
+    "title": "Ingles Markets stock hits 52-week low at 67.78 USD",
+    "tokens": [
+      "hits",
+      "ingles",
+      "low",
+      "markets",
+      "stock",
+      "usd",
+      "week"
+    ],
+    "ts": 1797519322.2899988
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/ups-orders-20-boeing-777-freighters-to-support-rising-air-cargo-demand-5092961",
+    "title": "UPS orders 20 Boeing 777 freighters to support rising air cargo demand",
+    "tokens": [
+      "777",
+      "air",
+      "boeing",
+      "cargo",
+      "demand",
+      "freighters",
+      "orders",
+      "rising",
+      "support",
+      "ups"
+    ],
+    "ts": 1797519330.6563256
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-on-chips-boost-lutnick-testimony-in-focus-5092970",
+    "title": "Wall St opens higher on chips boost; Lutnick testimony in focus",
+    "tokens": [
+      "boost",
+      "chips",
+      "focus",
+      "higher",
+      "lutnick",
+      "opens",
+      "testimony",
+      "wall"
+    ],
+    "ts": 1797519339.6702108
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/cipher-digital-jumps-12-on-major-texas-data-center-power-milestone-5092968",
+    "title": "Cipher Digital jumps 12% on major Texas data center power milestone",
+    "tokens": [
+      "center",
+      "cipher",
+      "data",
+      "digital",
+      "jumps",
+      "major",
+      "milestone",
+      "power",
+      "texas"
+    ],
+    "ts": 1797519348.5144544
+  },
+  {
+    "id": "oilprice-news-46356",
+    "title": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
+    "tokens": [
+      "carbon",
+      "china",
+      "decade",
+      "demand",
+      "drop",
+      "emissions",
+      "first",
+      "oil",
+      "set",
+      "slumps"
+    ],
+    "ts": 1797519358.013814
+  },
+  {
+    "id": "oilprice-news-46351",
+    "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+    "tokens": [
+      "attacks",
+      "fears",
+      "glut",
+      "oil",
+      "overshadow",
+      "prices",
+      "rise",
+      "tanker"
+    ],
+    "ts": 1797519367.2841473
+  },
+  {
+    "id": "e56439d5-b246-4280-80fb-d9da5898047a",
+    "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+    "tokens": [
+      "bets",
+      "capital",
+      "companies",
+      "help",
+      "ipo",
+      "kraken",
+      "parent",
+      "private",
+      "raise",
+      "tokenization",
+      "without"
+    ],
+    "ts": 1797519375.5440576
+  },
+  {
+    "id": "90ed711d-1966-4b9b-903b-5ae4a137af26",
+    "title": "Bitcoin's scariest signal is here and it has a bullish history",
+    "tokens": [
+      "bitcoin",
+      "bullish",
+      "here",
+      "history",
+      "scariest",
+      "signal"
+    ],
+    "ts": 1797519383.8236518
+  },
+  {
+    "id": "b79511ac-7b1a-495c-a52b-496c5319f65d",
+    "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+    "tokens": [
+      "000",
+      "bitcoin",
+      "dollar",
+      "eases",
+      "live",
+      "rally",
+      "reclaims",
+      "stocks",
+      "tech",
+      "updates"
+    ],
+    "ts": 1797519392.2162278
+  },
+  {
+    "id": "cc25c902-7470-4ed7-aa20-63f2ab9c197a",
+    "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+    "tokens": [
+      "bear",
+      "bitcoin",
+      "depths",
+      "even",
+      "futures",
+      "here",
+      "leaving",
+      "market",
+      "matters",
+      "nobody",
+      "why"
+    ],
+    "ts": 1797519400.9394176
+  },
+  {
+    "id": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+    "tokens": [
+      "10b",
+      "2026",
+      "chainalysis",
+      "crypto",
+      "hits",
+      "record",
+      "reshapes",
+      "security",
+      "theft",
+      "threats"
+    ],
+    "ts": 1797519410.0195355
+  },
+  {
+    "id": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
+    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+    "tokens": [
+      "2027",
+      "billions",
+      "crypto",
+      "etfs",
+      "face",
+      "outflows",
+      "recovery",
+      "uncertain"
+    ],
+    "ts": 1797519419.8828058
+  },
+  {
+    "id": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
+    "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+    "tokens": [
+      "engine",
+      "find",
+      "growth",
+      "memecoins",
+      "stocks",
+      "tokenized",
+      "unlikely"
+    ],
+    "ts": 1797519428.4277575
+  },
+  {
+    "id": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft",
+    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+    "tokens": [
+      "500m",
+      "claims",
+      "crypto",
+      "fireblocks",
+      "potential",
+      "prevented",
+      "security",
+      "theft",
+      "tool"
+    ],
+    "ts": 1797519437.191594
+  },
+  {
+    "id": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality",
+    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+    "tokens": [
+      "2027",
+      "block",
+      "eyes",
+      "finality",
+      "founder",
+      "quantum",
+      "resistant",
+      "solana"
+    ],
+    "ts": 1797519445.6446035
+  },
+  {
+    "id": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+    "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+    "tokens": [
+      "22nd",
+      "adopts",
+      "crypto",
+      "firms",
+      "package",
+      "russia",
+      "sanctions",
+      "targeting"
+    ],
+    "ts": 1797519454.6120148
+  },
+  {
+    "id": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade",
+    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+    "tokens": [
+      "activates",
+      "latest",
+      "network",
+      "payments",
+      "quantum",
+      "resistant",
+      "upgrade",
+      "zcash"
+    ],
+    "ts": 1797519462.6019387
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+    "tokens": [
+      "45k",
+      "bitcoin",
+      "china",
+      "chip",
+      "optimism",
+      "rally",
+      "reclaims",
+      "stocks",
+      "tech"
+    ],
+    "ts": 1797519471.9676065
   }
 ]

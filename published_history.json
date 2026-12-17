@@ -1,450 +1,5 @@
 [
   {
-    "id": "oilprice-article-46177",
-    "title": "Why Copper's Thanksgiving Bounce May Not Be the Start of Anything",
-    "tokens": [
-      "anything",
-      "bounce",
-      "copper",
-      "may",
-      "start",
-      "thanksgiving",
-      "why"
-    ],
-    "ts": 1795733560.2611027
-  },
-  {
-    "id": "oilprice-news-46180",
-    "title": "Cold Snap Squeezes UK Spare Power Capacity",
-    "tokens": [
-      "capacity",
-      "cold",
-      "power",
-      "snap",
-      "spare",
-      "squeezes"
-    ],
-    "ts": 1795733569.2314048
-  },
-  {
-    "id": "oilprice-article-46173",
-    "title": "Iranian Hardliners Call for Tanker Convoy to Defy U.S. Blockade",
-    "tokens": [
-      "blockade",
-      "call",
-      "convoy",
-      "defy",
-      "hardliners",
-      "iranian",
-      "tanker"
-    ],
-    "ts": 1795733578.7171907
-  },
-  {
-    "id": "oilprice-news-46179",
-    "title": "One Crew Member Dies as Diesel Tanker Sinks off Ibiza",
-    "tokens": [
-      "crew",
-      "dies",
-      "diesel",
-      "ibiza",
-      "member",
-      "off",
-      "one",
-      "sinks",
-      "tanker"
-    ],
-    "ts": 1795733588.8708136
-  },
-  {
-    "id": "7a54453c-ebbb-4367-8465-635a7dc576ba",
-    "title": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
-    "tokens": [
-      "address",
-      "behind",
-      "bitcoin",
-      "can",
-      "developer",
-      "expose",
-      "finds",
-      "payment",
-      "tiny",
-      "wallet"
-    ],
-    "ts": 1795733598.6673253
-  },
-  {
-    "id": "98ac12d5-32b1-4658-bd9b-53b07afae198",
-    "title": "Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases",
-    "tokens": [
-      "bear",
-      "behavior",
-      "bitcoin",
-      "bottoming",
-      "dormant",
-      "during",
-      "market",
-      "phases",
-      "previous",
-      "rises",
-      "seen",
-      "supply"
-    ],
-    "ts": 1795733608.6918101
-  },
-  {
-    "id": "5704a0a6-fe1f-4050-b15b-322b99956850",
-    "title": "Crypto for Advisors: Four questions to ask before trusting a crypto exchange",
-    "tokens": [
-      "advisors",
-      "ask",
-      "before",
-      "crypto",
-      "exchange",
-      "four",
-      "questions",
-      "trusting"
-    ],
-    "ts": 1795733617.8652713
-  },
-  {
-    "id": "fa2b2b72-22f4-4ae8-9e4b-7cbe3c5cf828",
-    "title": "Spain gives anti-laundering unit power to freeze crypto accounts without a judge",
-    "tokens": [
-      "accounts",
-      "anti",
-      "crypto",
-      "freeze",
-      "gives",
-      "judge",
-      "laundering",
-      "power",
-      "spain",
-      "unit",
-      "without"
-    ],
-    "ts": 1795733626.8231335
-  },
-  {
-    "id": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express",
-    "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
-    "tokens": [
-      "319m",
-      "asia",
-      "bitmart",
-      "express",
-      "netflix",
-      "racist",
-      "sbf",
-      "series",
-      "shortfall",
-      "very"
-    ],
-    "ts": 1795733640.7552931
-  },
-  {
-    "id": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai",
-    "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-    "tokens": [
-      "bnb",
-      "chain",
-      "details",
-      "finance",
-      "layer",
-      "private",
-      "trading"
-    ],
-    "ts": 1795733650.4515991
-  },
-  {
-    "id": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack",
-    "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-    "tokens": [
-      "binance",
-      "completes",
-      "four",
-      "hack",
-      "recovery",
-      "weeks",
-      "withdrawal"
-    ],
-    "ts": 1795733659.192317
-  },
-  {
-    "id": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase",
-    "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-    "tokens": [
-      "coinbase",
-      "defi",
-      "getting",
-      "regulation",
-      "wrong"
-    ],
-    "ts": 1795733668.4844024
-  },
-  {
-    "id": "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets",
-    "title": "Japan weighs tighter oversight of DeFi, self-custodial wallets",
-    "tokens": [
-      "custodial",
-      "defi",
-      "japan",
-      "oversight",
-      "self",
-      "tighter",
-      "wallets",
-      "weighs"
-    ],
-    "ts": 1795733677.1826525
-  },
-  {
-    "id": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts",
-    "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-    "tokens": [
-      "accounts",
-      "crypto",
-      "financial",
-      "freeze",
-      "grant",
-      "moves",
-      "power",
-      "spain",
-      "watchdog"
-    ],
-    "ts": 1795733685.386485
-  },
-  {
-    "id": "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown",
-    "title": "Crypto on notice as hawkish Fed risks December ‘meltdown’",
-    "tokens": [
-      "crypto",
-      "december",
-      "fed",
-      "hawkish",
-      "meltdown",
-      "notice",
-      "risks"
-    ],
-    "ts": 1795733694.8476286
-  },
-  {
-    "id": "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president",
-    "title": "BIS chief Pablo Hernández de Cos set to become next ECB president: FT",
-    "tokens": [
-      "become",
-      "bis",
-      "chief",
-      "cos",
-      "ecb",
-      "hern",
-      "ndez",
-      "next",
-      "pablo",
-      "president",
-      "set"
-    ],
-    "ts": 1795733703.3921537
-  },
-  {
-    "id": "https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges",
-    "title": "How EU brokers could lose access to Kyrgyz crypto exchanges",
-    "tokens": [
-      "access",
-      "brokers",
-      "could",
-      "crypto",
-      "exchanges",
-      "how",
-      "kyrgyz",
-      "lose"
-    ],
-    "ts": 1795733711.8249807
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/oil-heads-for-first-weekly-gain-in-november-as-gulf-attacks-threaten-supply-recove-5052813",
-    "title": "Oil set for first weekly gain in November as WTI jumps 2.5%, Brent steadies",
-    "tokens": [
-      "brent",
-      "first",
-      "gain",
-      "jumps",
-      "november",
-      "oil",
-      "set",
-      "steadies",
-      "weekly",
-      "wti"
-    ],
-    "ts": 1795754897.1622467
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/gold-steadies-near-15month-low-as-fed-hike-bets-offset-techled-rally-5052805",
-    "title": "Gold rebounds 1.8% after more than one-year low as bargain hunters return",
-    "tokens": [
-      "bargain",
-      "gold",
-      "hunters",
-      "low",
-      "more",
-      "one",
-      "rebounds",
-      "return",
-      "year"
-    ],
-    "ts": 1795754908.1077433
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/why-is-the-australian-dollar-climbing-today-93CH-5052853",
-    "title": "Why is the Australian Dollar climbing today?",
-    "tokens": [
-      "australian",
-      "climbing",
-      "dollar",
-      "today",
-      "why"
-    ],
-    "ts": 1795754918.070571
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/japans-jera-in-talks-with-anthropic-meta-amazon-on-data-centers-nikkei-93CH-5052852",
-    "title": "Japan’s Jera in talks with Anthropic, Meta, Amazon on data centers- Nikkei",
-    "tokens": [
-      "amazon",
-      "anthropic",
-      "centers",
-      "data",
-      "japan",
-      "jera",
-      "meta",
-      "nikkei",
-      "talks"
-    ],
-    "ts": 1795754926.4231102
-  },
-  {
-    "id": "https://www.investing.com/news/earnings/aclarion-earnings-beat-by-011-revenue-fell-short-of-estimates-5052851",
-    "title": "Aclarion earnings beat by $0.11, revenue fell short of estimates",
-    "tokens": [
-      "aclarion",
-      "beat",
-      "earnings",
-      "estimates",
-      "fell",
-      "revenue",
-      "short"
-    ],
-    "ts": 1795754934.9862494
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/claritev-ceo-travis-dalton-acquires-49944-in-company-stock-93CH-5052847",
-    "title": "Claritev CEO Travis Dalton acquires $49,944 in company stock",
-    "tokens": [
-      "944",
-      "acquires",
-      "ceo",
-      "claritev",
-      "company",
-      "dalton",
-      "stock",
-      "travis"
-    ],
-    "ts": 1795754942.8749726
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/donegal-mutual-buys-332212-in-donegal-group-stock-93CH-5052846",
-    "title": "Donegal Mutual buys $332,212 in Donegal Group stock",
-    "tokens": [
-      "212",
-      "332",
-      "buys",
-      "donegal",
-      "group",
-      "mutual",
-      "stock"
-    ],
-    "ts": 1795754952.4481463
-  },
-  {
-    "id": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-high-oil-prices-weigh-dollar-edges-lower-in-holiday-trade-5052845",
-    "title": "Asia FX weakens as high oil prices weigh; dollar edges lower in holiday trade",
-    "tokens": [
-      "asia",
-      "dollar",
-      "edges",
-      "high",
-      "holiday",
-      "lower",
-      "oil",
-      "prices",
-      "trade",
-      "weakens",
-      "weigh"
-    ],
-    "ts": 1795754962.5758457
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/marlboro-maker-altria-explores-takeover-of-uks-imperial-brands-5052558",
-    "title": "US Marlboro maker Altria explores Imperial cash bid, possible carve-up",
-    "tokens": [
-      "altria",
-      "bid",
-      "carve",
-      "cash",
-      "explores",
-      "imperial",
-      "maker",
-      "marlboro",
-      "possible"
-    ],
-    "ts": 1795754971.006555
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/imf-urges-rba-to-maintain-rate-hike-bias-as-inflation-risks-persist-5052841",
-    "title": "IMF urges RBA to maintain rate hike bias as inflation risks persist",
-    "tokens": [
-      "bias",
-      "hike",
-      "imf",
-      "inflation",
-      "maintain",
-      "persist",
-      "rate",
-      "rba",
-      "risks",
-      "urges"
-    ],
-    "ts": 1795754979.592004
-  },
-  {
-    "id": "oilprice-article-46182",
-    "title": "Standard Chartered: Oil Needs a New Shock to Fall Further",
-    "tokens": [
-      "chartered",
-      "fall",
-      "further",
-      "needs",
-      "oil",
-      "shock",
-      "standard"
-    ],
-    "ts": 1795754991.1770859
-  },
-  {
-    "id": "oilprice-article-46184",
-    "title": "Ukraine's Strike in Benghazi Threatens the Deal That Keeps Libya at Peace",
-    "tokens": [
-      "benghazi",
-      "deal",
-      "keeps",
-      "libya",
-      "peace",
-      "strike",
-      "threatens",
-      "ukraine"
-    ],
-    "ts": 1795755000.5820372
-  },
-  {
     "id": "oilprice-article-46183",
     "title": "NASA Wanted a 100-Kilowatt Reactor on the Moon but Is Settling for 20",
     "tokens": [
@@ -24240,5 +23795,474 @@
       "termination"
     ],
     "ts": 1797536175.458343
+  },
+  {
+    "id": "WP-MKTW-0005395433",
+    "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+    "tokens": [
+      "1930s",
+      "first",
+      "here",
+      "left",
+      "means",
+      "more",
+      "moved",
+      "people",
+      "security",
+      "since",
+      "social",
+      "time",
+      "what"
+    ],
+    "ts": 1797548717.1985435
+  },
+  {
+    "id": "WP-MKTW-0005395486",
+    "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "tokens": [
+      "earnings",
+      "manifest",
+      "nike",
+      "patience",
+      "street",
+      "taking",
+      "test",
+      "turnaround",
+      "wall",
+      "years"
+    ],
+    "ts": 1797548725.3314185
+  },
+  {
+    "id": "WP-MKTW-0005394926",
+    "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+    "tokens": [
+      "biggest",
+      "books",
+      "ceo",
+      "day",
+      "gain",
+      "huang",
+      "jensen",
+      "nvidia",
+      "return",
+      "since",
+      "stock"
+    ],
+    "ts": 1797548734.048022
+  },
+  {
+    "id": "WP-MKTW-0005395006",
+    "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+    "tokens": [
+      "clear",
+      "could",
+      "end",
+      "friday",
+      "how",
+      "monster",
+      "path",
+      "rally",
+      "record",
+      "trillion",
+      "triple",
+      "witching",
+      "year"
+    ],
+    "ts": 1797548741.8870108
+  },
+  {
+    "id": "WP-MKTW-0005394939",
+    "title": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+    "tokens": [
+      "boom",
+      "cost",
+      "critical",
+      "driving",
+      "fastest",
+      "imports",
+      "pace",
+      "record"
+    ],
+    "ts": 1797548749.0051324
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
+    "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+    "tokens": [
+      "boe",
+      "divergence",
+      "door",
+      "ecb",
+      "fed",
+      "hike",
+      "open",
+      "pause",
+      "policy",
+      "possible",
+      "rate"
+    ],
+    "ts": 1797548757.7713256
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856",
+    "title": "Micron FQ1 2027 slides: record $63.6B revenue, AI demand drives outlook",
+    "tokens": [
+      "2027",
+      "demand",
+      "drives",
+      "fq1",
+      "micron",
+      "outlook",
+      "record",
+      "revenue",
+      "slides"
+    ],
+    "ts": 1797548765.1805212
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/generation-income-properties-receives-nasdaq-notice-on-minimum-market-value-93CH-5093852",
+    "title": "Generation Income Properties receives Nasdaq notice on minimum market value",
+    "tokens": [
+      "generation",
+      "income",
+      "market",
+      "minimum",
+      "nasdaq",
+      "notice",
+      "properties",
+      "receives",
+      "value"
+    ],
+    "ts": 1797548772.9052148
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/fnx-inc-closes-first-tranche-of-private-placement-at-366m-93CH-5093851",
+    "title": "FNX Inc. closes first tranche of private placement at $3.66M",
+    "tokens": [
+      "66m",
+      "closes",
+      "first",
+      "fnx",
+      "inc",
+      "placement",
+      "private",
+      "tranche"
+    ],
+    "ts": 1797548780.657095
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/westbridge-closes-red-willow-solar-sale-for-c105m-93CH-5093850",
+    "title": "Westbridge closes Red Willow Solar sale for C$10.5M",
+    "tokens": [
+      "closes",
+      "red",
+      "sale",
+      "solar",
+      "westbridge",
+      "willow"
+    ],
+    "ts": 1797548788.046599
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/forward-industries-q4-fy26-slides-sol-gains-fuel-390m-profit-93CH-5093849",
+    "title": "Forward Industries Q4 FY26 slides: SOL gains fuel $390M profit",
+    "tokens": [
+      "390m",
+      "forward",
+      "fuel",
+      "fy26",
+      "gains",
+      "industries",
+      "profit",
+      "slides",
+      "sol"
+    ],
+    "ts": 1797548795.0002284
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/freshpet-officer-sells-550689-in-company-stock-93CH-5093847",
+    "title": "Freshpet officer sells $550,689 in company stock",
+    "tokens": [
+      "550",
+      "689",
+      "company",
+      "freshpet",
+      "officer",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797548803.0042582
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/alexandria-real-estate-copresident-sells-172m-in-stock-93CH-5093846",
+    "title": "Alexandria real estate co-president sells $1.72M in stock",
+    "tokens": [
+      "72m",
+      "alexandria",
+      "estate",
+      "president",
+      "real",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797548810.0963683
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/telephone--data-systems-files-8k-on-array-2027-annual-incentive-plan-93CH-5093844",
+    "title": "Telephone & Data Systems files 8-K on Array 2027 annual incentive plan",
+    "tokens": [
+      "2027",
+      "annual",
+      "array",
+      "data",
+      "files",
+      "incentive",
+      "plan",
+      "systems",
+      "telephone"
+    ],
+    "ts": 1797548817.2149448
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-flat-below-45k-with-cbank-meetings-in-focus-5091553",
+    "title": "Bitcoin rises over 4%, set for best day in over a week as risk sentiment surges",
+    "tokens": [
+      "best",
+      "bitcoin",
+      "day",
+      "rises",
+      "risk",
+      "sentiment",
+      "set",
+      "surges",
+      "week"
+    ],
+    "ts": 1797548824.3048813
+  },
+  {
+    "id": "oilprice-article-46367",
+    "title": "Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock",
+    "tokens": [
+      "britain",
+      "buffer",
+      "day",
+      "energy",
+      "exposed",
+      "five",
+      "gas",
+      "leaves",
+      "shock",
+      "winter"
+    ],
+    "ts": 1797548834.3718126
+  },
+  {
+    "id": "oilprice-article-46352",
+    "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds",
+    "tokens": [
+      "analysis",
+      "cuts",
+      "fusion",
+      "hours",
+      "plasma",
+      "seconds"
+    ],
+    "ts": 1797548842.1465025
+  },
+  {
+    "id": "oilprice-article-46366",
+    "title": "Asia Set to Drive Coal Consumption to Record High in 2027",
+    "tokens": [
+      "2027",
+      "asia",
+      "coal",
+      "consumption",
+      "drive",
+      "high",
+      "record",
+      "set"
+    ],
+    "ts": 1797548849.622158
+  },
+  {
+    "id": "oilprice-article-46365",
+    "title": "France’s €84 Billion Nuclear Bet Comes With a Catch",
+    "tokens": [
+      "bet",
+      "billion",
+      "catch",
+      "comes",
+      "france",
+      "nuclear"
+    ],
+    "ts": 1797548857.4230561
+  },
+  {
+    "id": "oilprice-news-46367",
+    "title": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen",
+    "tokens": [
+      "capacity",
+      "deepen",
+      "fuel",
+      "half",
+      "refineries",
+      "run",
+      "russia",
+      "shortages"
+    ],
+    "ts": 1797548865.4069135
+  },
+  {
+    "id": "oilprice-news-46366",
+    "title": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
+    "tokens": [
+      "billion",
+      "britain",
+      "capture",
+      "carbon",
+      "course",
+      "housing",
+      "redirects",
+      "reverses"
+    ],
+    "ts": 1797548869.4160802
+  },
+  {
+    "id": "oilprice-news-46365",
+    "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+    "tokens": [
+      "735",
+      "fleet",
+      "package",
+      "russia",
+      "sanctions",
+      "shadow",
+      "targets",
+      "vessels"
+    ],
+    "ts": 1797548869.4249406
+  },
+  {
+    "id": "1ad6b032-2184-4620-97cf-e52f01f2b220",
+    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+    "tokens": [
+      "act",
+      "app",
+      "bank",
+      "billion",
+      "block",
+      "builder",
+      "cash",
+      "pay",
+      "secrecy",
+      "settle",
+      "violations"
+    ],
+    "ts": 1797548873.7584586
+  },
+  {
+    "id": "5f5d3580-cbdc-4cb9-a253-a36a5ec3d670",
+    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+    "tokens": [
+      "2027",
+      "fund",
+      "joins",
+      "plans",
+      "race",
+      "reserve",
+      "shares",
+      "stablecoin",
+      "tokenized",
+      "ubs"
+    ],
+    "ts": 1797548881.331074
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "tokens": [
+      "asia",
+      "could",
+      "crypto",
+      "express",
+      "hackers",
+      "haul",
+      "hit",
+      "ipos",
+      "korean",
+      "north",
+      "record"
+    ],
+    "ts": 1797548888.6051106
+  },
+  {
+    "id": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+    "tokens": [
+      "base",
+      "coinbase",
+      "forms",
+      "group",
+      "ledger",
+      "quantum",
+      "security",
+      "uniswap"
+    ],
+    "ts": 1797548896.3239293
+  },
+  {
+    "id": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+    "title": "Japan’s megabanks near stablecoin trading approval: Report",
+    "tokens": [
+      "approval",
+      "japan",
+      "megabanks",
+      "near",
+      "report",
+      "stablecoin",
+      "trading"
+    ],
+    "ts": 1797548903.6149435
+  },
+  {
+    "id": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
+    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+    "tokens": [
+      "ahead",
+      "base",
+      "defi",
+      "ethereum",
+      "lending",
+      "lowest",
+      "ranks",
+      "risk",
+      "solana"
+    ],
+    "ts": 1797548911.8637307
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+    "tokens": [
+      "across",
+      "banking",
+      "board",
+      "changes",
+      "comment",
+      "dollar",
+      "economy",
+      "federal",
+      "fixed",
+      "invites",
+      "more",
+      "proposal",
+      "reflect",
+      "regulations",
+      "reserve",
+      "thresholds",
+      "update"
+    ],
+    "ts": 1797548919.3660462
   }
 ]

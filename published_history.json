@@ -1,508 +1,5 @@
 [
   {
-    "id": "https://cointelegraph.com/news/zcash-users-migrate-zec-supply-sapling-pool-retirement",
-    "title": "Zcash devs urge users to migrate 2% of ZEC supply to accelerate Sapling pool retirement",
-    "tokens": [
-      "accelerate",
-      "devs",
-      "migrate",
-      "pool",
-      "retirement",
-      "sapling",
-      "supply",
-      "urge",
-      "users",
-      "zcash",
-      "zec"
-    ],
-    "ts": 1795701515.9452157
-  },
-  {
-    "id": "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november",
-    "title": "Bitcoin ETF November outflows top $5B, Morgan Stanley bucks trend",
-    "tokens": [
-      "bitcoin",
-      "bucks",
-      "etf",
-      "morgan",
-      "november",
-      "outflows",
-      "stanley",
-      "top",
-      "trend"
-    ],
-    "ts": 1795701523.7783945
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bit-debuts-switzerlands-first-spot-bitcoin-etf",
-    "title": "Switzerland’s first spot Bitcoin ETF ticks up 0.6% in opening hour",
-    "tokens": [
-      "bitcoin",
-      "etf",
-      "first",
-      "hour",
-      "opening",
-      "spot",
-      "switzerland",
-      "ticks"
-    ],
-    "ts": 1795701531.4100797
-  },
-  {
-    "id": "https://cointelegraph.com/news/uk-fca-defi-regulation-binance-hack",
-    "title": "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report",
-    "tokens": [
-      "binance",
-      "citing",
-      "defi",
-      "hack",
-      "plans",
-      "regulator",
-      "report",
-      "rules",
-      "tighter"
-    ],
-    "ts": 1795701539.796194
-  },
-  {
-    "id": "WP-MKTW-0005335026",
-    "title": "This retired professor has reinvented himself — as a Taylor Swift scholar",
-    "tokens": [
-      "himself",
-      "professor",
-      "reinvented",
-      "retired",
-      "scholar",
-      "swift",
-      "taylor"
-    ],
-    "ts": 1795733350.8903646
-  },
-  {
-    "id": "WP-MKTW-0005370134",
-    "title": "Nvidia and the whole AI trade aren’t out of the woods — not by a long shot",
-    "tokens": [
-      "aren",
-      "long",
-      "nvidia",
-      "shot",
-      "trade",
-      "whole",
-      "woods"
-    ],
-    "ts": 1795733361.132999
-  },
-  {
-    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-recovers-to-605k-but-rates-regulatory-fears-persist-5052101",
-    "title": "Bitcoin stays afloat above $60.5k, but rates, regulatory fears persist",
-    "tokens": [
-      "above",
-      "afloat",
-      "bitcoin",
-      "fears",
-      "persist",
-      "rates",
-      "regulatory",
-      "stays"
-    ],
-    "ts": 1795733371.5700712
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/allegiance-resources-names-new-ceo-adds-board-member-93CH-5052731",
-    "title": "Allegiance Resources names new CEO, adds board member",
-    "tokens": [
-      "adds",
-      "allegiance",
-      "board",
-      "ceo",
-      "member",
-      "names",
-      "resources"
-    ],
-    "ts": 1795733379.5170043
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
-    "title": "Bradesco’s Trabuco accepts invitation to be Brazil’s finance minister, source says",
-    "tokens": [
-      "accepts",
-      "bradesco",
-      "brazil",
-      "finance",
-      "invitation",
-      "minister",
-      "source",
-      "trabuco"
-    ],
-    "ts": 1795733387.8313098
-  },
-  {
-    "id": "https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729",
-    "title": "Loonie weakens amid Thanksgiving holiday lull, Canadian labor market data",
-    "tokens": [
-      "canadian",
-      "data",
-      "holiday",
-      "labor",
-      "loonie",
-      "lull",
-      "market",
-      "thanksgiving",
-      "weakens"
-    ],
-    "ts": 1795733397.286029
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/canadian-bonds-extend-rally-amid-ai-jitters-macklem-comments-5052727",
-    "title": "Canadian bonds extend rally amid AI jitters, Macklem comments",
-    "tokens": [
-      "bonds",
-      "canadian",
-      "comments",
-      "extend",
-      "jitters",
-      "macklem",
-      "rally"
-    ],
-    "ts": 1795733406.998061
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-133-5052726",
-    "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 1.33%",
-    "tokens": [
-      "bmv",
-      "close",
-      "ipc",
-      "lower",
-      "mexico",
-      "stocks",
-      "trade"
-    ],
-    "ts": 1795733415.8460345
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5052724",
-    "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.72%",
-    "tokens": [
-      "canada",
-      "close",
-      "composite",
-      "higher",
-      "stocks",
-      "trade",
-      "tsx"
-    ],
-    "ts": 1795733424.5968492
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-097-5052723",
-    "title": "Colombia stocks higher at close of trade; COLCAP up 0.97%",
-    "tokens": [
-      "close",
-      "colcap",
-      "colombia",
-      "higher",
-      "stocks",
-      "trade"
-    ],
-    "ts": 1795733433.4971008
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/thanksgiving-storm-knocks-out-power-disrupts-flights-on-us-east-coast-5052706",
-    "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
-    "tokens": [
-      "coast",
-      "disrupts",
-      "east",
-      "flights",
-      "knocks",
-      "power",
-      "storm",
-      "thanksgiving"
-    ],
-    "ts": 1795733441.8182979
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-080-5052722",
-    "title": "Russia stocks lower at close of trade; MOEX Russia Index down 0.80%",
-    "tokens": [
-      "close",
-      "index",
-      "lower",
-      "moex",
-      "russia",
-      "stocks",
-      "trade"
-    ],
-    "ts": 1795733449.5964127
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/eqs-pvr-norma-group-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-1036803706",
-    "title": "EQS-PVR: NORMA Group SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-    "tokens": [
-      "according",
-      "act",
-      "article",
-      "distribution",
-      "eqs",
-      "europe",
-      "german",
-      "group",
-      "norma",
-      "objective",
-      "pvr",
-      "release",
-      "section",
-      "securities",
-      "trading",
-      "wide",
-      "wphg"
-    ],
-    "ts": 1795733454.1289947
-  },
-  {
-    "id": "https://seekingalpha.com/news/4676900-revolve-renewable-power-reports-q1-results?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Revolve Renewable Power reports Q1 results",
-    "tokens": [
-      "power",
-      "renewable",
-      "reports",
-      "results",
-      "revolve"
-    ],
-    "ts": 1795733459.3192182
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/currencies/ryse-global-prepares-q4-2026-launch-of-invite-only-trading-community-built-around-education-1036803727",
-    "title": "RYSE GLOBAL Prepares Q4 2026 Launch of Invite-Only Trading Community Built Around Education",
-    "tokens": [
-      "2026",
-      "around",
-      "built",
-      "community",
-      "education",
-      "global",
-      "invite",
-      "launch",
-      "only",
-      "prepares",
-      "ryse",
-      "trading"
-    ],
-    "ts": 1795733467.5397553
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/eqs-pvr-k-s-aktiengesellschaft-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-1036803664",
-    "title": "EQS-PVR: K+S Aktiengesellschaft: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-    "tokens": [
-      "according",
-      "act",
-      "aktiengesellschaft",
-      "article",
-      "distribution",
-      "eqs",
-      "europe",
-      "german",
-      "objective",
-      "pvr",
-      "release",
-      "section",
-      "securities",
-      "trading",
-      "wide",
-      "wphg"
-    ],
-    "ts": 1795733471.5545082
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/eqs-pvr-norma-group-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-1036803661",
-    "title": "EQS-PVR: NORMA Group SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-    "tokens": [
-      "according",
-      "act",
-      "article",
-      "distribution",
-      "eqs",
-      "europe",
-      "german",
-      "group",
-      "norma",
-      "objective",
-      "pvr",
-      "release",
-      "section",
-      "securities",
-      "trading",
-      "wide",
-      "wphg"
-    ],
-    "ts": 1795733471.5690587
-  },
-  {
-    "id": "https://seekingalpha.com/news/4676899-robosense-technology-reports-q3-results?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Robosense Technology reports Q3 results",
-    "tokens": [
-      "reports",
-      "results",
-      "robosense",
-      "technology"
-    ],
-    "ts": 1795733476.9348235
-  },
-  {
-    "id": "https://seekingalpha.com/news/4676898-yieldmax-googl-option-income-strategy-etf-declares-0_0648-dividend?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "YieldMax™ GOOGL Option Income Strategy ETF declares $0.0648 dividend",
-    "tokens": [
-      "0648",
-      "declares",
-      "dividend",
-      "etf",
-      "googl",
-      "income",
-      "option",
-      "strategy",
-      "yieldmax"
-    ],
-    "ts": 1795733485.2145846
-  },
-  {
-    "id": "https://seekingalpha.com/news/4676897-yieldmax-hims-option-income-strategy-etf-declares-0_0823-dividend?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "YieldMax HIMS Option Income Strategy ETF declares $0.0823 dividend",
-    "tokens": [
-      "0823",
-      "declares",
-      "dividend",
-      "etf",
-      "hims",
-      "income",
-      "option",
-      "strategy",
-      "yieldmax"
-    ],
-    "ts": 1795733489.2294955
-  },
-  {
-    "id": "https://seekingalpha.com/news/4676896-yieldmax-intc-option-income-strategy-etf-declares-0_2391-dividend?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "YieldMax INTC Option Income Strategy ETF declares $0.2391 dividend",
-    "tokens": [
-      "2391",
-      "declares",
-      "dividend",
-      "etf",
-      "income",
-      "intc",
-      "option",
-      "strategy",
-      "yieldmax"
-    ],
-    "ts": 1795733489.2438514
-  },
-  {
-    "id": "https://seekingalpha.com/news/4676895-yieldmax-mstr-short-option-income-strategy-etf-declares-0_4353-dividend?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "YieldMax MSTR Short Option Income Strategy ETF declares $0.4353 dividend",
-    "tokens": [
-      "4353",
-      "declares",
-      "dividend",
-      "etf",
-      "income",
-      "mstr",
-      "option",
-      "short",
-      "strategy",
-      "yieldmax"
-    ],
-    "ts": 1795733494.0418096
-  },
-  {
-    "id": "oilprice-article-46179",
-    "title": "The Next Big Clean Energy Bet Borrows Its Drilling Tech From Big Oil",
-    "tokens": [
-      "bet",
-      "big",
-      "borrows",
-      "clean",
-      "drilling",
-      "energy",
-      "next",
-      "oil",
-      "tech"
-    ],
-    "ts": 1795733503.9274106
-  },
-  {
-    "id": "oilprice-article-46181",
-    "title": "Why Making Electricity From Seawater Has Failed",
-    "tokens": [
-      "electricity",
-      "failed",
-      "making",
-      "seawater",
-      "why"
-    ],
-    "ts": 1795733513.4803028
-  },
-  {
-    "id": "oilprice-article-46178",
-    "title": "Norway Pauses Data Center Grid Reservations as Requests Top Peak Demand",
-    "tokens": [
-      "center",
-      "data",
-      "demand",
-      "grid",
-      "norway",
-      "pauses",
-      "peak",
-      "requests",
-      "reservations",
-      "top"
-    ],
-    "ts": 1795733524.3182795
-  },
-  {
-    "id": "oilprice-article-46180",
-    "title": "When the Grid Fails, Solar Does Not Wait for the State",
-    "tokens": [
-      "does",
-      "fails",
-      "grid",
-      "solar",
-      "state",
-      "wait",
-      "when"
-    ],
-    "ts": 1795733533.184778
-  },
-  {
-    "id": "oilprice-article-46174",
-    "title": "Why Gasoline Prices Are Falling While Diesel Remains Expensive",
-    "tokens": [
-      "diesel",
-      "expensive",
-      "falling",
-      "gasoline",
-      "prices",
-      "remains",
-      "while",
-      "why"
-    ],
-    "ts": 1795733541.6890085
-  },
-  {
-    "id": "oilprice-news-46181",
-    "title": "Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks",
-    "tokens": [
-      "attacks",
-      "despite",
-      "hormuz",
-      "intensified",
-      "tanker",
-      "ticks",
-      "traffic"
-    ],
-    "ts": 1795733550.6761537
-  },
-  {
     "id": "oilprice-article-46177",
     "title": "Why Copper's Thanksgiving Bounce May Not Be the Start of Anything",
     "tokens": [
@@ -24229,5 +23726,519 @@
       "tech"
     ],
     "ts": 1797519471.9676065
+  },
+  {
+    "id": "WP-MKTW-0005395069",
+    "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
+    "tokens": [
+      "2027",
+      "another",
+      "could",
+      "cybersecurity",
+      "favored",
+      "huge",
+      "picks",
+      "see",
+      "stocks",
+      "these",
+      "three",
+      "year"
+    ],
+    "ts": 1797535888.039833
+  },
+  {
+    "id": "WP-MKTW-0005394876",
+    "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+    "tokens": [
+      "bladder",
+      "cancer",
+      "developed",
+      "encouraging",
+      "merck",
+      "moderna",
+      "rallies",
+      "results",
+      "shows",
+      "stock",
+      "vaccine"
+    ],
+    "ts": 1797535898.1431098
+  },
+  {
+    "id": "WP-MKTW-0005394901",
+    "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+    "tokens": [
+      "amd",
+      "among",
+      "broadcom",
+      "chip",
+      "fargo",
+      "isn",
+      "micron",
+      "next",
+      "stocks",
+      "top",
+      "wells",
+      "why",
+      "year"
+    ],
+    "ts": 1797535907.545695
+  },
+  {
+    "id": "WP-MKTW-0005394608",
+    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+    "tokens": [
+      "401",
+      "any",
+      "before",
+      "earlier",
+      "gen",
+      "generation",
+      "millennials",
+      "raiding",
+      "saving",
+      "their",
+      "them",
+      "they",
+      "why"
+    ],
+    "ts": 1797535918.8755958
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5093314",
+    "title": "How Nvidia CEO Jensen Huang got entangled in China chip and spy scandal",
+    "tokens": [
+      "ceo",
+      "china",
+      "chip",
+      "entangled",
+      "got",
+      "how",
+      "huang",
+      "jensen",
+      "nvidia",
+      "scandal",
+      "spy"
+    ],
+    "ts": 1797535928.5410242
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+    "title": "Nvidia shares jump as Lutnick defends China chip controls",
+    "tokens": [
+      "china",
+      "chip",
+      "controls",
+      "defends",
+      "jump",
+      "lutnick",
+      "nvidia",
+      "shares"
+    ],
+    "ts": 1797535938.4651103
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/chinese-companies-hunt-for-access-to-ai-chips-in-catandmouse-game-with-us-5091334",
+    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+    "tokens": [
+      "access",
+      "cat",
+      "chinese",
+      "chips",
+      "companies",
+      "game",
+      "hunt",
+      "mouse"
+    ],
+    "ts": 1797535947.8861253
+  },
+  {
+    "id": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-5093190",
+    "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+    "tokens": [
+      "back",
+      "claims",
+      "cloud",
+      "cyberattacks",
+      "decline",
+      "jobless",
+      "lows",
+      "more",
+      "weekly",
+      "year"
+    ],
+    "ts": 1797535956.337498
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/alphabet-purchases-reported-by-grace-meng-l3harris-sold-93CH-5093313",
+    "title": "Alphabet purchases reported by Grace Meng; L3Harris sold",
+    "tokens": [
+      "alphabet",
+      "grace",
+      "l3harris",
+      "meng",
+      "purchases",
+      "reported",
+      "sold"
+    ],
+    "ts": 1797535965.647516
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/dell-intel-among-market-cap-stock-movers-on-thursday-93CH-5093312",
+    "title": "Dell, Intel among market cap stock movers on Thursday",
+    "tokens": [
+      "among",
+      "cap",
+      "dell",
+      "intel",
+      "market",
+      "movers",
+      "stock",
+      "thursday"
+    ],
+    "ts": 1797535973.8527694
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/blackrock-muniyield-qual-closed-iii-stock-hits-52week-low-at-936-usd-93CH-5093311",
+    "title": "BlackRock MuniYield Qual Closed III stock hits 52-week low at 9.36 USD",
+    "tokens": [
+      "blackrock",
+      "closed",
+      "hits",
+      "iii",
+      "low",
+      "muniyield",
+      "qual",
+      "stock",
+      "usd",
+      "week"
+    ],
+    "ts": 1797535983.7852743
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/bcb-bancorp-names-wilbur-ross-to-board-signs-exec-retention-deals-93CH-5093310",
+    "title": "BCB Bancorp names Wilbur Ross to board, signs exec retention deals",
+    "tokens": [
+      "bancorp",
+      "bcb",
+      "board",
+      "deals",
+      "exec",
+      "names",
+      "retention",
+      "ross",
+      "signs",
+      "wilbur"
+    ],
+    "ts": 1797535991.8609798
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/ib-acquisition-corp-stockholders-elect-directors-and-approve-proposals-at-annual-meeting-93CH-5093309",
+    "title": "IB Acquisition Corp. stockholders elect directors and approve proposals at annual meeting",
+    "tokens": [
+      "acquisition",
+      "annual",
+      "approve",
+      "corp",
+      "directors",
+      "elect",
+      "meeting",
+      "proposals",
+      "stockholders"
+    ],
+    "ts": 1797536000.9240255
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/fcc-chair-says-disney-diversity-probe-continues-despite-court-ruling-5093234",
+    "title": "FCC chair says Disney diversity probe still open after court blocks license review",
+    "tokens": [
+      "blocks",
+      "chair",
+      "court",
+      "disney",
+      "diversity",
+      "fcc",
+      "license",
+      "open",
+      "probe",
+      "review",
+      "still"
+    ],
+    "ts": 1797536010.1250849
+  },
+  {
+    "id": "oilprice-article-46361",
+    "title": "U.S. Nuclear Technology Gains Ground in Central Asia",
+    "tokens": [
+      "asia",
+      "central",
+      "gains",
+      "ground",
+      "nuclear",
+      "technology"
+    ],
+    "ts": 1797536020.2965324
+  },
+  {
+    "id": "oilprice-news-46364",
+    "title": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
+    "tokens": [
+      "billion",
+      "britain",
+      "capture",
+      "carbon",
+      "course",
+      "housing",
+      "redirects",
+      "reverses"
+    ],
+    "ts": 1797536030.0602636
+  },
+  {
+    "id": "oilprice-article-46364",
+    "title": "America’s AI Ambitions Depend on Winning the Nuclear Energy Race",
+    "tokens": [
+      "ambitions",
+      "america",
+      "depend",
+      "energy",
+      "nuclear",
+      "race",
+      "winning"
+    ],
+    "ts": 1797536039.3038435
+  },
+  {
+    "id": "oilprice-news-46363",
+    "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+    "tokens": [
+      "735",
+      "fleet",
+      "package",
+      "russia",
+      "sanctions",
+      "shadow",
+      "targets",
+      "vessels"
+    ],
+    "ts": 1797536048.6529198
+  },
+  {
+    "id": "oilprice-article-46362",
+    "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
+    "tokens": [
+      "betting",
+      "can",
+      "cheaper",
+      "enrichment",
+      "lasers",
+      "make",
+      "nuclear",
+      "startup",
+      "uranium"
+    ],
+    "ts": 1797536059.0196152
+  },
+  {
+    "id": "oilprice-news-46362",
+    "title": "IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031",
+    "tokens": [
+      "2031",
+      "billion",
+      "coal",
+      "demand",
+      "iea",
+      "india",
+      "tons",
+      "top"
+    ],
+    "ts": 1797536067.8656058
+  },
+  {
+    "id": "oilprice-article-46363",
+    "title": "Bank of England Holds at 4% but Says a February Hike Is Possible",
+    "tokens": [
+      "bank",
+      "england",
+      "february",
+      "hike",
+      "holds",
+      "possible"
+    ],
+    "ts": 1797536076.3656144
+  },
+  {
+    "id": "oilprice-news-46361",
+    "title": "China-U.S. to Keep Working to Extend Trade Truce",
+    "tokens": [
+      "china",
+      "extend",
+      "keep",
+      "trade",
+      "truce",
+      "working"
+    ],
+    "ts": 1797536085.2510436
+  },
+  {
+    "id": "oilprice-article-46360",
+    "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
+    "tokens": [
+      "deadly",
+      "exchange",
+      "missile",
+      "overshadow",
+      "prisoner",
+      "record",
+      "russian",
+      "strikes",
+      "ukraine"
+    ],
+    "ts": 1797536094.1255767
+  },
+  {
+    "id": "oilprice-news-46360",
+    "title": "EU Gas Bills Could Hit a Record High in 2027, IEEFA Says",
+    "tokens": [
+      "2027",
+      "bills",
+      "could",
+      "gas",
+      "high",
+      "hit",
+      "ieefa",
+      "record"
+    ],
+    "ts": 1797536104.4392755
+  },
+  {
+    "id": "176dd6fb-c708-43be-8a8a-c35599e7af4f",
+    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+    "tokens": [
+      "aave",
+      "base",
+      "coinbase",
+      "enlists",
+      "others",
+      "prepare",
+      "quantum",
+      "threats",
+      "uniswap"
+    ],
+    "ts": 1797536115.1119359
+  },
+  {
+    "id": "b846f636-152e-4b5c-a29c-e2d5f8735d4c",
+    "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+    "tokens": [
+      "advisors",
+      "assets",
+      "crypto",
+      "digital",
+      "payments",
+      "trust",
+      "year"
+    ],
+    "ts": 1797536124.9975955
+  },
+  {
+    "id": "f45df82d-74b6-440b-9f5d-db6d4aeb0dfc",
+    "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+    "tokens": [
+      "crypto",
+      "cuts",
+      "entire",
+      "kyrgyzstan",
+      "latest",
+      "off",
+      "package",
+      "russia",
+      "sanctions",
+      "sector"
+    ],
+    "ts": 1797536132.9505587
+  },
+  {
+    "id": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+    "title": "Russia, Brazil move to close gaps in crypto regulation",
+    "tokens": [
+      "brazil",
+      "close",
+      "crypto",
+      "gaps",
+      "move",
+      "regulation",
+      "russia"
+    ],
+    "ts": 1797536141.7069967
+  },
+  {
+    "id": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
+    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+    "tokens": [
+      "45k",
+      "above",
+      "bitcoin",
+      "ecb",
+      "holds",
+      "raises",
+      "rally",
+      "rates",
+      "stocks",
+      "tech"
+    ],
+    "ts": 1797536150.2498114
+  },
+  {
+    "id": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms",
+    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+    "tokens": [
+      "congress",
+      "crypto",
+      "democrats",
+      "lobby",
+      "resets",
+      "strategy",
+      "take",
+      "washington"
+    ],
+    "ts": 1797536158.2423747
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "tokens": [
+      "action",
+      "bank",
+      "board",
+      "employee",
+      "enforcement",
+      "federal",
+      "former",
+      "heritage",
+      "issues",
+      "reserve",
+      "state"
+    ],
+    "ts": 1797536166.7901185
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "tokens": [
+      "action",
+      "announces",
+      "bancorp",
+      "bank",
+      "board",
+      "enforcement",
+      "federal",
+      "inc",
+      "marion",
+      "peoples",
+      "reserve",
+      "termination"
+    ],
+    "ts": 1797536175.458343
   }
 ]

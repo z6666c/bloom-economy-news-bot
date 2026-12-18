@@ -1,310 +1,5 @@
 [
   {
-    "id": "oilprice-article-46183",
-    "title": "NASA Wanted a 100-Kilowatt Reactor on the Moon but Is Settling for 20",
-    "tokens": [
-      "100",
-      "kilowatt",
-      "moon",
-      "nasa",
-      "reactor",
-      "settling",
-      "wanted"
-    ],
-    "ts": 1795755009.139971
-  },
-  {
-    "id": "oilprice-news-46184",
-    "title": "Tanker Traffic at Hormuz Ticks Up Despite Intensified Attacks",
-    "tokens": [
-      "attacks",
-      "despite",
-      "hormuz",
-      "intensified",
-      "tanker",
-      "ticks",
-      "traffic"
-    ],
-    "ts": 1795755013.1556835
-  },
-  {
-    "id": "2bc6c614-5c46-4f9a-a429-04d775431f33",
-    "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-    "tokens": [
-      "billion",
-      "binance",
-      "customer",
-      "four",
-      "fully",
-      "hack",
-      "restored",
-      "weeks",
-      "withdrawals"
-    ],
-    "ts": 1795755018.1247816
-  },
-  {
-    "id": "2e246cef-2618-4eea-9dc3-a01ecd675ef5",
-    "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-    "tokens": [
-      "awaited",
-      "cleared",
-      "december",
-      "ethereum",
-      "glamsterdam",
-      "here",
-      "know",
-      "much",
-      "test",
-      "upgrade",
-      "what"
-    ],
-    "ts": 1795755026.7950006
-  },
-  {
-    "id": "https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them",
-    "title": "AI is driving a flood of crypto bug reports. Now it’s helping sort them",
-    "tokens": [
-      "bug",
-      "crypto",
-      "driving",
-      "flood",
-      "helping",
-      "now",
-      "reports",
-      "sort",
-      "them"
-    ],
-    "ts": 1795755035.4532087
-  },
-  {
-    "id": "https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash",
-    "title": "Privacy coins face diverging fortunes as KuCoin moves to drop Monero",
-    "tokens": [
-      "coins",
-      "diverging",
-      "drop",
-      "face",
-      "fortunes",
-      "kucoin",
-      "monero",
-      "moves",
-      "privacy"
-    ],
-    "ts": 1795755043.0294793
-  },
-  {
-    "id": "WP-MKTW-0005368111",
-    "title": "Nvidia’s stock has tumbled 27% over one chaotic month. The next big test lies in the week ahead",
-    "tokens": [
-      "ahead",
-      "big",
-      "chaotic",
-      "lies",
-      "month",
-      "next",
-      "nvidia",
-      "one",
-      "stock",
-      "test",
-      "tumbled",
-      "week"
-    ],
-    "ts": 1795790614.654933
-  },
-  {
-    "id": "WP-MKTW-0005371270",
-    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-    "tokens": [
-      "can",
-      "clearing",
-      "downsize",
-      "house",
-      "how",
-      "kids",
-      "legal",
-      "nightmare",
-      "ordeal",
-      "parents",
-      "putting",
-      "same",
-      "through",
-      "without"
-    ],
-    "ts": 1795790623.0084305
-  },
-  {
-    "id": "WP-MKTW-0005367166",
-    "title": "Renters are now a national political constituency that can influence elections",
-    "tokens": [
-      "can",
-      "constituency",
-      "elections",
-      "influence",
-      "national",
-      "now",
-      "political",
-      "renters"
-    ],
-    "ts": 1795790630.8218486
-  },
-  {
-    "id": "WP-MKTW-0005365227",
-    "title": "A 10% cap on credit-card interest rates? Holiday shoppers shouldn’t bank on it.",
-    "tokens": [
-      "bank",
-      "cap",
-      "card",
-      "credit",
-      "holiday",
-      "interest",
-      "rates",
-      "shoppers",
-      "shouldn"
-    ],
-    "ts": 1795790639.749319
-  },
-  {
-    "id": "WP-MKTW-0005368373",
-    "title": "‘My life is in the stock market’: Recent volatility is shaking up holiday spending plans for these shoppers",
-    "tokens": [
-      "holiday",
-      "life",
-      "market",
-      "plans",
-      "recent",
-      "shaking",
-      "shoppers",
-      "spending",
-      "stock",
-      "these",
-      "volatility"
-    ],
-    "ts": 1795790647.9529314
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/trugolf-announces-1for5-reverse-stock-split-effective-dec-1-93CH-5053577",
-    "title": "TruGolf announces 1-for-5 reverse stock split effective Dec. 1",
-    "tokens": [
-      "announces",
-      "dec",
-      "effective",
-      "reverse",
-      "split",
-      "stock",
-      "trugolf"
-    ],
-    "ts": 1795790656.436738
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574",
-    "title": "Nvidia halts server shipments to four Southeast Asian countries, FT reports",
-    "tokens": [
-      "asian",
-      "countries",
-      "four",
-      "halts",
-      "nvidia",
-      "reports",
-      "server",
-      "shipments",
-      "southeast"
-    ],
-    "ts": 1795790664.267819
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-kodiak-gas-services-stock-keeps-90-target-93CH-5053573",
-    "title": "Stifel reiterates Buy on Kodiak Gas Services stock, keeps $90 target",
-    "tokens": [
-      "buy",
-      "gas",
-      "keeps",
-      "kodiak",
-      "reiterates",
-      "services",
-      "stifel",
-      "stock",
-      "target"
-    ],
-    "ts": 1795790672.3424327
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/explainerblack-friday-test-for-retailers-as-tight-budgets-meet-aisavvy-shoppers-5053309",
-    "title": "Explainer-Black Friday test for retailers as tight budgets meet AI-savvy shoppers",
-    "tokens": [
-      "black",
-      "budgets",
-      "explainer",
-      "friday",
-      "meet",
-      "retailers",
-      "savvy",
-      "shoppers",
-      "test",
-      "tight"
-    ],
-    "ts": 1795790680.6777587
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/trisalus-life-sciences-officer-sells-4925-in-common-stock-93CH-5053571",
-    "title": "Trisalus Life Sciences officer sells $4,925 in common stock",
-    "tokens": [
-      "925",
-      "common",
-      "life",
-      "officer",
-      "sciences",
-      "sells",
-      "stock",
-      "trisalus"
-    ],
-    "ts": 1795790691.854439
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/european-shares-extend-rally-but-bruising-november-leaves-ai-scars-5053023",
-    "title": "European shares extend rally, but bruising November leaves AI scars",
-    "tokens": [
-      "bruising",
-      "european",
-      "extend",
-      "leaves",
-      "november",
-      "rally",
-      "scars",
-      "shares"
-    ],
-    "ts": 1795790699.433066
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/vivakor-unit-expands-water-infrastructure-in-texas-oil-regions-93CH-5053564",
-    "title": "Vivakor unit expands water infrastructure in Texas oil regions",
-    "tokens": [
-      "expands",
-      "infrastructure",
-      "oil",
-      "regions",
-      "texas",
-      "unit",
-      "vivakor",
-      "water"
-    ],
-    "ts": 1795790712.1290464
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/blue-gold-signs-mou-with-current-technology-for-ai-gold-payments-93CH-5053563",
-    "title": "Blue Gold signs MOU with Current Technology for AI gold payments",
-    "tokens": [
-      "blue",
-      "current",
-      "gold",
-      "mou",
-      "payments",
-      "signs",
-      "technology"
-    ],
-    "ts": 1795790721.3044186
-  },
-  {
     "id": "oilprice-news-46189",
     "title": "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say",
     "tokens": [
@@ -24264,5 +23959,303 @@
       "update"
     ],
     "ts": 1797548919.3660462
+  },
+  {
+    "id": "WP-MKTW-0005395727",
+    "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "tokens": [
+      "blowout",
+      "days",
+      "earnings",
+      "feeling",
+      "forecasts",
+      "may",
+      "micron",
+      "past",
+      "pressure",
+      "stock"
+    ],
+    "ts": 1797560359.250556
+  },
+  {
+    "id": "WP-MKTW-0005395523",
+    "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+    "tokens": [
+      "bull",
+      "chip",
+      "could",
+      "entered",
+      "happen",
+      "here",
+      "history",
+      "just",
+      "market",
+      "next",
+      "stocks",
+      "what"
+    ],
+    "ts": 1797560366.9637687
+  },
+  {
+    "id": "WP-MKTW-0005374022",
+    "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+    "tokens": [
+      "americans",
+      "choose",
+      "loss",
+      "move",
+      "shot",
+      "wegovy",
+      "weight"
+    ],
+    "ts": 1797560375.681274
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/affirm-director-noel-bertram-watson-sells-229329-in-company-stock-93CH-5094064",
+    "title": "Affirm director Noel Bertram Watson sells $229,329 in company stock",
+    "tokens": [
+      "229",
+      "329",
+      "affirm",
+      "bertram",
+      "company",
+      "director",
+      "noel",
+      "sells",
+      "stock",
+      "watson"
+    ],
+    "ts": 1797560384.271626
+  },
+  {
+    "id": "https://www.investing.com/news/earnings/blackberry-earnings-beat-by-004-revenue-topped-estimates-5094055",
+    "title": "BlackBerry earnings beat by $0.04, revenue topped estimates",
+    "tokens": [
+      "beat",
+      "blackberry",
+      "earnings",
+      "estimates",
+      "revenue",
+      "topped"
+    ],
+    "ts": 1797560392.3526475
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
+    "title": "Oil steady after two-day rally as Iran tanker attacks threaten supply",
+    "tokens": [
+      "attacks",
+      "day",
+      "iran",
+      "oil",
+      "rally",
+      "steady",
+      "supply",
+      "tanker",
+      "threaten",
+      "two"
+    ],
+    "ts": 1797560400.5643413
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/reddits-google-risk-explained-as-data-deal-enters-final-120day-stage-93CH-5094051",
+    "title": "Reddit’s Google risk explained as data deal enters final 120-day stage",
+    "tokens": [
+      "120",
+      "data",
+      "day",
+      "deal",
+      "enters",
+      "explained",
+      "final",
+      "google",
+      "reddit",
+      "risk",
+      "stage"
+    ],
+    "ts": 1797560408.0554657
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/rh-chairman-and-ceo-gary-friedman-sells-256m-in-stock-93CH-5094050",
+    "title": "Rh chairman and CEO Gary Friedman sells $25.6M in stock",
+    "tokens": [
+      "ceo",
+      "chairman",
+      "friedman",
+      "gary",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797560415.3643167
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
+    "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+    "tokens": [
+      "attacks",
+      "east",
+      "middle",
+      "oil",
+      "premium",
+      "reboot",
+      "risk",
+      "slips",
+      "tanker"
+    ],
+    "ts": 1797560423.3687084
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/reddit-shares-slip-as-google-deal-enters-final-120day-period-renewal-unclear-5094039",
+    "title": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
+    "tokens": [
+      "120",
+      "day",
+      "deal",
+      "enters",
+      "final",
+      "google",
+      "period",
+      "reddit",
+      "renewal",
+      "shares",
+      "slip",
+      "unclear"
+    ],
+    "ts": 1797560431.7978635
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+    "title": "Asian stocks rise after US tech rally, yen frail before BOJ",
+    "tokens": [
+      "asian",
+      "before",
+      "boj",
+      "frail",
+      "rally",
+      "rise",
+      "stocks",
+      "tech",
+      "yen"
+    ],
+    "ts": 1797560439.8031747
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/guidewire-software-ceo-sells-722848-in-common-stock-93CH-5094035",
+    "title": "Guidewire Software CEO sells $722,848 in common stock",
+    "tokens": [
+      "722",
+      "848",
+      "ceo",
+      "common",
+      "guidewire",
+      "sells",
+      "software",
+      "stock"
+    ],
+    "ts": 1797560447.6537755
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/guidewire-software-president-sells-516282-in-common-stock-93CH-5094034",
+    "title": "Guidewire Software president sells $516,282 in common stock",
+    "tokens": [
+      "282",
+      "516",
+      "common",
+      "guidewire",
+      "president",
+      "sells",
+      "software",
+      "stock"
+    ],
+    "ts": 1797560454.5545495
+  },
+  {
+    "id": "oilprice-article-46369",
+    "title": "Oil's Wildest Trading Days of 2026",
+    "tokens": [
+      "2026",
+      "days",
+      "oil",
+      "trading",
+      "wildest"
+    ],
+    "ts": 1797560463.673095
+  },
+  {
+    "id": "oilprice-article-46368",
+    "title": "U.S. Battery Storage Hits Record Highs Despite Policy Rollbacks",
+    "tokens": [
+      "battery",
+      "despite",
+      "highs",
+      "hits",
+      "policy",
+      "record",
+      "rollbacks",
+      "storage"
+    ],
+    "ts": 1797560470.8944855
+  },
+  {
+    "id": "oilprice-news-46369",
+    "title": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen",
+    "tokens": [
+      "capacity",
+      "deepen",
+      "fuel",
+      "half",
+      "refineries",
+      "run",
+      "russia",
+      "shortages"
+    ],
+    "ts": 1797560474.908297
+  },
+  {
+    "id": "oilprice-news-46368",
+    "title": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
+    "tokens": [
+      "billion",
+      "britain",
+      "capture",
+      "carbon",
+      "course",
+      "housing",
+      "redirects",
+      "reverses"
+    ],
+    "ts": 1797560474.9215553
+  },
+  {
+    "id": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
+    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+    "tokens": [
+      "australia",
+      "coinbase",
+      "futures",
+      "joins",
+      "offering",
+      "okx",
+      "perpetual",
+      "retail"
+    ],
+    "ts": 1797560479.5359685
+  },
+  {
+    "id": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+    "tokens": [
+      "964m",
+      "agrees",
+      "anti",
+      "app",
+      "block",
+      "cash",
+      "failures",
+      "laundering",
+      "money",
+      "penalty"
+    ],
+    "ts": 1797560488.3350556
   }
 ]

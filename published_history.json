@@ -1,360 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/insider-trading-news/shoulder-innovations-coo-sells-15400-in-common-stock-93CH-5054156",
-    "title": "Shoulder Innovations COO sells $15,400 in common stock",
-    "tokens": [
-      "400",
-      "common",
-      "coo",
-      "innovations",
-      "sells",
-      "shoulder",
-      "stock"
-    ],
-    "ts": 1795840820.5517485
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/japan-post-sells-161-million-in-aflac-stock-93CH-5054155",
-    "title": "Japan Post sells $1.61 million in Aflac stock",
-    "tokens": [
-      "aflac",
-      "japan",
-      "million",
-      "post",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795840831.5155203
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/plug-power-cfo-sells-66476-in-company-stock-93CH-5054154",
-    "title": "Plug Power CFO sells $66,476 in company stock",
-    "tokens": [
-      "476",
-      "cfo",
-      "company",
-      "plug",
-      "power",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795840843.4649684
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/doordash-general-counsel-sells-370160-in-company-stock-93CH-5054145",
-    "title": "Doordash general counsel sells $370,160 in company stock",
-    "tokens": [
-      "160",
-      "370",
-      "company",
-      "counsel",
-      "doordash",
-      "general",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795840852.2933347
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/doordash-chief-accounting-officer-sells-390982-in-stock-93CH-5054143",
-    "title": "DoorDash chief accounting officer sells $390,982 in stock",
-    "tokens": [
-      "390",
-      "982",
-      "accounting",
-      "chief",
-      "doordash",
-      "officer",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795840861.706902
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/doordash-president-sells-263-million-in-company-stock-93CH-5054138",
-    "title": "DoorDash president sells $2.63 million in company stock",
-    "tokens": [
-      "company",
-      "doordash",
-      "million",
-      "president",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795840869.728439
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/turtle-creek-sells-361612-in-jeldwen-holding-shares-93CH-5054137",
-    "title": "Turtle Creek sells $361,612 in JELD-WEN Holding shares",
-    "tokens": [
-      "361",
-      "612",
-      "creek",
-      "holding",
-      "jeld",
-      "sells",
-      "shares",
-      "turtle",
-      "wen"
-    ],
-    "ts": 1795840878.6975381
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/solaris-energy-infrastructure-director-buys-32351-in-stock-93CH-5054135",
-    "title": "Solaris energy infrastructure director buys $32,351 in stock",
-    "tokens": [
-      "351",
-      "buys",
-      "director",
-      "energy",
-      "infrastructure",
-      "solaris",
-      "stock"
-    ],
-    "ts": 1795840886.5038667
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/cognizant-ceo-ravi-kumar-sells-503281-in-company-stock-93CH-5054134",
-    "title": "Cognizant CEO Ravi Kumar sells $503,281 in company stock",
-    "tokens": [
-      "281",
-      "503",
-      "ceo",
-      "cognizant",
-      "company",
-      "kumar",
-      "ravi",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795840896.4291215
-  },
-  {
-    "id": "oilprice-article-46194",
-    "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
-    "tokens": [
-      "centers",
-      "could",
-      "data",
-      "factories",
-      "power",
-      "run",
-      "solar",
-      "wasted",
-      "wind"
-    ],
-    "ts": 1795840906.5769253
-  },
-  {
-    "id": "oilprice-news-46194",
-    "title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
-    "tokens": [
-      "first",
-      "fuel",
-      "hike",
-      "indonesia",
-      "mull",
-      "oil",
-      "price",
-      "pushes",
-      "subsidized",
-      "surge",
-      "years"
-    ],
-    "ts": 1795840916.4748185
-  },
-  {
-    "id": "WP-MKTW-0005368675",
-    "title": "These tech stocks may let you play defense without giving up on AI",
-    "tokens": [
-      "defense",
-      "giving",
-      "let",
-      "may",
-      "play",
-      "stocks",
-      "tech",
-      "these",
-      "without",
-      "you"
-    ],
-    "ts": 1795873126.1341727
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/where-does-last-weeks-selloff-stand-in-history-and-whats-driven-bigger-ones-5054320",
-    "title": "Where does last week’s selloff stand in history, and what’s driven bigger ones?",
-    "tokens": [
-      "bigger",
-      "does",
-      "driven",
-      "history",
-      "last",
-      "ones",
-      "selloff",
-      "stand",
-      "week",
-      "what",
-      "where"
-    ],
-    "ts": 1795873134.4625764
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
-    "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
-    "tokens": [
-      "activity",
-      "argentina",
-      "bid",
-      "court",
-      "falklands",
-      "international",
-      "near",
-      "oil",
-      "rejected",
-      "stop"
-    ],
-    "ts": 1795873146.0349665
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
-    "title": "From bonds to gold: UBS outlines how to build resilient portfolios for 2027",
-    "tokens": [
-      "2027",
-      "bonds",
-      "build",
-      "gold",
-      "how",
-      "outlines",
-      "portfolios",
-      "resilient",
-      "ubs"
-    ],
-    "ts": 1795873155.6770337
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/157-our-aipicked-stocks-for-december-will-be-out-soon--now-for-60-off-5054307",
-    "title": "+157%: Our AI-picked stocks for December will be out SOON - Now for 60% off",
-    "tokens": [
-      "157",
-      "december",
-      "now",
-      "off",
-      "our",
-      "picked",
-      "soon",
-      "stocks"
-    ],
-    "ts": 1795873165.3132596
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/remitly-global-cfo-sells-541750-in-company-stock-93CH-5054305",
-    "title": "Remitly Global CFO sells $541,750 in company stock",
-    "tokens": [
-      "541",
-      "750",
-      "cfo",
-      "company",
-      "global",
-      "remitly",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795873174.3553655
-  },
-  {
-    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
-    "title": "Bitcoin price falls below $60,000 as whales buy dip, ETF outflows mount",
-    "tokens": [
-      "000",
-      "below",
-      "bitcoin",
-      "buy",
-      "dip",
-      "etf",
-      "falls",
-      "mount",
-      "outflows",
-      "price",
-      "whales"
-    ],
-    "ts": 1795873186.603538
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/vericel-director-robert-zerbe-sells-264862-in-company-stock-93CH-5054297",
-    "title": "Vericel director Robert Zerbe sells $264,862 in company stock",
-    "tokens": [
-      "264",
-      "862",
-      "company",
-      "director",
-      "robert",
-      "sells",
-      "stock",
-      "vericel",
-      "zerbe"
-    ],
-    "ts": 1795873196.2176185
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/syra-health-director-buys-719-in-common-stock-93CH-5054296",
-    "title": "Syra Health director buys $719 in common stock",
-    "tokens": [
-      "719",
-      "buys",
-      "common",
-      "director",
-      "health",
-      "stock",
-      "syra"
-    ],
-    "ts": 1795873204.8042443
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/vericel-cfo-sells-151m-in-common-stock-93CH-5054293",
-    "title": "Vericel CFO sells $1.51M in common stock",
-    "tokens": [
-      "51m",
-      "cfo",
-      "common",
-      "sells",
-      "stock",
-      "vericel"
-    ],
-    "ts": 1795873214.1614337
-  },
-  {
-    "id": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-spotted-bellring-brands-66-rally-early-93CH-5054287",
-    "title": "InvestingPro’s Fair Value spotted BellRing Brands’ 66% rally early",
-    "tokens": [
-      "bellring",
-      "brands",
-      "early",
-      "fair",
-      "investingpro",
-      "rally",
-      "spotted",
-      "value"
-    ],
-    "ts": 1795873223.929617
-  },
-  {
-    "id": "bd362d9a-d234-417a-8c4e-efe58404a3aa",
-    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-    "tokens": [
-      "asset",
-      "bear",
-      "bitcoin",
-      "btc",
-      "delivering",
-      "digital",
-      "market",
-      "questioning",
-      "value",
-      "veteran"
-    ],
-    "ts": 1795873234.5801718
-  },
-  {
     "id": "31da3708-85ec-480e-b9ae-a9ecc33eecde",
     "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
     "tokens": [
@@ -24183,5 +23828,366 @@
       "year"
     ],
     "ts": 1797624022.6403642
+  },
+  {
+    "id": "WP-MKTW-0005396418",
+    "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+    "tokens": [
+      "above",
+      "air",
+      "anthropic",
+      "now",
+      "pushes",
+      "rarefied",
+      "stock",
+      "surge",
+      "trillion",
+      "valuation"
+    ],
+    "ts": 1797636400.0946934
+  },
+  {
+    "id": "WP-MKTW-0005396024",
+    "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+    "tokens": [
+      "according",
+      "almost",
+      "any",
+      "bofa",
+      "built",
+      "contra",
+      "cybersecurity",
+      "scenario",
+      "stocks",
+      "trade",
+      "why",
+      "win"
+    ],
+    "ts": 1797636408.775347
+  },
+  {
+    "id": "WP-MKTW-0005396010",
+    "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+    "tokens": [
+      "biggest",
+      "faded",
+      "hottest",
+      "how",
+      "laggards",
+      "market",
+      "nvidia",
+      "one",
+      "stock",
+      "trade"
+    ],
+    "ts": 1797636416.775852
+  },
+  {
+    "id": "WP-MKTW-0005396297",
+    "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+    "tokens": [
+      "against",
+      "judge",
+      "marijuana",
+      "recommends",
+      "recreational",
+      "rescheduling",
+      "slide",
+      "stocks",
+      "weed"
+    ],
+    "ts": 1797636425.3770425
+  },
+  {
+    "id": "WP-MKTW-0005396148",
+    "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+    "tokens": [
+      "exposes",
+      "increasing",
+      "perella",
+      "plunge",
+      "rainmaker",
+      "risk",
+      "run",
+      "stock",
+      "street",
+      "wall",
+      "weinberg"
+    ],
+    "ts": 1797636433.1899173
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/carlyle-group-sets-new-compensation-terms-for-ceo-harvey-schwartz-and-launches-executive-incentive-pool-93CH-5095875",
+    "title": "Carlyle Group sets new compensation terms for CEO Harvey Schwartz and launches executive incentive pool",
+    "tokens": [
+      "carlyle",
+      "ceo",
+      "compensation",
+      "executive",
+      "group",
+      "harvey",
+      "incentive",
+      "launches",
+      "pool",
+      "schwartz",
+      "sets",
+      "terms"
+    ],
+    "ts": 1797636442.2180727
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/nrx-pharmaceuticals-elects-dennis-mcbride-as-director-and-ratifies-auditors-93CH-5095874",
+    "title": "NRX Pharmaceuticals elects Dennis McBride as director and ratifies auditors",
+    "tokens": [
+      "auditors",
+      "dennis",
+      "director",
+      "elects",
+      "mcbride",
+      "nrx",
+      "pharmaceuticals",
+      "ratifies"
+    ],
+    "ts": 1797636449.6854198
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5095873",
+    "title": "Grace Meng reports Alphabet stock purchases in custody accounts",
+    "tokens": [
+      "accounts",
+      "alphabet",
+      "custody",
+      "grace",
+      "meng",
+      "purchases",
+      "reports",
+      "stock"
+    ],
+    "ts": 1797636453.697549
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/yhn-acquisition-i-to-redeem-public-shares-and-proceed-with-nasdaq-delisting-93CH-5095872",
+    "title": "YHN Acquisition I to redeem public shares and proceed with Nasdaq delisting",
+    "tokens": [
+      "acquisition",
+      "delisting",
+      "nasdaq",
+      "proceed",
+      "public",
+      "redeem",
+      "shares",
+      "yhn"
+    ],
+    "ts": 1797636456.6761863
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/soar-ai-changes-independent-auditor-reengages-elliott-davis-for-2026-audit-93CH-5095868",
+    "title": "Soar AI changes independent auditor, re-engages Elliott Davis for 2026 audit",
+    "tokens": [
+      "2026",
+      "audit",
+      "auditor",
+      "changes",
+      "davis",
+      "elliott",
+      "engages",
+      "independent",
+      "soar"
+    ],
+    "ts": 1797636464.4718778
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/fs-credit-opportunities-ceo-buys-729119-in-common-stock-93CH-5095867",
+    "title": "fs credit opportunities CEO buys $729,119 in common stock",
+    "tokens": [
+      "119",
+      "729",
+      "buys",
+      "ceo",
+      "common",
+      "credit",
+      "opportunities",
+      "stock"
+    ],
+    "ts": 1797636471.8038034
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/trump-to-review-white-house-report-on-feds-cook-soon-hassett-says-5095147",
+    "title": "Trump says he wants Fed’s Cook out, as Hassett prepares report",
+    "tokens": [
+      "cook",
+      "fed",
+      "hassett",
+      "prepares",
+      "report",
+      "trump",
+      "wants"
+    ],
+    "ts": 1797636480.1310592
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/kulr-technology-group-announces-executive-departure-and-annual-meeting-results-93CH-5095858",
+    "title": "KULR Technology Group announces executive departure and annual meeting results",
+    "tokens": [
+      "announces",
+      "annual",
+      "departure",
+      "executive",
+      "group",
+      "kulr",
+      "meeting",
+      "results",
+      "technology"
+    ],
+    "ts": 1797636487.5232768
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/oxford-square-capital-to-redeem-10-million-of-550-notes-due-2028-in-january-93CH-5095857",
+    "title": "Oxford Square Capital to redeem $10 million of 5.50% notes due 2028 in January",
+    "tokens": [
+      "2028",
+      "capital",
+      "due",
+      "january",
+      "million",
+      "notes",
+      "oxford",
+      "redeem",
+      "square"
+    ],
+    "ts": 1797636496.2973993
+  },
+  {
+    "id": "oilprice-article-46380",
+    "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
+    "tokens": [
+      "can",
+      "centers",
+      "data",
+      "elon",
+      "launch",
+      "millions",
+      "musk",
+      "really",
+      "space"
+    ],
+    "ts": 1797636505.7858658
+  },
+  {
+    "id": "oilprice-news-46386",
+    "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+    "tokens": [
+      "attacks",
+      "claim",
+      "houthis",
+      "oil",
+      "refineries",
+      "saudi",
+      "two"
+    ],
+    "ts": 1797636514.0059245
+  },
+  {
+    "id": "oilprice-article-46386",
+    "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
+    "tokens": [
+      "about",
+      "energy",
+      "future",
+      "man",
+      "question",
+      "truths",
+      "uncomfortable"
+    ],
+    "ts": 1797636521.811072
+  },
+  {
+    "id": "oilprice-news-46380",
+    "title": "Angola’s Oil Production Dips Below Government Target",
+    "tokens": [
+      "angola",
+      "below",
+      "dips",
+      "government",
+      "oil",
+      "production",
+      "target"
+    ],
+    "ts": 1797636530.0739067
+  },
+  {
+    "id": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+    "title": "Binance restricts KuCoin transactions following EU sanctions",
+    "tokens": [
+      "binance",
+      "following",
+      "kucoin",
+      "restricts",
+      "sanctions",
+      "transactions"
+    ],
+    "ts": 1797636538.443358
+  },
+  {
+    "id": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
+    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+    "tokens": [
+      "bittensor",
+      "emergency",
+      "kill",
+      "quantum",
+      "resistant",
+      "signatures",
+      "switch",
+      "upgrades"
+    ],
+    "ts": 1797636546.5631347
+  },
+  {
+    "id": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
+    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "tokens": [
+      "adopts",
+      "bitcoin",
+      "centers",
+      "data",
+      "fees",
+      "grid",
+      "miners",
+      "power",
+      "texas"
+    ],
+    "ts": 1797636554.442561
+  },
+  {
+    "id": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
+    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+    "tokens": [
+      "2027",
+      "budget",
+      "french",
+      "parliament",
+      "passes",
+      "stablecoin",
+      "swap",
+      "tax",
+      "without"
+    ],
+    "ts": 1797636562.2094018
+  },
+  {
+    "id": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+    "tokens": [
+      "bullish",
+      "equiniti",
+      "grants",
+      "relief",
+      "sec",
+      "staff",
+      "stock",
+      "tokenization"
+    ],
+    "ts": 1797636569.7843254
   }
 ]

@@ -1,262 +1,5 @@
 [
   {
-    "id": "https://markets.businessinsider.com/news/stocks/winter-has-a-new-destination-discover-la-paz-baja-california-sur-mexico-1036806777",
-    "title": "Winter Has a New Destination: Discover La Paz, Baja California Sur, Mexico",
-    "tokens": [
-      "baja",
-      "california",
-      "destination",
-      "discover",
-      "mexico",
-      "paz",
-      "sur",
-      "winter"
-    ],
-    "ts": 1795901116.8976538
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-trusted-investor-counsel-encourages-lkq-corporation-investors-to-inquire-about-securities-class-action-investigation-lkq-1036694827",
-    "title": "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages LKQ Corporation Investors to Inquire About Securities Class Action Investigation - LKQ",
-    "tokens": [
-      "about",
-      "action",
-      "class",
-      "corporation",
-      "counsel",
-      "encourages",
-      "inquire",
-      "investigation",
-      "investor",
-      "investors",
-      "lkq",
-      "rosen",
-      "securities",
-      "trusted"
-    ],
-    "ts": 1795901125.3901935
-  },
-  {
-    "id": "oilprice-article-46191",
-    "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
-    "tokens": [
-      "battle",
-      "deep",
-      "environmental",
-      "legal",
-      "mining",
-      "plans",
-      "sea",
-      "spark"
-    ],
-    "ts": 1795901135.8426223
-  },
-  {
-    "id": "oilprice-article-46195",
-    "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
-    "tokens": [
-      "campaign",
-      "earths",
-      "energy",
-      "fuels",
-      "million",
-      "pound",
-      "rare",
-      "run",
-      "shelves",
-      "uranium"
-    ],
-    "ts": 1795901145.5865
-  },
-  {
-    "id": "oilprice-article-46190",
-    "title": "New York Bets $228 Million on the Future of Offshore Wind",
-    "tokens": [
-      "228",
-      "bets",
-      "future",
-      "million",
-      "offshore",
-      "wind",
-      "york"
-    ],
-    "ts": 1795901154.2848434
-  },
-  {
-    "id": "oilprice-news-46195",
-    "title": "Oil Surge Pushes Indonesia to Mull First Subsidized Fuel Price Hike in Years",
-    "tokens": [
-      "first",
-      "fuel",
-      "hike",
-      "indonesia",
-      "mull",
-      "oil",
-      "price",
-      "pushes",
-      "subsidized",
-      "surge",
-      "years"
-    ],
-    "ts": 1795901158.2992804
-  },
-  {
-    "id": "2089659d-c615-45f5-ba3e-17d0e9c04f18",
-    "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-    "tokens": [
-      "back",
-      "bank",
-      "bitcoin",
-      "cautious",
-      "central",
-      "latvia",
-      "line",
-      "plans",
-      "pushes",
-      "reserve",
-      "takes",
-      "tokenization"
-    ],
-    "ts": 1795901163.6060076
-  },
-  {
-    "id": "b4a8103e-465f-4c80-87cc-273ac9c7ac25",
-    "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-    "tokens": [
-      "adds",
-      "bitdeer",
-      "drop",
-      "holding",
-      "million",
-      "stock",
-      "tether",
-      "through"
-    ],
-    "ts": 1795901172.3579369
-  },
-  {
-    "id": "ac3a8e81-a3fe-40e7-8136-edd7218946b7",
-    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-    "tokens": [
-      "billion",
-      "bybit",
-      "get",
-      "hack",
-      "postmortem",
-      "ready",
-      "see",
-      "won",
-      "you"
-    ],
-    "ts": 1795901181.2534585
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
-    "title": "Iran war threatens Saudi energy infrastructure as Houthi attacks intensify",
-    "tokens": [
-      "attacks",
-      "energy",
-      "houthi",
-      "infrastructure",
-      "intensify",
-      "iran",
-      "saudi",
-      "threatens",
-      "war"
-    ],
-    "ts": 1795919271.1974726
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479",
-    "title": "College Board cyberattack exposes user data, disrupts account registration",
-    "tokens": [
-      "account",
-      "board",
-      "college",
-      "cyberattack",
-      "data",
-      "disrupts",
-      "exposes",
-      "registration",
-      "user"
-    ],
-    "ts": 1795919279.0634046
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
-    "title": "Health in Tech executive sells $10,733 in stock",
-    "tokens": [
-      "733",
-      "executive",
-      "health",
-      "sells",
-      "stock",
-      "tech"
-    ],
-    "ts": 1795919287.1194122
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-3884-in-gabelli-healthcare--wellnessrx-trust-93CH-5054471",
-    "title": "Saba Capital buys $3,884 in Gabelli Healthcare & WellnessRx Trust",
-    "tokens": [
-      "884",
-      "buys",
-      "capital",
-      "gabelli",
-      "healthcare",
-      "saba",
-      "trust",
-      "wellnessrx"
-    ],
-    "ts": 1795919297.1818216
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
-    "title": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
-    "tokens": [
-      "305",
-      "472",
-      "capital",
-      "dynamic",
-      "fund",
-      "income",
-      "pimco",
-      "saba",
-      "sells",
-      "strategy"
-    ],
-    "ts": 1795919306.0108423
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/iran-used-spacexs-starlink-in-attacks-on-us-forces--washington-post-5054463",
-    "title": "Iran used SpaceX’s Starlink in attacks on U.S. forces - Washington Post",
-    "tokens": [
-      "attacks",
-      "forces",
-      "iran",
-      "post",
-      "spacex",
-      "starlink",
-      "used",
-      "washington"
-    ],
-    "ts": 1795919315.1403975
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/angel-oak-portfolio-manager-buys-12530-in-trust-stock-93CH-5054461",
-    "title": "Angel Oak portfolio manager buys $12,530 in trust stock",
-    "tokens": [
-      "530",
-      "angel",
-      "buys",
-      "manager",
-      "oak",
-      "portfolio",
-      "stock",
-      "trust"
-    ],
-    "ts": 1795919323.8780174
-  },
-  {
     "id": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
     "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
     "tokens": [
@@ -24141,5 +23884,267 @@
       "taiwan"
     ],
     "ts": 1797668943.1514504
+  },
+  {
+    "id": "WP-MKTW-0005395368",
+    "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+    "tokens": [
+      "backlash",
+      "beset",
+      "better",
+      "economy",
+      "high",
+      "inflation",
+      "year"
+    ],
+    "ts": 1797690576.8817987
+  },
+  {
+    "id": "WP-MKTW-0005396137",
+    "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+    "tokens": [
+      "bond",
+      "further",
+      "indicator",
+      "market",
+      "selloff",
+      "stock",
+      "suggests",
+      "why"
+    ],
+    "ts": 1797690584.6570392
+  },
+  {
+    "id": "WP-MKTW-0005395994",
+    "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+    "tokens": [
+      "chipdollar",
+      "dollar",
+      "fatal",
+      "flaw",
+      "fueling",
+      "one",
+      "street",
+      "theory",
+      "wall"
+    ],
+    "ts": 1797690592.4183202
+  },
+  {
+    "id": "WP-MKTW-0005396076",
+    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+    "tokens": [
+      "answer",
+      "happy",
+      "life",
+      "make",
+      "one",
+      "questions",
+      "ready",
+      "retire",
+      "sure",
+      "these",
+      "work",
+      "your"
+    ],
+    "ts": 1797690600.4251263
+  },
+  {
+    "id": "WP-MKTW-0005396343",
+    "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+    "tokens": [
+      "benefit",
+      "congress",
+      "control",
+      "could",
+      "democrats",
+      "here",
+      "soon",
+      "stocks",
+      "take"
+    ],
+    "ts": 1797690608.800909
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
+    "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
+    "tokens": [
+      "attacks",
+      "drone",
+      "hit",
+      "injured",
+      "oil",
+      "refinery",
+      "russia",
+      "southern",
+      "three",
+      "ukraine",
+      "while"
+    ],
+    "ts": 1797690616.9872463
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+    "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+    "tokens": [
+      "christmas",
+      "cities",
+      "concern",
+      "could",
+      "defences",
+      "disrupt",
+      "french",
+      "ramp",
+      "shopping",
+      "unrest"
+    ],
+    "ts": 1797690624.5441468
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/destination-xl-director-elaine-rubin-sells-220-in-stock-93CH-5096487",
+    "title": "Destination XL director Elaine Rubin sells $220 in stock",
+    "tokens": [
+      "220",
+      "destination",
+      "director",
+      "elaine",
+      "rubin",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797690632.101537
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-coo-sells-106053-in-company-stock-93CH-5096486",
+    "title": "Crescent Biopharma COO sells $106,053 in company stock",
+    "tokens": [
+      "053",
+      "106",
+      "biopharma",
+      "company",
+      "coo",
+      "crescent",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797690640.2740653
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/crescent-biopharma-ceo-sells-219207-in-shares-for-taxes-93CH-5096485",
+    "title": "Crescent Biopharma CEO sells $219,207 in shares for taxes",
+    "tokens": [
+      "207",
+      "219",
+      "biopharma",
+      "ceo",
+      "crescent",
+      "sells",
+      "shares",
+      "taxes"
+    ],
+    "ts": 1797690649.1044466
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/travel--leisure-director-george-herrera-sells-107401-in-stock-93CH-5096484",
+    "title": "Travel & Leisure director George Herrera sells $107,401 in stock",
+    "tokens": [
+      "107",
+      "401",
+      "director",
+      "george",
+      "herrera",
+      "leisure",
+      "sells",
+      "stock",
+      "travel"
+    ],
+    "ts": 1797690657.0065176
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5096480",
+    "title": "Grace Meng reports Alphabet stock purchases in custody accounts",
+    "tokens": [
+      "accounts",
+      "alphabet",
+      "custody",
+      "grace",
+      "meng",
+      "purchases",
+      "reports",
+      "stock"
+    ],
+    "ts": 1797690661.0217197
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-f-kasel-sells-187828-in-company-stock-93CH-5096471",
+    "title": "L.B. Foster CEO John F. Kasel sells $187,828 in company stock",
+    "tokens": [
+      "187",
+      "828",
+      "ceo",
+      "company",
+      "foster",
+      "john",
+      "kasel",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797690664.63244
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/2027-outlook-why-economic-resilience-could-once-again-surprise-investors-5096467",
+    "title": "2027 outlook: Why economic resilience could once again surprise investors",
+    "tokens": [
+      "2027",
+      "again",
+      "could",
+      "economic",
+      "investors",
+      "once",
+      "outlook",
+      "resilience",
+      "surprise",
+      "why"
+    ],
+    "ts": 1797690672.520528
+  },
+  {
+    "id": "0450c894-6f04-4146-be16-1cfeff4ebd8f",
+    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+    "tokens": [
+      "behind",
+      "bets",
+      "bitcoin",
+      "can",
+      "gold",
+      "money",
+      "more",
+      "put",
+      "revive",
+      "risky",
+      "scrutiny",
+      "tether",
+      "usdt"
+    ],
+    "ts": 1797690681.3343258
+  },
+  {
+    "id": "7c7bee6f-9959-484f-a804-78158fc45f3b",
+    "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "tokens": [
+      "000",
+      "313",
+      "bitcoin",
+      "btc",
+      "crypto",
+      "eth",
+      "jump",
+      "millon",
+      "rally",
+      "shorts",
+      "tops",
+      "wipes"
+    ],
+    "ts": 1797690689.4442706
   }
 ]

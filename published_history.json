@@ -1,212 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
-    "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
-    "tokens": [
-      "attacks",
-      "forces",
-      "iran",
-      "post",
-      "reports",
-      "starlink",
-      "used",
-      "washington"
-    ],
-    "ts": 1795919327.890177
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
-    "title": "Kaltura officer sells $13,489 in common stock",
-    "tokens": [
-      "489",
-      "common",
-      "kaltura",
-      "officer",
-      "sells",
-      "stock"
-    ],
-    "ts": 1795919331.543501
-  },
-  {
-    "id": "oilprice-article-46198",
-    "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
-    "tokens": [
-      "builds",
-      "demand",
-      "just",
-      "lines",
-      "meet",
-      "needed",
-      "power"
-    ],
-    "ts": 1795919342.1252477
-  },
-  {
-    "id": "oilprice-news-46198",
-    "title": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
-    "tokens": [
-      "faces",
-      "growing",
-      "higher",
-      "iraq",
-      "opec",
-      "pressure",
-      "pushes",
-      "quota"
-    ],
-    "ts": 1795919346.1377707
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
-    "title": "OPEC+ agrees in principle to keep oil quotas unchanged in Q1 2027 - Bloomberg",
-    "tokens": [
-      "2027",
-      "agrees",
-      "bloomberg",
-      "keep",
-      "oil",
-      "opec",
-      "principle",
-      "quotas",
-      "unchanged"
-    ],
-    "ts": 1795949549.750224
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/uk-netflix-amazon-viewers-could-face-bbc-license-fee-under-reforms--times-5054497",
-    "title": "UK Netflix, Amazon viewers could face BBC license fee under reforms - Times",
-    "tokens": [
-      "amazon",
-      "bbc",
-      "could",
-      "face",
-      "fee",
-      "license",
-      "netflix",
-      "reforms",
-      "times",
-      "under",
-      "viewers"
-    ],
-    "ts": 1795949561.30315
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5053603",
-    "title": "Street Calls of the Week",
-    "tokens": [
-      "calls",
-      "street",
-      "week"
-    ],
-    "ts": 1795949570.7431726
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/pakistan-deploys-troops-to-saudi-arabia-as-regional-security-concerns-mount-5054496",
-    "title": "Pakistan deploys troops to Saudi Arabia as regional security concerns mount",
-    "tokens": [
-      "arabia",
-      "concerns",
-      "deploys",
-      "mount",
-      "pakistan",
-      "regional",
-      "saudi",
-      "security",
-      "troops"
-    ],
-    "ts": 1795949579.903562
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
-    "title": "What’s the GDP impact of the UK-EU reset deal?",
-    "tokens": [
-      "deal",
-      "gdp",
-      "impact",
-      "reset",
-      "what"
-    ],
-    "ts": 1795949588.8976486
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492",
-    "title": "South Korea may double stock rescue fund to $15 billion amid market rout",
-    "tokens": [
-      "billion",
-      "double",
-      "fund",
-      "korea",
-      "market",
-      "may",
-      "rescue",
-      "rout",
-      "south",
-      "stock"
-    ],
-    "ts": 1795949598.1686583
-  },
-  {
-    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-    "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-    "tokens": [
-      "59k",
-      "bitcoin",
-      "bottom",
-      "debate",
-      "fuel",
-      "hovers",
-      "investor",
-      "losses",
-      "near",
-      "price"
-    ],
-    "ts": 1795949606.2293484
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality-5054490",
-    "title": "Swiss vote on easing weapons exports in test of neutrality",
-    "tokens": [
-      "easing",
-      "exports",
-      "neutrality",
-      "swiss",
-      "test",
-      "vote",
-      "weapons"
-    ],
-    "ts": 1795949615.8359046
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489",
-    "title": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
-    "tokens": [
-      "billion",
-      "black",
-      "friday",
-      "jumps",
-      "online",
-      "record",
-      "spending"
-    ],
-    "ts": 1795949624.3609831
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/binance-adds-hong-kong-stock-trading-in-push-beyond-cryptocurrencies-5054487",
-    "title": "Binance adds Hong Kong stock trading in push beyond cryptocurrencies",
-    "tokens": [
-      "adds",
-      "beyond",
-      "binance",
-      "cryptocurrencies",
-      "hong",
-      "kong",
-      "push",
-      "stock",
-      "trading"
-    ],
-    "ts": 1795949633.0155098
-  },
-  {
     "id": "https://www.eia.gov/pressroom/releases/press593.php",
     "title": "EIA expects a mixed picture for winter fuel costs this year",
     "tokens": [
@@ -24146,5 +23939,225 @@
       "wipes"
     ],
     "ts": 1797690689.4442706
+  },
+  {
+    "id": "WP-MKTW-0005396464",
+    "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+    "tokens": [
+      "again",
+      "beginning",
+      "cameras",
+      "comeback",
+      "digital",
+      "headphones",
+      "just",
+      "lists",
+      "retro",
+      "tech",
+      "topping",
+      "why",
+      "wired",
+      "wish"
+    ],
+    "ts": 1797705800.2985973
+  },
+  {
+    "id": "WP-MKTW-0005395357",
+    "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+    "tokens": [
+      "buy",
+      "later",
+      "learning",
+      "money",
+      "now",
+      "pay",
+      "slippery",
+      "slope",
+      "teens",
+      "use"
+    ],
+    "ts": 1797705809.210593
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+    "title": "Iran says two more tankers hit mines in Hormuz, raising risk of clash with U.S.",
+    "tokens": [
+      "clash",
+      "hit",
+      "hormuz",
+      "iran",
+      "mines",
+      "more",
+      "raising",
+      "risk",
+      "tankers",
+      "two"
+    ],
+    "ts": 1797705817.7056026
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+    "title": "Why BCA says we are seeing the end of the real asset bull market",
+    "tokens": [
+      "asset",
+      "bca",
+      "bull",
+      "end",
+      "market",
+      "real",
+      "seeing",
+      "why"
+    ],
+    "ts": 1797705825.7436163
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+    "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+    "tokens": [
+      "alphabet",
+      "grace",
+      "l3harris",
+      "meng",
+      "purchases",
+      "reports",
+      "sale"
+    ],
+    "ts": 1797705833.8174036
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-167-million-in-stock-93CH-5096532",
+    "title": "Westinghouse Air Brake executive sells $1.67 million in stock",
+    "tokens": [
+      "air",
+      "brake",
+      "executive",
+      "million",
+      "sells",
+      "stock",
+      "westinghouse"
+    ],
+    "ts": 1797705841.9231706
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/viavi-solutions-evp-sells-104061-in-company-stock-93CH-5096530",
+    "title": "Viavi Solutions EVP sells $104,061 in company stock",
+    "tokens": [
+      "061",
+      "104",
+      "company",
+      "evp",
+      "sells",
+      "solutions",
+      "stock",
+      "viavi"
+    ],
+    "ts": 1797705850.744584
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+    "title": "Andy Burnham pushes to replace House of Lords with senate",
+    "tokens": [
+      "andy",
+      "burnham",
+      "house",
+      "lords",
+      "pushes",
+      "replace",
+      "senate"
+    ],
+    "ts": 1797705859.2590392
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
+    "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+    "tokens": [
+      "chevron",
+      "clears",
+      "deals",
+      "exxon",
+      "iraq",
+      "oil",
+      "oilfield",
+      "preliminary",
+      "prices",
+      "report",
+      "tied"
+    ],
+    "ts": 1797705866.9410279
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/colombias-congress-passes-watereddown-tax-reform-bill-5096517",
+    "title": "Colombia’s Congress passes watered-down tax reform bill",
+    "tokens": [
+      "bill",
+      "colombia",
+      "congress",
+      "passes",
+      "reform",
+      "tax",
+      "watered"
+    ],
+    "ts": 1797705875.714073
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096516",
+    "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
+    "tokens": [
+      "alphabet",
+      "grace",
+      "l3harris",
+      "meng",
+      "purchases",
+      "reports",
+      "sale"
+    ],
+    "ts": 1797705879.726566
+  },
+  {
+    "id": "oilprice-article-46381",
+    "title": "Sunlight Recycling Trick Could Dent China's Metals Grip",
+    "tokens": [
+      "china",
+      "could",
+      "dent",
+      "grip",
+      "metals",
+      "recycling",
+      "sunlight",
+      "trick"
+    ],
+    "ts": 1797705884.2638261
+  },
+  {
+    "id": "oilprice-article-46371",
+    "title": "Australia’s Largest Untapped Gas Resource Faces a Funding Crunch",
+    "tokens": [
+      "australia",
+      "crunch",
+      "faces",
+      "funding",
+      "gas",
+      "largest",
+      "resource",
+      "untapped"
+    ],
+    "ts": 1797705891.940866
+  },
+  {
+    "id": "026e786b-1052-46c1-a28b-27d8b470aefe",
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "tokens": [
+      "auditor",
+      "before",
+      "cost",
+      "depositors",
+      "downgraded",
+      "flaw",
+      "hylo",
+      "million",
+      "months",
+      "pricing"
+    ],
+    "ts": 1797705900.6561441
   }
 ]

@@ -1,257 +1,5 @@
 [
   {
-    "id": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-    "title": "Agencies extend comment period for proposed third-party risk management guidance",
-    "tokens": [
-      "agencies",
-      "comment",
-      "extend",
-      "guidance",
-      "management",
-      "party",
-      "period",
-      "proposed",
-      "risk",
-      "third"
-    ],
-    "ts": 1796001432.1131024
-  },
-  {
-    "id": "WP-MKTW-0005370578",
-    "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
-    "tokens": [
-      "americans",
-      "believe",
-      "better",
-      "finances",
-      "get",
-      "happen",
-      "here",
-      "how",
-      "make",
-      "most",
-      "next",
-      "their",
-      "year"
-    ],
-    "ts": 1796032564.096759
-  },
-  {
-    "id": "oilprice-news-46202",
-    "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
-    "tokens": [
-      "bite",
-      "china",
-      "cuts",
-      "gas",
-      "global",
-      "high",
-      "imports",
-      "lng",
-      "prices"
-    ],
-    "ts": 1796032574.1305714
-  },
-  {
-    "id": "oilprice-news-46201",
-    "title": "PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut",
-    "tokens": [
-      "bets",
-      "billion",
-      "despite",
-      "ethylene",
-      "global",
-      "glut",
-      "petrochina",
-      "supply"
-    ],
-    "ts": 1796032584.0022893
-  },
-  {
-    "id": "oilprice-article-46202",
-    "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-    "tokens": [
-      "deadlocked",
-      "demands",
-      "higher",
-      "iraq",
-      "oil",
-      "opec",
-      "production",
-      "quota"
-    ],
-    "ts": 1796032593.5588932
-  },
-  {
-    "id": "oilprice-news-46200",
-    "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
-    "tokens": [
-      "despite",
-      "east",
-      "escalating",
-      "head",
-      "loss",
-      "middle",
-      "monthly",
-      "oil",
-      "prices",
-      "tensions"
-    ],
-    "ts": 1796032603.5561736
-  },
-  {
-    "id": "bd666e92-65de-4dc8-9840-a99b49575317",
-    "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-    "tokens": [
-      "bring",
-      "enough",
-      "interest",
-      "ledger",
-      "lending",
-      "payments",
-      "ripple",
-      "system",
-      "votes",
-      "wins",
-      "xrp"
-    ],
-    "ts": 1796032612.483408
-  },
-  {
-    "id": "47cf52c2-03e2-4d1a-8e29-3b89988c791b",
-    "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-    "tokens": [
-      "000",
-      "asian",
-      "bitcoin",
-      "drops",
-      "lifts",
-      "rebound",
-      "stocks"
-    ],
-    "ts": 1796032620.8402803
-  },
-  {
-    "id": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
-    "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-    "tokens": [
-      "before",
-      "bitcoin",
-      "etfs",
-      "final",
-      "near",
-      "november",
-      "outflows",
-      "session"
-    ],
-    "ts": 1796032629.735956
-  },
-  {
-    "id": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password",
-    "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
-    "tokens": [
-      "190k",
-      "accessed",
-      "buda",
-      "customers",
-      "data",
-      "guessing",
-      "hacker",
-      "password"
-    ],
-    "ts": 1796032637.3327453
-  },
-  {
-    "id": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj",
-    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-    "tokens": [
-      "come",
-      "could",
-      "early",
-      "end",
-      "merger",
-      "spacex",
-      "tesla",
-      "wsj",
-      "year"
-    ],
-    "ts": 1796032646.3388178
-  },
-  {
-    "id": "WP-MKTW-0005372390",
-    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-    "tokens": [
-      "can",
-      "costs",
-      "covers",
-      "dad",
-      "dies",
-      "evict",
-      "father",
-      "free",
-      "her",
-      "his",
-      "housing",
-      "husband",
-      "lives",
-      "rent",
-      "sister",
-      "their",
-      "there",
-      "when",
-      "while"
-    ],
-    "ts": 1796080188.4195035
-  },
-  {
-    "id": "WP-MKTW-0005374120",
-    "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-    "tokens": [
-      "500",
-      "december",
-      "dow",
-      "history",
-      "nasdaq",
-      "shows",
-      "stocks",
-      "what"
-    ],
-    "ts": 1796080196.3782444
-  },
-  {
-    "id": "WP-MKTW-0005372700",
-    "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
-    "tokens": [
-      "biotech",
-      "cancer",
-      "drug",
-      "keytruda",
-      "lung",
-      "merck",
-      "outperforms",
-      "rocketed",
-      "stock"
-    ],
-    "ts": 1796080204.396686
-  },
-  {
-    "id": "WP-MKTW-0005373033",
-    "title": "These were the worst-performing stocks during a November marked by market mood swings",
-    "tokens": [
-      "during",
-      "marked",
-      "market",
-      "mood",
-      "november",
-      "performing",
-      "stocks",
-      "swings",
-      "these",
-      "worst"
-    ],
-    "ts": 1796080212.0339227
-  },
-  {
     "id": "WP-MKTW-0005373997",
     "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
     "tokens": [
@@ -24031,5 +23779,227 @@
       "they"
     ],
     "ts": 1797763472.386488
+  },
+  {
+    "id": "WP-MKTW-0005396119",
+    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+    "tokens": [
+      "america",
+      "biggest",
+      "charts",
+      "how",
+      "micron",
+      "moneymakers",
+      "morphed",
+      "one",
+      "three"
+    ],
+    "ts": 1797781947.5844734
+  },
+  {
+    "id": "WP-MKTW-0005395937",
+    "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+    "tokens": [
+      "can",
+      "christmas",
+      "haven",
+      "miracle",
+      "off",
+      "pull",
+      "seen",
+      "sort",
+      "stocks",
+      "years"
+    ],
+    "ts": 1797781955.0016398
+  },
+  {
+    "id": "WP-MKTW-0005396412",
+    "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+    "tokens": [
+      "actually",
+      "bad",
+      "bulls",
+      "correction",
+      "just",
+      "news",
+      "stocks",
+      "surged",
+      "territory",
+      "why"
+    ],
+    "ts": 1797781962.6503744
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/uscb-financial-director-buys-nearly-14000-in-common-stock-93CH-5097161",
+    "title": "Uscb Financial director buys nearly $14,000 in common stock",
+    "tokens": [
+      "000",
+      "buys",
+      "common",
+      "director",
+      "financial",
+      "nearly",
+      "stock",
+      "uscb"
+    ],
+    "ts": 1797781970.5054836
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/culp-cfo-buys-17800-in-company-stock-93CH-5097155",
+    "title": "Culp CFO buys $17,800 in company stock",
+    "tokens": [
+      "800",
+      "buys",
+      "cfo",
+      "company",
+      "culp",
+      "stock"
+    ],
+    "ts": 1797781978.3675632
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/os-therapies-director-buys-50568-in-company-stock-93CH-5097154",
+    "title": "os therapies director buys $50,568 in company stock",
+    "tokens": [
+      "568",
+      "buys",
+      "company",
+      "director",
+      "stock",
+      "therapies"
+    ],
+    "ts": 1797781986.4320588
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097148",
+    "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+    "tokens": [
+      "alphabet",
+      "grace",
+      "l3harris",
+      "meng",
+      "purchases",
+      "reports",
+      "sale"
+    ],
+    "ts": 1797781990.4471395
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/ceribell-director-sells-741000-in-common-stock-93CH-5097144",
+    "title": "Ceribell director sells $741,000 in common stock",
+    "tokens": [
+      "000",
+      "741",
+      "ceribell",
+      "common",
+      "director",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797781994.7346027
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/colony-bankcorp-executive-vp-lee-bagwell-buys-6238-in-stock-93CH-5097145",
+    "title": "Colony Bankcorp executive VP Lee Bagwell buys $6,238 in stock",
+    "tokens": [
+      "238",
+      "bagwell",
+      "bankcorp",
+      "buys",
+      "colony",
+      "executive",
+      "lee",
+      "stock"
+    ],
+    "ts": 1797782001.7647262
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/biocryst-commercial-chief-sells-47503-in-company-stock-93CH-5097133",
+    "title": "Biocryst commercial chief sells $47,503 in company stock",
+    "tokens": [
+      "503",
+      "biocryst",
+      "chief",
+      "commercial",
+      "company",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797782009.3057878
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/gartner-executive-claire-herkes-sells-300292-in-company-stock-93CH-5097132",
+    "title": "Gartner executive Claire Herkes sells $300,292 in company stock",
+    "tokens": [
+      "292",
+      "300",
+      "claire",
+      "company",
+      "executive",
+      "gartner",
+      "herkes",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797782016.852426
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/commercial-bancgroup-chair-buys-nearly-5000-in-common-stock-93CH-5097124",
+    "title": "Commercial Bancgroup chair buys nearly $5,000 in common stock",
+    "tokens": [
+      "000",
+      "bancgroup",
+      "buys",
+      "chair",
+      "commercial",
+      "common",
+      "nearly",
+      "stock"
+    ],
+    "ts": 1797782024.3863828
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/booz-allen-hamilton-officer-sells-49559-in-company-stock-93CH-5097115",
+    "title": "Booz Allen Hamilton officer sells $49,559 in company stock",
+    "tokens": [
+      "559",
+      "allen",
+      "booz",
+      "company",
+      "hamilton",
+      "officer",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797782032.354127
+  },
+  {
+    "id": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+    "title": "How the fight against financial crime is helping criminals",
+    "tokens": [
+      "against",
+      "crime",
+      "criminals",
+      "fight",
+      "financial",
+      "helping",
+      "how"
+    ],
+    "ts": 1797782041.1227186
+  },
+  {
+    "id": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+    "tokens": [
+      "accelerates",
+      "development",
+      "encryption",
+      "microsoft",
+      "post",
+      "quantum",
+      "reuters"
+    ],
+    "ts": 1797782048.5896356
   }
 ]

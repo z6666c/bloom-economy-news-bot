@@ -1,217 +1,5 @@
 [
   {
-    "id": "oilprice-article-46209",
-    "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
-    "tokens": [
-      "corn",
-      "ethanol",
-      "farmers",
-      "gas",
-      "more",
-      "pay",
-      "refiners",
-      "say",
-      "want",
-      "you",
-      "your"
-    ],
-    "ts": 1796080416.7279677
-  },
-  {
-    "id": "oilprice-article-46211",
-    "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
-    "tokens": [
-      "arabia",
-      "houthis",
-      "oman",
-      "peace",
-      "proposal",
-      "saudi",
-      "submit",
-      "through"
-    ],
-    "ts": 1796080424.5062299
-  },
-  {
-    "id": "oilprice-article-46208",
-    "title": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
-    "tokens": [
-      "allowed",
-      "baghdad",
-      "dream",
-      "how",
-      "just",
-      "killed",
-      "kurdistan",
-      "oil",
-      "trump",
-      "why"
-    ],
-    "ts": 1796080432.1977696
-  },
-  {
-    "id": "oilprice-news-46211",
-    "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son",
-    "tokens": [
-      "barzani",
-      "firms",
-      "government",
-      "iraqi",
-      "kurdish",
-      "oil",
-      "panel",
-      "son",
-      "targets"
-    ],
-    "ts": 1796080440.2206864
-  },
-  {
-    "id": "oilprice-article-46205",
-    "title": "China’s Push for Central Asian Connectivity Gains Speed",
-    "tokens": [
-      "asian",
-      "central",
-      "china",
-      "connectivity",
-      "gains",
-      "push",
-      "speed"
-    ],
-    "ts": 1796080447.7481294
-  },
-  {
-    "id": "oilprice-news-46210",
-    "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
-    "tokens": [
-      "billion",
-      "distribution",
-      "grid",
-      "investment",
-      "national",
-      "plans",
-      "power"
-    ],
-    "ts": 1796080455.1718264
-  },
-  {
-    "id": "oilprice-article-46207",
-    "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
-    "tokens": [
-      "dispute",
-      "fresh",
-      "iraq",
-      "oil",
-      "opec",
-      "production",
-      "quit",
-      "quotas",
-      "threatens"
-    ],
-    "ts": 1796080463.03228
-  },
-  {
-    "id": "oilprice-news-46209",
-    "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
-    "tokens": [
-      "china",
-      "cnpc",
-      "fields",
-      "niger",
-      "oil",
-      "strips",
-      "undeveloped"
-    ],
-    "ts": 1796080471.1943448
-  },
-  {
-    "id": "oilprice-article-46204",
-    "title": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
-    "tokens": [
-      "bills",
-      "could",
-      "energy",
-      "european",
-      "harsh",
-      "iea",
-      "send",
-      "soaring",
-      "warns",
-      "winter"
-    ],
-    "ts": 1796080478.9599767
-  },
-  {
-    "id": "530602e9-9acf-4b93-a3b6-6271fce14684",
-    "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-    "tokens": [
-      "anthropic",
-      "bitcoin",
-      "breakthrough",
-      "claude",
-      "cryptography",
-      "discovers",
-      "ethereum",
-      "major",
-      "researchers",
-      "safe",
-      "say"
-    ],
-    "ts": 1796080486.4147968
-  },
-  {
-    "id": "1828428e-2f3e-4a56-9143-bcd4ae934e5e",
-    "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
-    "tokens": [
-      "agents",
-      "black",
-      "friday",
-      "half",
-      "handled",
-      "merchants",
-      "orders",
-      "reached",
-      "shopping",
-      "under"
-    ],
-    "ts": 1796080493.6707847
-  },
-  {
-    "id": "eb6ae456-fbdb-4345-8312-05dd63ec99c6",
-    "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-    "tokens": [
-      "bitcoin",
-      "localhost",
-      "proposed",
-      "quantum",
-      "resistant",
-      "signatures",
-      "wallets"
-    ],
-    "ts": 1796080500.9611032
-  },
-  {
-    "id": "e861e71b-0bf8-4196-9925-95644c026230",
-    "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
-    "tokens": [
-      "112",
-      "backed",
-      "cash",
-      "crypto",
-      "cut",
-      "debt",
-      "lenders",
-      "liberty",
-      "million",
-      "other",
-      "struggled",
-      "trump",
-      "while",
-      "withdraw",
-      "world"
-    ],
-    "ts": 1796080508.7165754
-  },
-  {
     "id": "b2df2c2f-2e74-46de-bd52-0e036608a578",
     "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
     "tokens": [
@@ -23944,5 +23732,208 @@
       "who"
     ],
     "ts": 1797808003.2927575
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
+    "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+    "tokens": [
+      "attacks",
+      "east",
+      "middle",
+      "oil",
+      "prices",
+      "rise",
+      "stoked",
+      "supply",
+      "worries"
+    ],
+    "ts": 1797818605.7457504
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
+    "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
+    "tokens": [
+      "dollar",
+      "highs",
+      "holidays",
+      "off",
+      "prepare",
+      "stand",
+      "supported",
+      "traders"
+    ],
+    "ts": 1797818615.6157928
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
+    "title": "Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports",
+    "tokens": [
+      "bln",
+      "bloomberg",
+      "brad",
+      "ckx",
+      "deal",
+      "fundraising",
+      "jacobs",
+      "lands",
+      "near",
+      "reports"
+    ],
+    "ts": 1797818625.0694451
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
+    "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
+    "tokens": [
+      "delays",
+      "flight",
+      "launch",
+      "leak",
+      "monday",
+      "propellant",
+      "spacex",
+      "starship",
+      "targets",
+      "test"
+    ],
+    "ts": 1797818633.712473
+  },
+  {
+    "id": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+    "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
+    "tokens": [
+      "19th",
+      "china",
+      "dec",
+      "keeps",
+      "loan",
+      "month",
+      "prime",
+      "rates",
+      "straight",
+      "unchanged"
+    ],
+    "ts": 1797818642.2544718
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
+    "title": "China holds lending benchmarks in December for 19th successive month",
+    "tokens": [
+      "19th",
+      "benchmarks",
+      "china",
+      "december",
+      "holds",
+      "lending",
+      "month",
+      "successive"
+    ],
+    "ts": 1797818650.9702702
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/fluent-officer-matthew-conlin-buys-10485-in-company-stock-93CH-5097389",
+    "title": "Fluent officer Matthew Conlin buys $10,485 in company stock",
+    "tokens": [
+      "485",
+      "buys",
+      "company",
+      "conlin",
+      "fluent",
+      "matthew",
+      "officer",
+      "stock"
+    ],
+    "ts": 1797818658.9863508
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/orthopediatrics-officer-sells-163900-in-common-stock-93CH-5097388",
+    "title": "OrthoPediatrics officer sells $163,900 in common stock",
+    "tokens": [
+      "163",
+      "900",
+      "common",
+      "officer",
+      "orthopediatrics",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797818667.146419
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-buys-124773-in-stock-93CH-5097380",
+    "title": "Odyssey Marine CEO Mark Justh buys $124,773 in stock",
+    "tokens": [
+      "124",
+      "773",
+      "buys",
+      "ceo",
+      "justh",
+      "marine",
+      "mark",
+      "odyssey",
+      "stock"
+    ],
+    "ts": 1797818675.3267384
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+    "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
+    "tokens": [
+      "assess",
+      "await",
+      "data",
+      "dollar",
+      "edges",
+      "gold",
+      "higher",
+      "inflation",
+      "strength",
+      "traders"
+    ],
+    "ts": 1797818683.778739
+  },
+  {
+    "id": "oilprice-article-46388",
+    "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
+    "tokens": [
+      "cost",
+      "exports",
+      "hormuz",
+      "oil",
+      "rebounded",
+      "through"
+    ],
+    "ts": 1797818695.1556847
+  },
+  {
+    "id": "e6a4522c-bca2-455c-b94b-7c3d89face17",
+    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+    "tokens": [
+      "about",
+      "adam",
+      "back",
+      "bitcoin",
+      "comment",
+      "moving",
+      "satoshi",
+      "sparks",
+      "speculation"
+    ],
+    "ts": 1797818705.2756147
+  },
+  {
+    "id": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "tokens": [
+      "ceo",
+      "favor",
+      "hackers",
+      "microsoft",
+      "risks",
+      "scales",
+      "tipping",
+      "warns"
+    ],
+    "ts": 1797818714.29819
   }
 ]

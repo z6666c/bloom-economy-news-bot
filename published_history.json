@@ -1,563 +1,5 @@
 [
   {
-    "id": "WP-MKTW-0005375436",
-    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-    "tokens": [
-      "air",
-      "flights",
-      "free",
-      "insists",
-      "miles",
-      "money",
-      "partner",
-      "purchase",
-      "right",
-      "used",
-      "who"
-    ],
-    "ts": 1796206380.1769679
-  },
-  {
-    "id": "WP-MKTW-0005376869",
-    "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-    "tokens": [
-      "all",
-      "ask",
-      "can",
-      "cash",
-      "christmas",
-      "greedy",
-      "how",
-      "money",
-      "sounding",
-      "want",
-      "without"
-    ],
-    "ts": 1796206388.8510425
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/airbus-november-deliveries-put-yearend-target-within-reach-93CH-5060830",
-    "title": "Airbus November deliveries put year-end target within reach",
-    "tokens": [
-      "airbus",
-      "deliveries",
-      "end",
-      "november",
-      "put",
-      "reach",
-      "target",
-      "within",
-      "year"
-    ],
-    "ts": 1796206398.05884
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/italy-clears-intesabmps-deal-with-extra-branch-sale-conditions-93CH-5060831",
-    "title": "Italy clears Intesa-BMPS deal with extra branch sale conditions",
-    "tokens": [
-      "bmps",
-      "branch",
-      "clears",
-      "conditions",
-      "deal",
-      "extra",
-      "intesa",
-      "italy",
-      "sale"
-    ],
-    "ts": 1796206407.2647567
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/charles-river-laboratories-officer-sells-196m-in-stock-93CH-5060829",
-    "title": "Charles River Laboratories officer sells $1.96M in stock",
-    "tokens": [
-      "96m",
-      "charles",
-      "laboratories",
-      "officer",
-      "river",
-      "sells",
-      "stock"
-    ],
-    "ts": 1796206415.9136791
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/skyward-specialty-insurance-cfo-sells-604-million-in-stock-93CH-5060828",
-    "title": "Skyward Specialty Insurance CFO sells $6.04 million in stock",
-    "tokens": [
-      "cfo",
-      "insurance",
-      "million",
-      "sells",
-      "skyward",
-      "specialty",
-      "stock"
-    ],
-    "ts": 1796206423.8943436
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/analysisbuffetts-longterm-investing-style-more-relevant-now-than-ever-5060827",
-    "title": "Analysis-Buffett’s long-term investing style more relevant now than ever",
-    "tokens": [
-      "analysis",
-      "buffett",
-      "ever",
-      "investing",
-      "long",
-      "more",
-      "now",
-      "relevant",
-      "style",
-      "term"
-    ],
-    "ts": 1796206432.0354576
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/zara-owner-inditex-reports-strong-start-to-peak-season-trading-5060442",
-    "title": "Zara owner Inditex keeps its edge with strong start to peak trading season",
-    "tokens": [
-      "edge",
-      "inditex",
-      "keeps",
-      "owner",
-      "peak",
-      "season",
-      "start",
-      "strong",
-      "trading",
-      "zara"
-    ],
-    "ts": 1796206440.6704898
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216",
-    "title": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
-    "tokens": [
-      "chip",
-      "doj",
-      "help",
-      "nvidia",
-      "probes",
-      "sends",
-      "smuggling",
-      "source",
-      "subpoenas"
-    ],
-    "ts": 1796206449.9852767
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/european-gas-slides-to-near-oneweek-lows-on-recovering-norwegian-flows-5060611",
-    "title": "European gas slides to near one-week lows on recovering Norwegian flows",
-    "tokens": [
-      "european",
-      "flows",
-      "gas",
-      "lows",
-      "near",
-      "norwegian",
-      "one",
-      "recovering",
-      "slides",
-      "week"
-    ],
-    "ts": 1796206457.9413445
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/italy-october-jobless-rises-for-third-month-to-65-but-14000-jobs-created-5060720",
-    "title": "Italy October jobless rate highest since May 2025",
-    "tokens": [
-      "2025",
-      "highest",
-      "italy",
-      "jobless",
-      "may",
-      "october",
-      "rate",
-      "since"
-    ],
-    "ts": 1796206465.6879523
-  },
-  {
-    "id": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
-    "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
-    "tokens": [
-      "bid",
-      "dollar",
-      "firm",
-      "keep",
-      "pound",
-      "rates",
-      "steady",
-      "sterling",
-      "today"
-    ],
-    "ts": 1796206474.1582468
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/watson-marlow-fluid-technology-solutions-launches-bredel-qline-to-redefine-low-pulsation-peristaltic-pump-technology-1036812781",
-    "title": "Watson-Marlow Fluid Technology Solutions launches Bredel QLINE to redefine low-pulsation peristaltic pump technology",
-    "tokens": [
-      "bredel",
-      "fluid",
-      "launches",
-      "low",
-      "marlow",
-      "peristaltic",
-      "pulsation",
-      "pump",
-      "qline",
-      "redefine",
-      "solutions",
-      "technology",
-      "watson"
-    ],
-    "ts": 1796206484.7307587
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/veritext-launches-digital-exhibit-binder-in-canada-to-simplify-exhibit-management-for-modern-proceedings-1036812783",
-    "title": "Veritext Launches Digital Exhibit Binder in Canada to Simplify Exhibit Management for Modern Proceedings",
-    "tokens": [
-      "binder",
-      "canada",
-      "digital",
-      "exhibit",
-      "launches",
-      "management",
-      "modern",
-      "proceedings",
-      "simplify",
-      "veritext"
-    ],
-    "ts": 1796206494.2118938
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/26-pennsylvania-districts-have-deployed-centegix-wearable-panic-buttons-1036812793",
-    "title": "26 Pennsylvania Districts Have Deployed CENTEGIX Wearable Panic Buttons",
-    "tokens": [
-      "buttons",
-      "centegix",
-      "deployed",
-      "districts",
-      "panic",
-      "pennsylvania",
-      "wearable"
-    ],
-    "ts": 1796206502.8105874
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/10-million-and-counting-trreb-realtors-fight-housing-and-food-insecurity-1036812808",
-    "title": "$10 Million and Counting: TRREB REALTORS® Fight Housing and Food Insecurity",
-    "tokens": [
-      "counting",
-      "fight",
-      "food",
-      "housing",
-      "insecurity",
-      "million",
-      "realtors",
-      "trreb"
-    ],
-    "ts": 1796206511.8617277
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/payrewards-adds-atmos-rewards-as-a-1-1-transfer-partner-turning-everyday-business-expenses-into-flights-on-alaska-and-hawaiian-airlines-1036812780",
-    "title": "PayRewards Adds Atmos™ Rewards as a 1:1 Transfer Partner, Turning Everyday Business Expenses into Flights on Alaska and Hawaiian Airlines",
-    "tokens": [
-      "adds",
-      "airlines",
-      "alaska",
-      "atmos",
-      "business",
-      "everyday",
-      "expenses",
-      "flights",
-      "hawaiian",
-      "partner",
-      "payrewards",
-      "rewards",
-      "transfer",
-      "turning"
-    ],
-    "ts": 1796206520.1416504
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/iqor-earns-great-place-to-work-certifications-across-5-countries-1036812796",
-    "title": "iQor Earns Great Place to Work® Certifications™ Across 5 Countries",
-    "tokens": [
-      "across",
-      "certifications",
-      "countries",
-      "earns",
-      "great",
-      "iqor",
-      "place",
-      "work"
-    ],
-    "ts": 1796206528.4278743
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/broadsheet-communications-appoints-mark-ballard-as-senior-vice-president-1036812800",
-    "title": "Broadsheet Communications Appoints Mark Ballard as Senior Vice President",
-    "tokens": [
-      "appoints",
-      "ballard",
-      "broadsheet",
-      "communications",
-      "mark",
-      "president",
-      "senior",
-      "vice"
-    ],
-    "ts": 1796206536.1443346
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/xrpl-lending-network-launches-infrastructure-for-non-custodial-access-to-xrp-ledger-credit-markets-1036812812",
-    "title": "XRPL Lending Network Launches Infrastructure for Non-Custodial Access to XRP Ledger Credit Markets",
-    "tokens": [
-      "access",
-      "credit",
-      "custodial",
-      "infrastructure",
-      "launches",
-      "ledger",
-      "lending",
-      "markets",
-      "network",
-      "non",
-      "xrp",
-      "xrpl"
-    ],
-    "ts": 1796206544.3996103
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/hiawatha-broadband-communications-completes-core-network-upgrade-quadrupling-backbone-capacity-to-400-gigabits-1036812798",
-    "title": "Hiawatha Broadband Communications Completes Core Network Upgrade, Quadrupling Backbone Capacity to 400 Gigabits",
-    "tokens": [
-      "400",
-      "backbone",
-      "broadband",
-      "capacity",
-      "communications",
-      "completes",
-      "core",
-      "gigabits",
-      "hiawatha",
-      "network",
-      "quadrupling",
-      "upgrade"
-    ],
-    "ts": 1796206552.6086407
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/biotech-s-next-billion-dollar-battleground-the-race-to-conquer-solid-tumor-cancers-1036812817",
-    "title": "Biotech's Next Billion-Dollar Battleground: The Race to Conquer Solid Tumor Cancers",
-    "tokens": [
-      "battleground",
-      "billion",
-      "biotech",
-      "cancers",
-      "conquer",
-      "dollar",
-      "next",
-      "race",
-      "solid",
-      "tumor"
-    ],
-    "ts": 1796206559.8713937
-  },
-  {
-    "id": "oilprice-news-46224",
-    "title": "Kenya Launches Oil Production After Nearly 15 Years of Waiting",
-    "tokens": [
-      "kenya",
-      "launches",
-      "nearly",
-      "oil",
-      "production",
-      "waiting",
-      "years"
-    ],
-    "ts": 1796206567.5700781
-  },
-  {
-    "id": "oilprice-news-46223",
-    "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
-    "tokens": [
-      "climb",
-      "exports",
-      "gulf",
-      "intensifies",
-      "iran",
-      "oil",
-      "prices",
-      "threats"
-    ],
-    "ts": 1796206575.1824064
-  },
-  {
-    "id": "oilprice-news-46222",
-    "title": "Legendary Investor Warren Buffett Dies at 96",
-    "tokens": [
-      "buffett",
-      "dies",
-      "investor",
-      "legendary",
-      "warren"
-    ],
-    "ts": 1796206583.4284747
-  },
-  {
-    "id": "oilprice-article-46223",
-    "title": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
-    "tokens": [
-      "argentina",
-      "asian",
-      "bet",
-      "billion",
-      "demand",
-      "gamble",
-      "lng"
-    ],
-    "ts": 1796206592.9542546
-  },
-  {
-    "id": "oilprice-article-46222",
-    "title": "LNG Glut Is Coming, But Not For A Few Years",
-    "tokens": [
-      "coming",
-      "few",
-      "glut",
-      "lng",
-      "years"
-    ],
-    "ts": 1796206601.6749127
-  },
-  {
-    "id": "oilprice-article-46224",
-    "title": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
-    "tokens": [
-      "build",
-      "car",
-      "carmaking",
-      "end",
-      "expensive",
-      "ford",
-      "german",
-      "most",
-      "place"
-    ],
-    "ts": 1796206609.3303099
-  },
-  {
-    "id": "oilprice-article-46218",
-    "title": "Big Tech's Fusion Bet Gets a Reality Check From a Swiss Plasma Model",
-    "tokens": [
-      "bet",
-      "big",
-      "check",
-      "fusion",
-      "gets",
-      "model",
-      "plasma",
-      "reality",
-      "swiss",
-      "tech"
-    ],
-    "ts": 1796206617.4868562
-  },
-  {
-    "id": "oilprice-news-46221",
-    "title": "US Crude Oil Inventories Dip As Product Inventories Increase",
-    "tokens": [
-      "crude",
-      "dip",
-      "increase",
-      "inventories",
-      "oil",
-      "product"
-    ],
-    "ts": 1796206626.3245344
-  },
-  {
-    "id": "oilprice-article-46221",
-    "title": "Record Diesel Prices Are Quietly Squeezing U.S. Shale Margins",
-    "tokens": [
-      "diesel",
-      "margins",
-      "prices",
-      "quietly",
-      "record",
-      "shale",
-      "squeezing"
-    ],
-    "ts": 1796206635.3568478
-  },
-  {
-    "id": "oilprice-article-46220",
-    "title": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
-    "tokens": [
-      "achievable",
-      "isn",
-      "looks",
-      "oil",
-      "output",
-      "target",
-      "venezuela",
-      "why"
-    ],
-    "ts": 1796206643.5528686
-  },
-  {
-    "id": "23da52c1-26f6-4e78-8bde-eb1176dc9ae1",
-    "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
-    "tokens": [
-      "airdrop",
-      "dex",
-      "largest",
-      "opens",
-      "perp",
-      "registrations",
-      "second",
-      "token",
-      "var",
-      "world"
-    ],
-    "ts": 1796206651.94799
-  },
-  {
-    "id": "456cff2f-b4f1-4f2a-bcc6-89f283a78f10",
-    "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-    "tokens": [
-      "bets",
-      "kalshi",
-      "sports",
-      "stop",
-      "taking",
-      "under",
-      "yorkers"
-    ],
-    "ts": 1796206660.3332043
-  },
-  {
-    "id": "22951bb4-4b10-4550-a19e-c4b10b278ea6",
-    "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-    "tokens": [
-      "444",
-      "binance",
-      "bitcoin",
-      "court",
-      "hackers",
-      "korean",
-      "north",
-      "order",
-      "payments",
-      "serves",
-      "tiny",
-      "via"
-    ],
-    "ts": 1796206670.192873
-  },
-  {
     "id": "4f93ac81-c7a0-40d8-bae6-918782858d25",
     "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
     "tokens": [
@@ -23897,5 +23339,573 @@
       "wins"
     ],
     "ts": 1797878712.606843
+  },
+  {
+    "id": "WP-MKTW-0005396663",
+    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+    "tokens": [
+      "000",
+      "529",
+      "adopted",
+      "dog",
+      "his",
+      "mother",
+      "nephew",
+      "plan",
+      "put",
+      "retaliate",
+      "then"
+    ],
+    "ts": 1797901248.0178602
+  },
+  {
+    "id": "WP-MKTW-0005397541",
+    "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+    "tokens": [
+      "accounts",
+      "best",
+      "investment",
+      "landing",
+      "shares",
+      "spacex",
+      "trump",
+      "use",
+      "way"
+    ],
+    "ts": 1797901257.1805184
+  },
+  {
+    "id": "WP-MKTW-0005396872",
+    "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+    "tokens": [
+      "access",
+      "china",
+      "chips",
+      "curb",
+      "foreign",
+      "means",
+      "moves",
+      "nvidia",
+      "trade",
+      "truce",
+      "washington",
+      "what"
+    ],
+    "ts": 1797901265.0729585
+  },
+  {
+    "id": "WP-MKTW-0005396875",
+    "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+    "tokens": [
+      "anthropic",
+      "below",
+      "cap",
+      "falls",
+      "hitting",
+      "just",
+      "mark",
+      "market",
+      "milestone",
+      "one",
+      "session",
+      "trillion"
+    ],
+    "ts": 1797901273.2843244
+  },
+  {
+    "id": "WP-MKTW-0005375436",
+    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+    "tokens": [
+      "air",
+      "flights",
+      "free",
+      "insists",
+      "miles",
+      "money",
+      "partner",
+      "purchase",
+      "right",
+      "used",
+      "who"
+    ],
+    "ts": 1797901281.711663
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
+    "title": "Crypto exchange Binance reports $3 billion profit in 2025",
+    "tokens": [
+      "2025",
+      "billion",
+      "binance",
+      "crypto",
+      "exchange",
+      "profit",
+      "reports"
+    ],
+    "ts": 1797901289.7889924
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/trump-imposes-100-tariff-on-us-anthracite-coal-imports-5098985",
+    "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
+    "tokens": [
+      "100",
+      "announces",
+      "anthracite",
+      "coal",
+      "grounds",
+      "imports",
+      "national",
+      "security",
+      "tariff",
+      "trump"
+    ],
+    "ts": 1797901298.8639572
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-75-million-in-company-stock-93CH-5099230",
+    "title": "CrowdStrike CEO George Kurtz sells $7.5 million in company stock",
+    "tokens": [
+      "ceo",
+      "company",
+      "crowdstrike",
+      "george",
+      "kurtz",
+      "million",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797901307.0508392
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/crowdstrike-director-sells-699m-in-class-a-stock-93CH-5099229",
+    "title": "CrowdStrike director sells $6.99M in class A stock",
+    "tokens": [
+      "99m",
+      "class",
+      "crowdstrike",
+      "director",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797901315.036281
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-5099218",
+    "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
+    "tokens": [
+      "approves",
+      "billion",
+      "black",
+      "canada",
+      "hawk",
+      "helicopters",
+      "possible",
+      "sale"
+    ],
+    "ts": 1797901323.3985026
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/isq-global-fund-sells-263-million-in-kinetik-holdings-stock-93CH-5099217",
+    "title": "Isq Global Fund sells $26.3 million in Kinetik Holdings stock",
+    "tokens": [
+      "fund",
+      "global",
+      "holdings",
+      "isq",
+      "kinetik",
+      "million",
+      "sells",
+      "stock"
+    ],
+    "ts": 1797901331.9978287
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+    "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+    "tokens": [
+      "cheaper",
+      "cyberattacks",
+      "defences",
+      "easier",
+      "making",
+      "microsoft",
+      "nadella",
+      "urges",
+      "warns"
+    ],
+    "ts": 1797901340.3941057
+  },
+  {
+    "id": "https://www.investing.com/news/earnings/rf-industries-earnings-missed-by-007-revenue-fell-short-of-estimates-5099207",
+    "title": "RF Industries earnings missed by $0.07, revenue fell short of estimates",
+    "tokens": [
+      "earnings",
+      "estimates",
+      "fell",
+      "industries",
+      "missed",
+      "revenue",
+      "short"
+    ],
+    "ts": 1797901348.2906222
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
+    "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+    "tokens": [
+      "4th",
+      "consecutive",
+      "futures",
+      "rises",
+      "session",
+      "steady",
+      "stock",
+      "wall"
+    ],
+    "ts": 1797901356.7270389
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760",
+    "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+    "tokens": [
+      "alphabet",
+      "climb",
+      "closes",
+      "day",
+      "fourth",
+      "higher",
+      "meta",
+      "straight",
+      "wall"
+    ],
+    "ts": 1797901366.259212
+  },
+  {
+    "id": "oilprice-article-46404",
+    "title": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
+    "tokens": [
+      "505",
+      "china",
+      "gallium",
+      "kilograms",
+      "market",
+      "needs",
+      "ships",
+      "tons"
+    ],
+    "ts": 1797901375.6431334
+  },
+  {
+    "id": "oilprice-article-46403",
+    "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+    "tokens": [
+      "arabia",
+      "china",
+      "november",
+      "oil",
+      "overtakes",
+      "russia",
+      "saudi",
+      "supplier",
+      "top"
+    ],
+    "ts": 1797901383.8440428
+  },
+  {
+    "id": "oilprice-article-46396",
+    "title": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
+    "tokens": [
+      "baaja",
+      "bottleneck",
+      "cuts",
+      "federal",
+      "local",
+      "real",
+      "red",
+      "solar",
+      "tape"
+    ],
+    "ts": 1797901394.5112884
+  },
+  {
+    "id": "oilprice-article-46402",
+    "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
+    "tokens": [
+      "2026",
+      "big",
+      "despite",
+      "oil",
+      "record",
+      "resists",
+      "spending",
+      "spree",
+      "windfall"
+    ],
+    "ts": 1797901402.9413128
+  },
+  {
+    "id": "oilprice-article-46401",
+    "title": "Can NABEP’s Oil Expansion Help Revive Venezuela?",
+    "tokens": [
+      "can",
+      "expansion",
+      "help",
+      "nabep",
+      "oil",
+      "revive",
+      "venezuela"
+    ],
+    "ts": 1797901410.4381907
+  },
+  {
+    "id": "oilprice-article-46400",
+    "title": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
+    "tokens": [
+      "arabia",
+      "crude",
+      "exports",
+      "january",
+      "less",
+      "more",
+      "pumps",
+      "saudi"
+    ],
+    "ts": 1797901419.191606
+  },
+  {
+    "id": "oilprice-article-46391",
+    "title": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
+    "tokens": [
+      "asia",
+      "central",
+      "crisis",
+      "faces",
+      "fuel",
+      "run",
+      "short",
+      "supplies",
+      "winter"
+    ],
+    "ts": 1797901427.9174244
+  },
+  {
+    "id": "oilprice-news-46404",
+    "title": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
+    "tokens": [
+      "bacalhau",
+      "brazil",
+      "cargo",
+      "exxonmobil",
+      "first",
+      "shutdown",
+      "since",
+      "wins"
+    ],
+    "ts": 1797901431.932193
+  },
+  {
+    "id": "oilprice-news-46403",
+    "title": "Washington Moves Against Cuba's Solar Supply",
+    "tokens": [
+      "against",
+      "cuba",
+      "moves",
+      "solar",
+      "supply",
+      "washington"
+    ],
+    "ts": 1797901431.9480429
+  },
+  {
+    "id": "0e59d001-9dba-40ba-968e-22e0c2690bfd",
+    "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+    "tokens": [
+      "ban",
+      "bet",
+      "bill",
+      "congress",
+      "death",
+      "first",
+      "get",
+      "markets",
+      "policy",
+      "prediction"
+    ],
+    "ts": 1797901436.121395
+  },
+  {
+    "id": "1625f213-c129-4698-ba4c-c00d8895191f",
+    "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+    "tokens": [
+      "blockchain",
+      "door",
+      "markets",
+      "old",
+      "opening",
+      "rule",
+      "scraps",
+      "sec",
+      "stock",
+      "street",
+      "trading",
+      "wall",
+      "year"
+    ],
+    "ts": 1797901444.071365
+  },
+  {
+    "id": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "tokens": [
+      "bitcoin",
+      "breach",
+      "casa",
+      "customer",
+      "data",
+      "phishing",
+      "provider",
+      "wallet",
+      "warns"
+    ],
+    "ts": 1797901451.973619
+  },
+  {
+    "id": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+    "tokens": [
+      "bangladesh",
+      "banks",
+      "begin",
+      "cyberattack",
+      "fears",
+      "online",
+      "restoring",
+      "services"
+    ],
+    "ts": 1797901459.97231
+  },
+  {
+    "id": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
+    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "tokens": [
+      "bank",
+      "crypto",
+      "cyber",
+      "double",
+      "ecb",
+      "europe",
+      "flags",
+      "incidents",
+      "risks"
+    ],
+    "ts": 1797901468.9519417
+  },
+  {
+    "id": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+    "title": "US Congress passes bill to ban prediction market bets on war, death",
+    "tokens": [
+      "ban",
+      "bets",
+      "bill",
+      "congress",
+      "death",
+      "market",
+      "passes",
+      "prediction",
+      "war"
+    ],
+    "ts": 1797901476.9188373
+  },
+  {
+    "id": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027",
+    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+    "tokens": [
+      "2027",
+      "agentic",
+      "cast",
+      "doubt",
+      "gaining",
+      "models",
+      "payments",
+      "traction"
+    ],
+    "ts": 1797901484.3898673
+  },
+  {
+    "id": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
+    "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+    "tokens": [
+      "blockchain",
+      "deposit",
+      "extends",
+      "japanese",
+      "jpmorgan",
+      "lenders",
+      "report",
+      "services"
+    ],
+    "ts": 1797901492.158553
+  },
+  {
+    "id": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+    "tokens": [
+      "assessment",
+      "blackrock",
+      "funds",
+      "highest",
+      "rank",
+      "risk",
+      "solana",
+      "token",
+      "vaneck"
+    ],
+    "ts": 1797901499.5332048
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+    "tokens": [
+      "45k",
+      "bitcoin",
+      "blockade",
+      "break",
+      "falls",
+      "iran",
+      "naval",
+      "toward",
+      "vows"
+    ],
+    "ts": 1797901503.547702
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "tokens": [
+      "2026",
+      "2027",
+      "additional",
+      "announces",
+      "banks",
+      "board",
+      "capital",
+      "complex",
+      "december",
+      "effect",
+      "federal",
+      "final",
+      "largest",
+      "levels",
+      "maintained",
+      "most",
+      "requirement",
+      "reserve",
+      "revising",
+      "rule",
+      "takes",
+      "through",
+      "until"
+    ],
+    "ts": 1797901507.8309731
   }
 ]

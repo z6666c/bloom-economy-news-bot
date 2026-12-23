@@ -1,423 +1,5 @@
 [
   {
-    "id": "https://seekingalpha.com/news/4679586-bank-denials-for-online-shoppers-declined-this-cyber-week-aciw-says?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Bank denials for online shoppers declined this cyber week, ACIW says",
-    "tokens": [
-      "aciw",
-      "bank",
-      "cyber",
-      "declined",
-      "denials",
-      "online",
-      "shoppers",
-      "week"
-    ],
-    "ts": 1796403765.8922162
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/eqs-pvr-zalando-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-1036825270",
-    "title": "EQS-PVR: Zalando SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-    "tokens": [
-      "according",
-      "act",
-      "article",
-      "distribution",
-      "eqs",
-      "europe",
-      "german",
-      "objective",
-      "pvr",
-      "release",
-      "section",
-      "securities",
-      "trading",
-      "wide",
-      "wphg",
-      "zalando"
-    ],
-    "ts": 1796403774.857261
-  },
-  {
-    "id": "https://www.businessinsider.com/jensen-huang-nvidia-senate-hearing-filled-mispronounced-names-2026-12",
-    "title": "'Nuhvidia' and 'Ali-abba': Jensen Huang's Senate hearing was filled with mispronounced names",
-    "tokens": [
-      "abba",
-      "ali",
-      "filled",
-      "hearing",
-      "huang",
-      "jensen",
-      "mispronounced",
-      "names",
-      "nuhvidia",
-      "senate"
-    ],
-    "ts": 1796403783.478821
-  },
-  {
-    "id": "https://seekingalpha.com/news/4679581-ai-could-be-taking-away-job-growth-by-2028-said-moody-s-mark-zandi?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "AI could be taking away job growth by 2028, said Moody’s Mark Zandi",
-    "tokens": [
-      "2028",
-      "away",
-      "could",
-      "growth",
-      "job",
-      "mark",
-      "moody",
-      "taking",
-      "zandi"
-    ],
-    "ts": 1796403792.3786035
-  },
-  {
-    "id": "https://seekingalpha.com/news/4679554-freedom-holding-stock-tanks-after-sec-suit-alleges-fraud-over-access-to-us-stocks?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Freedom Holding stock tanks after SEC suit alleges fraud over access to US stocks",
-    "tokens": [
-      "access",
-      "alleges",
-      "fraud",
-      "freedom",
-      "holding",
-      "sec",
-      "stock",
-      "stocks",
-      "suit",
-      "tanks"
-    ],
-    "ts": 1796403801.8607888
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/siliconflow-surpasses-1-1-trillion-tokens-in-daily-inference-usage-as-demand-for-ai-infrastructure-grows-1036825241",
-    "title": "SiliconFlow Surpasses 1.1 Trillion Tokens in Daily Inference Usage as Demand for AI Infrastructure Grows",
-    "tokens": [
-      "daily",
-      "demand",
-      "grows",
-      "inference",
-      "infrastructure",
-      "siliconflow",
-      "surpasses",
-      "tokens",
-      "trillion",
-      "usage"
-    ],
-    "ts": 1796403811.833535
-  },
-  {
-    "id": "https://seekingalpha.com/news/4679550-consumer-sentiment-jumps-past-consensus-in-decembers-initial-print?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Consumer sentiment jumps past consensus in December's initial print",
-    "tokens": [
-      "consensus",
-      "consumer",
-      "december",
-      "initial",
-      "jumps",
-      "past",
-      "print",
-      "sentiment"
-    ],
-    "ts": 1796403820.8337662
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/simplify-provides-estimated-capital-gain-distribution-information-for-2026-1036825240",
-    "title": "Simplify Provides Estimated Capital Gain Distribution Information for 2026",
-    "tokens": [
-      "2026",
-      "capital",
-      "distribution",
-      "estimated",
-      "gain",
-      "information",
-      "provides",
-      "simplify"
-    ],
-    "ts": 1796403830.0238738
-  },
-  {
-    "id": "oilprice-article-46249",
-    "title": "Britain’s Biggest Undeveloped Oilfield Faces Fresh Delays",
-    "tokens": [
-      "biggest",
-      "britain",
-      "delays",
-      "faces",
-      "fresh",
-      "oilfield",
-      "undeveloped"
-    ],
-    "ts": 1796403839.4430258
-  },
-  {
-    "id": "oilprice-article-46264",
-    "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-    "tokens": [
-      "demand",
-      "fears",
-      "hormuz",
-      "oil",
-      "overshadow",
-      "prices",
-      "risks",
-      "tumble"
-    ],
-    "ts": 1796403849.2811599
-  },
-  {
-    "id": "oilprice-news-46264",
-    "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
-    "tokens": [
-      "generation",
-      "germany",
-      "hit",
-      "power",
-      "record",
-      "renewables",
-      "share"
-    ],
-    "ts": 1796403860.3300006
-  },
-  {
-    "id": "oilprice-news-46255",
-    "title": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
-    "tokens": [
-      "balancing",
-      "changes",
-      "cost",
-      "grid",
-      "mulls",
-      "power",
-      "slash",
-      "trade",
-      "wind"
-    ],
-    "ts": 1796403869.4818537
-  },
-  {
-    "id": "oilprice-news-46256",
-    "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
-    "tokens": [
-      "claims",
-      "hit",
-      "hormuz",
-      "iran",
-      "mines",
-      "more",
-      "tankers",
-      "three"
-    ],
-    "ts": 1796403878.7045314
-  },
-  {
-    "id": "oilprice-article-46248",
-    "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
-    "tokens": [
-      "divided",
-      "missiles",
-      "nato",
-      "russian",
-      "shooting",
-      "ukraine"
-    ],
-    "ts": 1796403887.1956987
-  },
-  {
-    "id": "oilprice-news-46254",
-    "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
-    "tokens": [
-      "deterrence",
-      "europe",
-      "fleet",
-      "fuel",
-      "meeting",
-      "russia",
-      "shadow",
-      "supply",
-      "targets"
-    ],
-    "ts": 1796403895.8236017
-  },
-  {
-    "id": "oilprice-news-46249",
-    "title": "UK Approves 16 Battery and Pumped Hydro Storage Projects",
-    "tokens": [
-      "approves",
-      "battery",
-      "hydro",
-      "projects",
-      "pumped",
-      "storage"
-    ],
-    "ts": 1796403904.822247
-  },
-  {
-    "id": "oilprice-article-46256",
-    "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
-    "tokens": [
-      "attacks",
-      "between",
-      "markets",
-      "oil",
-      "production",
-      "record",
-      "tanker",
-      "torn"
-    ],
-    "ts": 1796403914.600686
-  },
-  {
-    "id": "oilprice-article-46255",
-    "title": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
-    "tokens": [
-      "arabia",
-      "faces",
-      "growing",
-      "houthi",
-      "infrastructure",
-      "oil",
-      "saudi",
-      "threat"
-    ],
-    "ts": 1796403923.724923
-  },
-  {
-    "id": "f27de570-7289-44a2-a94a-50776c47dde3",
-    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-    "tokens": [
-      "2027",
-      "centerpiece",
-      "ethereum",
-      "first",
-      "puts",
-      "quantum",
-      "security",
-      "shelves",
-      "upgrade"
-    ],
-    "ts": 1796403935.1268985
-  },
-  {
-    "id": "b5dce201-b9e1-4990-b9ea-7eacef8204c6",
-    "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-    "tokens": [
-      "000",
-      "dropped",
-      "even",
-      "jobs",
-      "lost",
-      "november",
-      "rate",
-      "unemployment",
-      "unexpectedly"
-    ],
-    "ts": 1796403944.5485091
-  },
-  {
-    "id": "15e7a2b6-3f9f-49b8-8b69-c39ad6d493d0",
-    "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-    "tokens": [
-      "aside",
-      "data",
-      "dollar",
-      "don",
-      "forget",
-      "payrolls",
-      "quantum",
-      "scare",
-      "security"
-    ],
-    "ts": 1796403953.7553012
-  },
-  {
-    "id": "81fa2e89-3e93-4d5e-9a46-bafb58b713b3",
-    "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-    "tokens": [
-      "000",
-      "bitcoin",
-      "decline",
-      "extends",
-      "quantum",
-      "rally",
-      "resistant",
-      "selloff",
-      "stock",
-      "tests",
-      "tokens"
-    ],
-    "ts": 1796403963.1832302
-  },
-  {
-    "id": "d1adc8cf-991f-472c-a210-dedf8d42a8f8",
-    "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-    "tokens": [
-      "183",
-      "addresses",
-      "apparent",
-      "bitcoin",
-      "btc",
-      "defensive",
-      "early",
-      "million",
-      "miners",
-      "move",
-      "shift"
-    ],
-    "ts": 1796403972.56502
-  },
-  {
-    "id": "34f0591d-d81d-4896-afc9-034673c96bbe",
-    "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-    "tokens": [
-      "ark",
-      "biggest",
-      "buys",
-      "circle",
-      "coinbase",
-      "market",
-      "months",
-      "purchases",
-      "slump"
-    ],
-    "ts": 1796403980.9002151
-  },
-  {
-    "id": "6e5504e9-1974-4dce-85eb-8eee7cabc266",
-    "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-    "tokens": [
-      "bitcoin",
-      "focus",
-      "holds",
-      "live",
-      "lows",
-      "multi",
-      "near",
-      "quantum",
-      "remains",
-      "threat",
-      "updates",
-      "year"
-    ],
-    "ts": 1796403989.5031934
-  },
-  {
-    "id": "0d32dc45-2148-450e-a7f5-7dfa79c1e06b",
-    "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-    "tokens": [
-      "board",
-      "christensen",
-      "days",
-      "founder",
-      "leaves",
-      "makerdao",
-      "rune",
-      "saying",
-      "sky",
-      "stay",
-      "would"
-    ],
-    "ts": 1796403998.3155506
-  },
-  {
     "id": "569f88d2-7129-43b4-aba9-4ec799bd0ac1",
     "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
     "tokens": [
@@ -23876,5 +23458,410 @@
       "time"
     ],
     "ts": 1798038457.7421768
+  },
+  {
+    "id": "WP-MKTW-0005398637",
+    "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+    "tokens": [
+      "2027",
+      "alongside",
+      "citi",
+      "headlines",
+      "list",
+      "meta",
+      "picks",
+      "radar",
+      "stocks",
+      "tech",
+      "these",
+      "top",
+      "under"
+    ],
+    "ts": 1798058484.1919303
+  },
+  {
+    "id": "WP-MKTW-0005398662",
+    "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+    "tokens": [
+      "2027",
+      "analysts",
+      "anthropic",
+      "chart",
+      "gains",
+      "jumps",
+      "more",
+      "path",
+      "stock"
+    ],
+    "ts": 1798058494.3628447
+  },
+  {
+    "id": "WP-MKTW-0005398614",
+    "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+    "tokens": [
+      "bill",
+      "boost",
+      "farm",
+      "grocery",
+      "law",
+      "signs",
+      "stocks",
+      "there",
+      "trump"
+    ],
+    "ts": 1798058502.6219862
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-buyer-5102820",
+    "title": "Tesla delivers first Cybercab to private buyer",
+    "tokens": [
+      "buyer",
+      "cybercab",
+      "delivers",
+      "first",
+      "private",
+      "tesla"
+    ],
+    "ts": 1798058513.8526106
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/westlake-stock-hits-52week-low-at-554-usd-93CH-5102813",
+    "title": "Westlake stock hits 52-week low at 55.4 USD",
+    "tokens": [
+      "hits",
+      "low",
+      "stock",
+      "usd",
+      "week",
+      "westlake"
+    ],
+    "ts": 1798058522.1823442
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/commvault-systems-stock-hits-52week-high-at-18407-usd-93CH-5102809",
+    "title": "Commvault Systems stock hits 52-week high at 184.07 USD",
+    "tokens": [
+      "184",
+      "commvault",
+      "high",
+      "hits",
+      "stock",
+      "systems",
+      "usd",
+      "week"
+    ],
+    "ts": 1798058531.4040878
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/bank-of-canada-reached-a-clear-consensus-to-cut-interest-rate-to-reduce-inflation-risk-deliberations-show-5102742",
+    "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
+    "tokens": [
+      "bank",
+      "canada",
+      "clear",
+      "consensus",
+      "deliberations",
+      "inflation",
+      "interest",
+      "raise",
+      "rate",
+      "reached",
+      "reduce",
+      "risk",
+      "show"
+    ],
+    "ts": 1798058539.171548
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/hii-deploys-ai-robotic-blasting-system-at-ingalls-shipbuilding-93CH-5102808",
+    "title": "HII deploys AI robotic blasting system at Ingalls Shipbuilding",
+    "tokens": [
+      "blasting",
+      "deploys",
+      "hii",
+      "ingalls",
+      "robotic",
+      "shipbuilding",
+      "system"
+    ],
+    "ts": 1798058548.6668596
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/dominari-holdings-receives-nasdaq-notice-for-minimum-bid-price-noncompliance-93CH-5102799",
+    "title": "Dominari Holdings receives Nasdaq notice for minimum bid price non-compliance",
+    "tokens": [
+      "bid",
+      "compliance",
+      "dominari",
+      "holdings",
+      "minimum",
+      "nasdaq",
+      "non",
+      "notice",
+      "price",
+      "receives"
+    ],
+    "ts": 1798058559.926861
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/anteris-technologies-global-extends-supply-agreement-with-harvey-industries-93CH-5102798",
+    "title": "Anteris Technologies Global extends supply agreement with Harvey Industries",
+    "tokens": [
+      "agreement",
+      "anteris",
+      "extends",
+      "global",
+      "harvey",
+      "industries",
+      "supply",
+      "technologies"
+    ],
+    "ts": 1798058570.5154564
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/merchants-bancorp-adr-stock-hits-52week-low-at-2029-usd-93CH-5102797",
+    "title": "Merchants Bancorp ADR stock hits 52-week low at 20.29 USD",
+    "tokens": [
+      "adr",
+      "bancorp",
+      "hits",
+      "low",
+      "merchants",
+      "stock",
+      "usd",
+      "week"
+    ],
+    "ts": 1798058579.5346973
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/brazils-lula-names-camilo-santana-to-key-chief-of-staff-post-5102796",
+    "title": "Brazil’s Lula names Camilo Santana to key chief of staff post",
+    "tokens": [
+      "brazil",
+      "camilo",
+      "chief",
+      "key",
+      "lula",
+      "names",
+      "post",
+      "santana",
+      "staff"
+    ],
+    "ts": 1798058589.4836695
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/brand-engagement-network-submits-compliance-plan-to-nasdaq-for-equity-award-issue-93CH-5102795",
+    "title": "Brand Engagement Network submits compliance plan to Nasdaq for equity award issue",
+    "tokens": [
+      "award",
+      "brand",
+      "compliance",
+      "engagement",
+      "equity",
+      "issue",
+      "nasdaq",
+      "network",
+      "plan",
+      "submits"
+    ],
+    "ts": 1798058598.0885513
+  },
+  {
+    "id": "oilprice-article-46433",
+    "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+    "tokens": [
+      "ban",
+      "china",
+      "chip",
+      "earth",
+      "escalates",
+      "export",
+      "eyes",
+      "rare",
+      "war"
+    ],
+    "ts": 1798058608.1588478
+  },
+  {
+    "id": "oilprice-article-46422",
+    "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+    "tokens": [
+      "asia",
+      "central",
+      "china",
+      "energy",
+      "inroads",
+      "makes",
+      "mining",
+      "sectors"
+    ],
+    "ts": 1798058618.8216493
+  },
+  {
+    "id": "oilprice-news-46433",
+    "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+    "tokens": [
+      "despite",
+      "heads",
+      "low",
+      "oil",
+      "price",
+      "revenue",
+      "russia",
+      "six",
+      "surge",
+      "year"
+    ],
+    "ts": 1798058628.870839
+  },
+  {
+    "id": "oilprice-article-46432",
+    "title": "U.S. Oil Rig Count Continues to Creep Up",
+    "tokens": [
+      "continues",
+      "count",
+      "creep",
+      "oil",
+      "rig"
+    ],
+    "ts": 1798058638.003202
+  },
+  {
+    "id": "oilprice-news-46430",
+    "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+    "tokens": [
+      "2027",
+      "braces",
+      "chemical",
+      "germany",
+      "industry",
+      "tougher"
+    ],
+    "ts": 1798058646.9079242
+  },
+  {
+    "id": "oilprice-article-46430",
+    "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
+    "tokens": [
+      "climb",
+      "eia",
+      "inventories",
+      "petroleum",
+      "resume",
+      "shows",
+      "their"
+    ],
+    "ts": 1798058656.238954
+  },
+  {
+    "id": "oilprice-news-46432",
+    "title": "PJM Watchdog Wants Data Center Hookups Stopped Immediately",
+    "tokens": [
+      "center",
+      "data",
+      "hookups",
+      "immediately",
+      "pjm",
+      "stopped",
+      "wants",
+      "watchdog"
+    ],
+    "ts": 1798058666.3168652
+  },
+  {
+    "id": "oilprice-article-46428",
+    "title": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth",
+    "tokens": [
+      "develop",
+      "gas",
+      "joins",
+      "offshore",
+      "push",
+      "shell",
+      "venezuela",
+      "wealth"
+    ],
+    "ts": 1798058674.9313247
+  },
+  {
+    "id": "oilprice-news-46428",
+    "title": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+    "tokens": [
+      "ban",
+      "bill",
+      "china",
+      "chip",
+      "counter",
+      "earth",
+      "export",
+      "rare",
+      "weighs"
+    ],
+    "ts": 1798058683.273538
+  },
+  {
+    "id": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
+    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+    "tokens": [
+      "acquisition",
+      "bot",
+      "cielo",
+      "crypto",
+      "five",
+      "months",
+      "shut",
+      "tracker",
+      "trading",
+      "wallet"
+    ],
+    "ts": 1798058693.0462537
+  },
+  {
+    "id": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+    "tokens": [
+      "crypto",
+      "law",
+      "market",
+      "profits",
+      "regulating",
+      "signs",
+      "taxing",
+      "ukraine",
+      "zelenskyy"
+    ],
+    "ts": 1798058701.1522417
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
+    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+    "tokens": [
+      "47k",
+      "bitcoin",
+      "expectations",
+      "fuels",
+      "hike",
+      "inflation",
+      "near",
+      "rate",
+      "trades"
+    ],
+    "ts": 1798058710.097242
+  },
+  {
+    "id": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
+    "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+    "tokens": [
+      "act",
+      "ahead",
+      "easing",
+      "genius",
+      "occ",
+      "rollout",
+      "rules",
+      "stablecoin",
+      "weighs"
+    ],
+    "ts": 1798058718.8852465
   }
 ]

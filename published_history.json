@@ -1,344 +1,5 @@
 [
   {
-    "id": "oilprice-news-46265",
-    "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
-    "tokens": [
-      "generation",
-      "germany",
-      "hit",
-      "power",
-      "record",
-      "renewables",
-      "share"
-    ],
-    "ts": 1796428265.5572727
-  },
-  {
-    "id": "oilprice-news-46261",
-    "title": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
-    "tokens": [
-      "balancing",
-      "changes",
-      "cost",
-      "grid",
-      "mulls",
-      "power",
-      "slash",
-      "trade",
-      "wind"
-    ],
-    "ts": 1796428265.5716176
-  },
-  {
-    "id": "oilprice-news-46260",
-    "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
-    "tokens": [
-      "deterrence",
-      "europe",
-      "fleet",
-      "fuel",
-      "meeting",
-      "russia",
-      "shadow",
-      "supply",
-      "targets"
-    ],
-    "ts": 1796428265.585934
-  },
-  {
-    "id": "7e4b32e1-4c8d-4e18-9e63-c64ab48e505a",
-    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-    "tokens": [
-      "bank",
-      "become",
-      "clears",
-      "crypto",
-      "hurdle",
-      "key",
-      "kraken",
-      "parent",
-      "payward",
-      "trust"
-    ],
-    "ts": 1796428269.8396122
-  },
-  {
-    "id": "7cf9ee4a-6b14-4584-bf7a-d777b6f19a19",
-    "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-    "tokens": [
-      "200",
-      "bitcoin",
-      "liquidation",
-      "loan",
-      "media",
-      "million",
-      "plunge",
-      "raises",
-      "risk",
-      "trump"
-    ],
-    "ts": 1796428277.4035478
-  },
-  {
-    "id": "1c8ad351-4a74-4e7e-bea9-8efb33f92e01",
-    "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-    "tokens": [
-      "cftc",
-      "ensure",
-      "interest",
-      "issues",
-      "markets",
-      "prediction",
-      "public",
-      "rule",
-      "trades"
-    ],
-    "ts": 1796428284.8974333
-  },
-  {
-    "id": "a329e87c-c1dd-4da3-8c6a-be2d76f9f08e",
-    "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-    "tokens": [
-      "000",
-      "adds",
-      "bitcoin",
-      "falling",
-      "first",
-      "nearly",
-      "plunge",
-      "three",
-      "time",
-      "under",
-      "years"
-    ],
-    "ts": 1796428291.9438329
-  },
-  {
-    "id": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
-    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-    "tokens": [
-      "back",
-      "bitcoin",
-      "buy",
-      "metaplanet",
-      "might",
-      "sell",
-      "stock",
-      "why"
-    ],
-    "ts": 1796428299.463527
-  },
-  {
-    "id": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
-    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-    "tokens": [
-      "ban",
-      "days",
-      "delays",
-      "exchange",
-      "fincen",
-      "mexc",
-      "resolution",
-      "seeks",
-      "transfer"
-    ],
-    "ts": 1796428306.808195
-  },
-  {
-    "id": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-    "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-    "tokens": [
-      "android",
-      "binance",
-      "chrome",
-      "could",
-      "expose",
-      "flaw",
-      "passwords",
-      "saved",
-      "users",
-      "warns"
-    ],
-    "ts": 1796428314.1065192
-  },
-  {
-    "id": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec",
-    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-    "tokens": [
-      "could",
-      "exec",
-      "memecoins",
-      "run",
-      "rwas",
-      "solana",
-      "tokenized",
-      "walk"
-    ],
-    "ts": 1796428321.763202
-  },
-  {
-    "id": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
-    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-    "tokens": [
-      "bitcoin",
-      "collapse",
-      "exchange",
-      "ftx",
-      "highest",
-      "inflows",
-      "level",
-      "reach",
-      "since"
-    ],
-    "ts": 1796428329.2495215
-  },
-  {
-    "id": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
-    "title": "Token Terminal to acquire Artemis’ crypto data business",
-    "tokens": [
-      "acquire",
-      "artemis",
-      "business",
-      "crypto",
-      "data",
-      "terminal",
-      "token"
-    ],
-    "ts": 1796428336.3000922
-  },
-  {
-    "id": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
-    "title": "CFTC sets out public-interest test for prediction markets",
-    "tokens": [
-      "cftc",
-      "interest",
-      "markets",
-      "prediction",
-      "public",
-      "sets",
-      "test"
-    ],
-    "ts": 1796428344.0712674
-  },
-  {
-    "id": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision",
-    "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-    "tokens": [
-      "000",
-      "ahead",
-      "decision",
-      "economy",
-      "fed",
-      "jobs",
-      "loses",
-      "november",
-      "rate"
-    ],
-    "ts": 1796428351.2121956
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes",
-    "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-    "tokens": [
-      "50k",
-      "bitcoin",
-      "defends",
-      "ignore",
-      "jobs",
-      "miss",
-      "nvidia",
-      "stocks",
-      "woes"
-    ],
-    "ts": 1796428358.6017773
-  },
-  {
-    "id": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-    "title": "Federal Reserve Board announces approval of application by First Bancorp",
-    "tokens": [
-      "announces",
-      "application",
-      "approval",
-      "bancorp",
-      "board",
-      "federal",
-      "first",
-      "reserve"
-    ],
-    "ts": 1796428365.652689
-  },
-  {
-    "id": "WP-MKTW-0005385549",
-    "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-    "tokens": [
-      "alice",
-      "ceo",
-      "contact",
-      "cut",
-      "his",
-      "house",
-      "huang",
-      "nvidia",
-      "off",
-      "other",
-      "takeaways",
-      "testimony",
-      "why"
-    ],
-    "ts": 1796451178.19554
-  },
-  {
-    "id": "WP-MKTW-0005385167",
-    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-    "tokens": [
-      "able",
-      "about",
-      "all",
-      "almost",
-      "day",
-      "know",
-      "long",
-      "soon",
-      "stocks",
-      "trade",
-      "trading",
-      "what",
-      "you"
-    ],
-    "ts": 1796451186.100952
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611",
-    "title": "PTC Therapeutics CEO sells $191,695 in stock for taxes",
-    "tokens": [
-      "191",
-      "695",
-      "ceo",
-      "ptc",
-      "sells",
-      "stock",
-      "taxes",
-      "therapeutics"
-    ],
-    "ts": 1796451194.2429338
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
-    "title": "Trump appoints UN ambassador Mike Waltz as White House press secretary",
-    "tokens": [
-      "ambassador",
-      "appoints",
-      "house",
-      "mike",
-      "press",
-      "secretary",
-      "trump",
-      "waltz",
-      "white"
-    ],
-    "ts": 1796451201.1456254
-  },
-  {
     "id": "https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
     "title": "Docler Holding buys $1.6 million of Playboy stock",
     "tokens": [
@@ -23845,5 +23506,325 @@
       "warns"
     ],
     "ts": 1798095982.7078001
+  },
+  {
+    "id": "WP-MKTW-0005398870",
+    "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+    "tokens": [
+      "anyway",
+      "bottomed",
+      "buying",
+      "hasn",
+      "here",
+      "market",
+      "stock",
+      "why",
+      "yet"
+    ],
+    "ts": 1798123845.7038748
+  },
+  {
+    "id": "WP-MKTW-0005399146",
+    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "tokens": [
+      "buy",
+      "copy",
+      "friends",
+      "him",
+      "how",
+      "influence",
+      "people",
+      "santa",
+      "secret",
+      "unpopular",
+      "win",
+      "worker"
+    ],
+    "ts": 1798123853.5729501
+  },
+  {
+    "id": "WP-MKTW-0005397908",
+    "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+    "tokens": [
+      "chart",
+      "company",
+      "how",
+      "most",
+      "nvidia",
+      "one",
+      "perch",
+      "tumbled",
+      "valuable",
+      "world"
+    ],
+    "ts": 1798123863.4193108
+  },
+  {
+    "id": "WP-MKTW-0005398922",
+    "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+    "tokens": [
+      "500",
+      "can",
+      "claus",
+      "historic",
+      "holiday",
+      "losing",
+      "rally",
+      "santa",
+      "snap",
+      "starts",
+      "streak",
+      "today"
+    ],
+    "ts": 1798123873.8406167
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-uschina-trade-truce-brings-christmas-cheer-5103905",
+    "title": "Wall St opens higher as US-China trade truce brings Christmas cheer",
+    "tokens": [
+      "brings",
+      "cheer",
+      "china",
+      "christmas",
+      "higher",
+      "opens",
+      "trade",
+      "truce",
+      "wall"
+    ],
+    "ts": 1798123883.7127717
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904",
+    "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
+    "tokens": [
+      "2022",
+      "best",
+      "dollar",
+      "eyes",
+      "rises",
+      "since",
+      "trade",
+      "truce",
+      "year",
+      "yuan"
+    ],
+    "ts": 1798123893.082929
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/worthington-enterprises-stock-hits-52week-high-at-6758-93CH-5103903",
+    "title": "Worthington Enterprises stock hits 52-week high at $67.58",
+    "tokens": [
+      "enterprises",
+      "high",
+      "hits",
+      "stock",
+      "week",
+      "worthington"
+    ],
+    "ts": 1798123900.6050947
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/remitly-global-inc-stock-hits-52week-high-at-2802-93CH-5103902",
+    "title": "Remitly Global Inc stock hits 52-week high at $28.02",
+    "tokens": [
+      "global",
+      "high",
+      "hits",
+      "inc",
+      "remitly",
+      "stock",
+      "week"
+    ],
+    "ts": 1798123909.4359596
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/amc-stock-hits-52week-high-at-392-93CH-5103900",
+    "title": "Amc stock hits 52-week high at $3.92",
+    "tokens": [
+      "amc",
+      "high",
+      "hits",
+      "stock",
+      "week"
+    ],
+    "ts": 1798123918.3330941
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/shopify-stock-hits-52week-high-at-18108-usd-93CH-5103899",
+    "title": "Shopify stock hits 52-week high at 181.08 USD",
+    "tokens": [
+      "181",
+      "high",
+      "hits",
+      "shopify",
+      "stock",
+      "usd",
+      "week"
+    ],
+    "ts": 1798123926.606723
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/abercrombie--fitch-stock-hits-52week-high-at-19399-usd-93CH-5103898",
+    "title": "Abercrombie & Fitch stock hits 52-week high at 193.99 USD",
+    "tokens": [
+      "193",
+      "abercrombie",
+      "fitch",
+      "high",
+      "hits",
+      "stock",
+      "usd",
+      "week"
+    ],
+    "ts": 1798123934.5255377
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/viridian-therapeutics-stock-hits-52week-high-at-4144-93CH-5103897",
+    "title": "Viridian Therapeutics stock hits 52-week high at $41.44",
+    "tokens": [
+      "high",
+      "hits",
+      "stock",
+      "therapeutics",
+      "viridian",
+      "week"
+    ],
+    "ts": 1798123943.6723337
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/visa-stock-hits-alltime-high-at-44253-usd-93CH-5103896",
+    "title": "Visa stock hits all-time high at 442.53 USD",
+    "tokens": [
+      "442",
+      "all",
+      "high",
+      "hits",
+      "stock",
+      "time",
+      "usd",
+      "visa"
+    ],
+    "ts": 1798123947.6806014
+  },
+  {
+    "id": "oilprice-article-46435",
+    "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+    "tokens": [
+      "2027",
+      "demand",
+      "depends",
+      "gas",
+      "itself",
+      "pay",
+      "whether"
+    ],
+    "ts": 1798123956.30871
+  },
+  {
+    "id": "oilprice-news-46435",
+    "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+    "tokens": [
+      "despite",
+      "heads",
+      "low",
+      "oil",
+      "price",
+      "revenue",
+      "russia",
+      "six",
+      "surge",
+      "year"
+    ],
+    "ts": 1798123960.3174407
+  },
+  {
+    "id": "8bfbd460-9709-48b3-b6ae-948a5120f32e",
+    "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+    "tokens": [
+      "000",
+      "bitcoin",
+      "christmas",
+      "live",
+      "makes",
+      "push",
+      "updates"
+    ],
+    "ts": 1798123965.1135728
+  },
+  {
+    "id": "8f80de92-6f5b-46bd-a452-8ad27a060991",
+    "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+    "tokens": [
+      "000",
+      "bitcoin",
+      "coils",
+      "happens",
+      "here",
+      "next",
+      "plunge",
+      "tight",
+      "triangle",
+      "what"
+    ],
+    "ts": 1798123972.9982858
+  },
+  {
+    "id": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+    "tokens": [
+      "bank",
+      "crypto",
+      "largest",
+      "rolls",
+      "russia",
+      "sberbank",
+      "trading"
+    ],
+    "ts": 1798123981.3163824
+  },
+  {
+    "id": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+    "title": "US Treasury finalizes rules for state oversight of stablecoins",
+    "tokens": [
+      "finalizes",
+      "oversight",
+      "rules",
+      "stablecoins",
+      "state",
+      "treasury"
+    ],
+    "ts": 1798123989.4556758
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
+    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+    "tokens": [
+      "asian",
+      "bitcoin",
+      "cheer",
+      "china",
+      "christmas",
+      "find",
+      "stocks",
+      "trade",
+      "truce"
+    ],
+    "ts": 1798123997.095844
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "tokens": [
+      "announces",
+      "application",
+      "approval",
+      "bancorp",
+      "board",
+      "federal",
+      "first",
+      "reserve"
+    ],
+    "ts": 1798124005.4704218
   }
 ]

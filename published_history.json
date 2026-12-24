@@ -1,276 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/insider-trading-news/stubhub-officer-sells-219m-in-class-a-stock-93CH-5068311",
-    "title": "StubHub officer sells $2.19M in class A stock",
-    "tokens": [
-      "19m",
-      "class",
-      "officer",
-      "sells",
-      "stock",
-      "stubhub"
-    ],
-    "ts": 1796428135.9115853
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/porch-group-cfo-shawn-tabak-sells-85624-in-common-stock-93CH-5068310",
-    "title": "Porch Group CFO Shawn Tabak sells $85,624 in common stock",
-    "tokens": [
-      "624",
-      "cfo",
-      "common",
-      "group",
-      "porch",
-      "sells",
-      "shawn",
-      "stock",
-      "tabak"
-    ],
-    "ts": 1796428143.872846
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ross-stores-executive-sells-733710-in-common-stock-93CH-5068309",
-    "title": "Ross Stores executive sells $733,710 in common stock",
-    "tokens": [
-      "710",
-      "733",
-      "common",
-      "executive",
-      "ross",
-      "sells",
-      "stock",
-      "stores"
-    ],
-    "ts": 1796428150.9009712
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/ftc-grants-early-termination-of-waiting-period-for-adt-merger-with-abode-parent-93CH-5068308",
-    "title": "FTC grants early termination of waiting period for ADT merger with Abode Parent",
-    "tokens": [
-      "abode",
-      "adt",
-      "early",
-      "ftc",
-      "grants",
-      "merger",
-      "parent",
-      "period",
-      "termination",
-      "waiting"
-    ],
-    "ts": 1796428158.6675959
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/prairie-island-indian-community-sues-companies-behind-pfas-1036826204",
-    "title": "Prairie Island Indian Community Sues Companies Behind PFAS",
-    "tokens": [
-      "behind",
-      "community",
-      "companies",
-      "indian",
-      "island",
-      "pfas",
-      "prairie",
-      "sues"
-    ],
-    "ts": 1796428167.4143524
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/previously-unknown-babe-ruth-game-worn-yankees-cap-makes-auction-debut-at-love-of-the-game-auctions-1036826203",
-    "title": "Previously Unknown Babe Ruth Game-Worn Yankees Cap Makes Auction Debut at Love of the Game Auctions",
-    "tokens": [
-      "auction",
-      "auctions",
-      "babe",
-      "cap",
-      "debut",
-      "game",
-      "love",
-      "makes",
-      "previously",
-      "ruth",
-      "unknown",
-      "worn",
-      "yankees"
-    ],
-    "ts": 1796428175.2022004
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-a-top-ranked-law-firm-encourages-cardinal-infrastructure-group-inc.-investors-to-inquire-about-securities-class-action-investigation-cdnl-1036826133",
-    "title": "ROSEN, A TOP RANKED LAW FIRM, Encourages Cardinal Infrastructure Group Inc. Investors to Inquire About Securities Class Action Investigation - CDNL",
-    "tokens": [
-      "about",
-      "action",
-      "cardinal",
-      "cdnl",
-      "class",
-      "encourages",
-      "firm",
-      "group",
-      "inc",
-      "infrastructure",
-      "inquire",
-      "investigation",
-      "investors",
-      "law",
-      "ranked",
-      "rosen",
-      "securities",
-      "top"
-    ],
-    "ts": 1796428182.9379501
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/estimated-annual-reinvested-capital-gains-distributions-for-etfs-1036826130",
-    "title": "Estimated Annual Reinvested Capital Gains Distributions for ETFs",
-    "tokens": [
-      "annual",
-      "capital",
-      "distributions",
-      "estimated",
-      "etfs",
-      "gains",
-      "reinvested"
-    ],
-    "ts": 1796428191.0570066
-  },
-  {
-    "id": "https://seekingalpha.com/news/4679693-strategy-coinbase-raised-to-neutral-from-sell-at-monness-crespi-hardt?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt",
-    "tokens": [
-      "coinbase",
-      "crespi",
-      "hardt",
-      "monness",
-      "neutral",
-      "raised",
-      "sell",
-      "strategy"
-    ],
-    "ts": 1796428198.6703763
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/statistiques-de-ngociation-consolides-du-groupe-tmx-pour-novembre-2026-1036826134",
-    "title": "Statistiques de négociation consolidées du Groupe TMX pour novembre 2026",
-    "tokens": [
-      "2026",
-      "consolid",
-      "gociation",
-      "groupe",
-      "novembre",
-      "pour",
-      "statistiques",
-      "tmx"
-    ],
-    "ts": 1796428207.0664804
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/tmx-group-consolidated-trading-statistics-november-2026-1036826135",
-    "title": "TMX Group Consolidated Trading Statistics - November 2026",
-    "tokens": [
-      "2026",
-      "consolidated",
-      "group",
-      "november",
-      "statistics",
-      "tmx",
-      "trading"
-    ],
-    "ts": 1796428214.7191157
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/after-federal-peptide-policy-update-nad-raises-different-questions-for-telehealth-patients-1036826132",
-    "title": "After Federal Peptide Policy Update, NAD+ Raises Different Questions for Telehealth Patients",
-    "tokens": [
-      "different",
-      "federal",
-      "nad",
-      "patients",
-      "peptide",
-      "policy",
-      "questions",
-      "raises",
-      "telehealth",
-      "update"
-    ],
-    "ts": 1796428222.4134617
-  },
-  {
-    "id": "https://www.businessinsider.com/goldman-sachs-ai-stocks-to-buy-nvda-mu-adi-2026-12",
-    "title": "Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking",
-    "tokens": [
-      "boom",
-      "buy",
-      "center",
-      "close",
-      "data",
-      "goldman",
-      "nowhere",
-      "peaking",
-      "stocks",
-      "these"
-    ],
-    "ts": 1796428230.070181
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/cfp-board-promotes-public-trust-with-22-actions-1036826097",
-    "title": "CFP Board Promotes Public Trust With 22 Actions",
-    "tokens": [
-      "actions",
-      "board",
-      "cfp",
-      "promotes",
-      "public",
-      "trust"
-    ],
-    "ts": 1796428238.103302
-  },
-  {
-    "id": "oilprice-article-46261",
-    "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
-    "tokens": [
-      "across",
-      "extraction",
-      "lithium",
-      "method",
-      "mit",
-      "rock",
-      "tops",
-      "types"
-    ],
-    "ts": 1796428246.0042841
-  },
-  {
-    "id": "oilprice-article-46260",
-    "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
-    "tokens": [
-      "asteroids",
-      "beat",
-      "earth",
-      "finds",
-      "mining",
-      "most",
-      "ores",
-      "report",
-      "space"
-    ],
-    "ts": 1796428253.5870638
-  },
-  {
-    "id": "oilprice-article-46265",
-    "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-    "tokens": [
-      "count",
-      "gas",
-      "mud",
-      "oil",
-      "rig",
-      "still",
-      "stuck"
-    ],
-    "ts": 1796428261.5421805
-  },
-  {
     "id": "oilprice-news-46265",
     "title": "Renewables Hit Record 65.4% Share of Germany’s Power Generation",
     "tokens": [
@@ -23855,5 +23584,266 @@
       "ways"
     ],
     "ts": 1798073661.3415604
+  },
+  {
+    "id": "WP-MKTW-0005399169",
+    "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+    "tokens": [
+      "altman",
+      "federal",
+      "getting",
+      "guardrails",
+      "people",
+      "pitches",
+      "sam",
+      "smarter",
+      "warns"
+    ],
+    "ts": 1798095830.8195431
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+    "title": "UBS sees 38% median upside across 33 European energy-transition stocks",
+    "tokens": [
+      "across",
+      "energy",
+      "european",
+      "median",
+      "sees",
+      "stocks",
+      "transition",
+      "ubs",
+      "upside"
+    ],
+    "ts": 1798095841.9044125
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+    "title": "US, China trade truce lends Christmas lift to stocks",
+    "tokens": [
+      "china",
+      "christmas",
+      "lends",
+      "lift",
+      "stocks",
+      "trade",
+      "truce"
+    ],
+    "ts": 1798095852.6525896
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
+    "title": "Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+    "tokens": [
+      "asia",
+      "china",
+      "extension",
+      "gain",
+      "lifts",
+      "sentiment",
+      "stocks",
+      "trade",
+      "truce"
+    ],
+    "ts": 1798095862.7834156
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
+    "title": "Oil extends losses as traders weigh Middle East risks against resilient supply",
+    "tokens": [
+      "against",
+      "east",
+      "extends",
+      "losses",
+      "middle",
+      "oil",
+      "resilient",
+      "risks",
+      "supply",
+      "traders",
+      "weigh"
+    ],
+    "ts": 1798095873.3444586
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
+    "title": "Bitcoin holds near $47,600 as quantum-security push expands to banks",
+    "tokens": [
+      "600",
+      "banks",
+      "bitcoin",
+      "expands",
+      "holds",
+      "near",
+      "push",
+      "quantum",
+      "security"
+    ],
+    "ts": 1798095881.7936332
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+    "title": "U.S. stock futures tick up after Wall St gains on trade truce extension",
+    "tokens": [
+      "extension",
+      "futures",
+      "gains",
+      "stock",
+      "tick",
+      "trade",
+      "truce",
+      "wall"
+    ],
+    "ts": 1798095891.135751
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+    "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+    "tokens": [
+      "affecting",
+      "bank",
+      "factor",
+      "highlights",
+      "hike",
+      "japan",
+      "key",
+      "rate",
+      "schedule"
+    ],
+    "ts": 1798095900.1724336
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+    "title": "Singapore to charge Megaspeed in court on Monday",
+    "tokens": [
+      "charge",
+      "court",
+      "megaspeed",
+      "monday",
+      "singapore"
+    ],
+    "ts": 1798095908.504388
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-217-5103667",
+    "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.17%",
+    "tokens": [
+      "close",
+      "higher",
+      "stocks",
+      "taiwan",
+      "trade",
+      "weighted"
+    ],
+    "ts": 1798095917.1371326
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666",
+    "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
+    "tokens": [
+      "2027",
+      "biotech",
+      "cap",
+      "large",
+      "names",
+      "pharma",
+      "stocks",
+      "top",
+      "ubs",
+      "watch"
+    ],
+    "ts": 1798095926.7327797
+  },
+  {
+    "id": "7b68fc58-b380-46d0-b9d4-55e2be5bd458",
+    "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+    "tokens": [
+      "crypto",
+      "decimals",
+      "ditching",
+      "experimental",
+      "let",
+      "miners",
+      "projects",
+      "train"
+    ],
+    "ts": 1798095936.6269662
+  },
+  {
+    "id": "bc3a7625-2801-4113-b790-c48e66ef71b6",
+    "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+    "tokens": [
+      "balances",
+      "bitcoin",
+      "could",
+      "fees",
+      "fix",
+      "more",
+      "proposed",
+      "quantum",
+      "small",
+      "take"
+    ],
+    "ts": 1798095948.2206886
+  },
+  {
+    "id": "35c88537-0d49-4e73-8627-6875863cdba2",
+    "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+    "tokens": [
+      "keep",
+      "lenders",
+      "paid",
+      "september",
+      "since",
+      "sol",
+      "solana",
+      "sold",
+      "strategies",
+      "tokens"
+    ],
+    "ts": 1798095956.8631501
+  },
+  {
+    "id": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "tokens": [
+      "banks",
+      "brokers",
+      "deals",
+      "eye",
+      "korean",
+      "stablecoin",
+      "surveyed"
+    ],
+    "ts": 1798095965.4672806
+  },
+  {
+    "id": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+    "tokens": [
+      "crypto",
+      "hours",
+      "police",
+      "recover",
+      "singapore",
+      "stolen",
+      "tether"
+    ],
+    "ts": 1798095973.9489458
+  },
+  {
+    "id": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "tokens": [
+      "against",
+      "buying",
+      "evernode",
+      "evr",
+      "hack",
+      "relaunch",
+      "shut",
+      "warns"
+    ],
+    "ts": 1798095982.7078001
   }
 ]

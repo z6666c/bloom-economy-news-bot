@@ -1,274 +1,5 @@
 [
   {
-    "id": "569f88d2-7129-43b4-aba9-4ec799bd0ac1",
-    "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-    "tokens": [
-      "fall",
-      "global",
-      "openai",
-      "revenue",
-      "selloff",
-      "short",
-      "sparking",
-      "target"
-    ],
-    "ts": 1796404007.5861475
-  },
-  {
-    "id": "0ecd4de6-49b6-4a66-950b-6b89ae2b351e",
-    "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-    "tokens": [
-      "blockchain",
-      "hyperliquid",
-      "main",
-      "move",
-      "positioned",
-      "post",
-      "quantum",
-      "well"
-    ],
-    "ts": 1796404016.2768862
-  },
-  {
-    "id": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test",
-    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-    "tokens": [
-      "average",
-      "bitcoin",
-      "clocks",
-      "espresso",
-      "quantum",
-      "resistant",
-      "second",
-      "test"
-    ],
-    "ts": 1796404025.2603323
-  },
-  {
-    "id": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
-    "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-    "tokens": [
-      "2027",
-      "expected",
-      "hyperliquid",
-      "post",
-      "proposal",
-      "quantum",
-      "technical"
-    ],
-    "ts": 1796404034.5458376
-  },
-  {
-    "id": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
-    "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-    "tokens": [
-      "accrual",
-      "blackrock",
-      "ether",
-      "fee",
-      "improve",
-      "may",
-      "sharing",
-      "value"
-    ],
-    "ts": 1796404043.033239
-  },
-  {
-    "id": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy",
-    "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-    "tokens": [
-      "amazon",
-      "ceo",
-      "cloudflare",
-      "crypto",
-      "eyes",
-      "gemini",
-      "switch",
-      "warning"
-    ],
-    "ts": 1796404051.6001656
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals",
-    "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-    "tokens": [
-      "50k",
-      "bitcoin",
-      "developers",
-      "january",
-      "pledge",
-      "price",
-      "proposals",
-      "quantum",
-      "tags"
-    ],
-    "ts": 1796404059.3131566
-  },
-  {
-    "id": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
-    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-    "tokens": [
-      "hardware",
-      "implants",
-      "karpel",
-      "mark",
-      "may",
-      "share",
-      "source",
-      "wallet"
-    ],
-    "ts": 1796404067.7826912
-  },
-  {
-    "id": "WP-MKTW-0005385360",
-    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-    "tokens": [
-      "500",
-      "adding",
-      "energy",
-      "healthcare",
-      "ranks",
-      "sectors",
-      "shaking",
-      "stocks",
-      "these"
-    ],
-    "ts": 1796428068.0420225
-  },
-  {
-    "id": "WP-MKTW-0005384027",
-    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-    "tokens": [
-      "ahead",
-      "berkshire",
-      "buffett",
-      "fan",
-      "hathaway",
-      "here",
-      "investor",
-      "legendary",
-      "lies",
-      "marketwatch",
-      "passing",
-      "warren",
-      "what"
-    ],
-    "ts": 1796428075.539398
-  },
-  {
-    "id": "WP-MKTW-0005383493",
-    "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-    "tokens": [
-      "bets",
-      "fund",
-      "healthcare",
-      "like",
-      "look",
-      "manager",
-      "sector",
-      "stocks",
-      "strong",
-      "these",
-      "thriving"
-    ],
-    "ts": 1796428083.0160642
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/mediaco-holding-amends-loan-agreement-and-discloses-missed-payment-event-93CH-5068324",
-    "title": "MediaCo Holding amends loan agreement and discloses missed payment event",
-    "tokens": [
-      "agreement",
-      "amends",
-      "discloses",
-      "event",
-      "holding",
-      "loan",
-      "mediaco",
-      "missed",
-      "payment"
-    ],
-    "ts": 1796428090.2591195
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/starfighters-space-appoints-piercarlo-ciacchi-as-chief-operations-officer-93CH-5068322",
-    "title": "Starfighters Space appoints Piercarlo Ciacchi as chief operations officer",
-    "tokens": [
-      "appoints",
-      "chief",
-      "ciacchi",
-      "officer",
-      "operations",
-      "piercarlo",
-      "space",
-      "starfighters"
-    ],
-    "ts": 1796428098.5363572
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712",
-    "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
-    "tokens": [
-      "fed",
-      "fragile",
-      "interest",
-      "outlook",
-      "rate",
-      "rebound",
-      "set",
-      "stocks",
-      "test"
-    ],
-    "ts": 1796428106.6392357
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/rush-street-interactive-cfo-kyle-sauers-sells-276000-in-stock-93CH-5068319",
-    "title": "Rush Street Interactive CFO Kyle Sauers sells $276,000 in stock",
-    "tokens": [
-      "000",
-      "276",
-      "cfo",
-      "interactive",
-      "kyle",
-      "rush",
-      "sauers",
-      "sells",
-      "stock",
-      "street"
-    ],
-    "ts": 1796428113.7705367
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/xenergy-announces-director-resignation-and-amends-authorized-share-structure-93CH-5068314",
-    "title": "X-Energy announces director resignation and amends authorized share structure",
-    "tokens": [
-      "amends",
-      "announces",
-      "authorized",
-      "director",
-      "energy",
-      "resignation",
-      "share",
-      "structure"
-    ],
-    "ts": 1796428120.8080091
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/porch-group-director-maurice-tulloch-sells-218m-in-common-stock-93CH-5068312",
-    "title": "Porch Group director Maurice Tulloch sells $2.18M in common stock",
-    "tokens": [
-      "18m",
-      "common",
-      "director",
-      "group",
-      "maurice",
-      "porch",
-      "sells",
-      "stock",
-      "tulloch"
-    ],
-    "ts": 1796428128.4857664
-  },
-  {
     "id": "https://www.investing.com/news/insider-trading-news/stubhub-officer-sells-219m-in-class-a-stock-93CH-5068311",
     "title": "StubHub officer sells $2.19M in class A stock",
     "tokens": [
@@ -23863,5 +23594,266 @@
       "weighs"
     ],
     "ts": 1798058718.8852465
+  },
+  {
+    "id": "WP-MKTW-0005398541",
+    "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+    "tokens": [
+      "bill",
+      "china",
+      "chip",
+      "export",
+      "extend",
+      "months",
+      "mount",
+      "six",
+      "tensions",
+      "trade",
+      "truce"
+    ],
+    "ts": 1798073529.1080525
+  },
+  {
+    "id": "WP-MKTW-0005398565",
+    "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+    "tokens": [
+      "christmas",
+      "close",
+      "day",
+      "does",
+      "early",
+      "eve",
+      "market",
+      "open",
+      "stock",
+      "tomorrow",
+      "what"
+    ],
+    "ts": 1798073537.2891235
+  },
+  {
+    "id": "WP-MKTW-0005398930",
+    "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+    "tokens": [
+      "anymore",
+      "can",
+      "don",
+      "exchange",
+      "friends",
+      "get",
+      "gifts",
+      "holiday",
+      "how",
+      "want"
+    ],
+    "ts": 1798073545.5415955
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/pulse-biosciences-officer-sells-92m-in-stock-93CH-5103487",
+    "title": "Pulse Biosciences officer sells $9.2M in stock",
+    "tokens": [
+      "biosciences",
+      "officer",
+      "pulse",
+      "sells",
+      "stock"
+    ],
+    "ts": 1798073553.8410041
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/nextnrg-major-shareholder-ezra-jack-cattan-sells-13224-in-stock-93CH-5103488",
+    "title": "NextNRG major shareholder Ezra Jack Cattan sells $13,224 in stock",
+    "tokens": [
+      "224",
+      "cattan",
+      "ezra",
+      "jack",
+      "major",
+      "nextnrg",
+      "sells",
+      "shareholder",
+      "stock"
+    ],
+    "ts": 1798073562.4952366
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/rayban-maker-essilorluxottica-to-acquire-canadas-new-look-vision-group-5103475",
+    "title": "Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group",
+    "tokens": [
+      "acquire",
+      "ban",
+      "canada",
+      "essilorluxottica",
+      "group",
+      "look",
+      "maker",
+      "ray",
+      "vision"
+    ],
+    "ts": 1798073571.3359506
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
+    "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+    "tokens": [
+      "caution",
+      "choppy",
+      "data",
+      "ends",
+      "higher",
+      "inflation",
+      "nvidia",
+      "spurs",
+      "trade",
+      "wall"
+    ],
+    "ts": 1798073582.047775
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/japans-key-services-inflation-stays-elevated-in-november-5103460",
+    "title": "Japan’s key services inflation stays elevated in November",
+    "tokens": [
+      "elevated",
+      "inflation",
+      "japan",
+      "key",
+      "november",
+      "services",
+      "stays"
+    ],
+    "ts": 1798073590.084028
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/325-capital-buys-648-million-in-american-public-education-93CH-5103468",
+    "title": "325 Capital buys $6.48 million in American Public Education",
+    "tokens": [
+      "325",
+      "american",
+      "buys",
+      "capital",
+      "education",
+      "million",
+      "public"
+    ],
+    "ts": 1798073599.1343143
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/biote-major-owner-325-capital-sells-741150-in-stock-adds-shares-93CH-5103467",
+    "title": "biote major owner 325 Capital sells $741,150 in stock, adds shares",
+    "tokens": [
+      "150",
+      "325",
+      "741",
+      "adds",
+      "biote",
+      "capital",
+      "major",
+      "owner",
+      "sells",
+      "shares",
+      "stock"
+    ],
+    "ts": 1798073607.9438682
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/325-capital-trims-motorcar-parts-of-america-stake-for-45854-93CH-5103466",
+    "title": "325 capital trims Motorcar Parts of America stake for $45,854",
+    "tokens": [
+      "325",
+      "854",
+      "america",
+      "capital",
+      "motorcar",
+      "parts",
+      "stake",
+      "trims"
+    ],
+    "ts": 1798073616.3166497
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/cytokinetics-ceo-sells-147k-in-shares-to-cover-taxes-93CH-5103465",
+    "title": "Cytokinetics CEO sells $147k in shares to cover taxes",
+    "tokens": [
+      "147k",
+      "ceo",
+      "cover",
+      "cytokinetics",
+      "sells",
+      "shares",
+      "taxes"
+    ],
+    "ts": 1798073624.7837434
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/cipher-digital-coo-sells-746000-in-common-stock-93CH-5103464",
+    "title": "Cipher Digital COO sells $746,000 in common stock",
+    "tokens": [
+      "000",
+      "746",
+      "cipher",
+      "common",
+      "coo",
+      "digital",
+      "sells",
+      "stock"
+    ],
+    "ts": 1798073632.7791553
+  },
+  {
+    "id": "oilprice-article-46429",
+    "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+    "tokens": [
+      "320",
+      "billion",
+      "boom",
+      "fears",
+      "investment",
+      "lng",
+      "oversupply",
+      "revives"
+    ],
+    "ts": 1798073643.1146047
+  },
+  {
+    "id": "oilprice-article-46431",
+    "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+    "tokens": [
+      "2027",
+      "back",
+      "disruptions",
+      "drag",
+      "export",
+      "glut",
+      "lng",
+      "pushed",
+      "qatar"
+    ],
+    "ts": 1798073652.354719
+  },
+  {
+    "id": "oilprice-news-46431",
+    "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+    "tokens": [
+      "2027",
+      "braces",
+      "chemical",
+      "germany",
+      "industry",
+      "tougher"
+    ],
+    "ts": 1798073656.3705564
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+    "title": "5 unsettling ways AI could change privacy forever",
+    "tokens": [
+      "change",
+      "could",
+      "forever",
+      "privacy",
+      "unsettling",
+      "ways"
+    ],
+    "ts": 1798073661.3415604
   }
 ]

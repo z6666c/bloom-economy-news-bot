@@ -1,151 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/insider-trading-news/sinclair-coo-robert-weisbord-sells-659744-in-company-stock-93CH-5068980",
-    "title": "Sinclair COO Robert Weisbord sells $659,744 in company stock",
-    "tokens": [
-      "659",
-      "744",
-      "company",
-      "coo",
-      "robert",
-      "sells",
-      "sinclair",
-      "stock",
-      "weisbord"
-    ],
-    "ts": 1796485371.1077282
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-    "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-    "tokens": [
-      "cryptographic",
-      "ditch",
-      "google",
-      "move",
-      "mozilla",
-      "nsa",
-      "standard",
-      "used",
-      "warning",
-      "widely"
-    ],
-    "ts": 1796485379.0150075
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ceribell-cfo-scott-blumberg-sells-258716-in-company-stock-93CH-5068973",
-    "title": "Ceribell CFO Scott Blumberg sells $258,716 in company stock",
-    "tokens": [
-      "258",
-      "716",
-      "blumberg",
-      "ceribell",
-      "cfo",
-      "company",
-      "scott",
-      "sells",
-      "stock"
-    ],
-    "ts": 1796485386.7697918
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ceribell-ceo-sells-over-522000-in-company-stock-93CH-5068974",
-    "title": "Ceribell CEO sells over $522,000 in company stock",
-    "tokens": [
-      "000",
-      "522",
-      "ceo",
-      "ceribell",
-      "company",
-      "sells",
-      "stock"
-    ],
-    "ts": 1796485394.2836032
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-    "title": "Morgan Stanley’s bull signal: Why European stocks could be set for a rebound",
-    "tokens": [
-      "bull",
-      "could",
-      "european",
-      "morgan",
-      "rebound",
-      "set",
-      "signal",
-      "stanley",
-      "stocks",
-      "why"
-    ],
-    "ts": 1796485401.400697
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
-    "title": "Teledyne director Michael T. Smith sells $2.02M in common stock",
-    "tokens": [
-      "02m",
-      "common",
-      "director",
-      "michael",
-      "sells",
-      "smith",
-      "stock",
-      "teledyne"
-    ],
-    "ts": 1796485408.3194327
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-    "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-    "tokens": [
-      "ceo",
-      "huang",
-      "jensen",
-      "lawmakers",
-      "left",
-      "many",
-      "nvidia",
-      "queried",
-      "questions",
-      "unanswered",
-      "when"
-    ],
-    "ts": 1796485416.4049563
-  },
-  {
-    "id": "c9443b4d-cca7-4bf3-b4bd-502953d1a95d",
-    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-    "tokens": [
-      "ban",
-      "concerns",
-      "crypto",
-      "delays",
-      "exchange",
-      "fincen",
-      "laundering",
-      "mexc",
-      "money",
-      "transfer"
-    ],
-    "ts": 1796485424.961962
-  },
-  {
-    "id": "91a677e3-d504-47b1-80fe-d6f966ea60f8",
-    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-    "tokens": [
-      "bis",
-      "demand",
-      "dollar",
-      "lifts",
-      "lowers",
-      "paper",
-      "stablecoin",
-      "treasury",
-      "yields"
-    ],
-    "ts": 1796485432.1357605
-  },
-  {
     "id": "7e8c3c7f-1251-4817-acd1-2723fcbbd0a8",
     "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
     "tokens": [
@@ -23835,5 +23689,147 @@
       "tensions"
     ],
     "ts": 1798144296.5930445
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+    "title": "Core inflation in Japan’s capital accelerates, cements case for more BOJ hikes",
+    "tokens": [
+      "accelerates",
+      "boj",
+      "capital",
+      "case",
+      "cements",
+      "core",
+      "hikes",
+      "inflation",
+      "japan",
+      "more"
+    ],
+    "ts": 1798158947.9016135
+  },
+  {
+    "id": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+    "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
+    "tokens": [
+      "china",
+      "dollar",
+      "eases",
+      "inflation",
+      "lifts",
+      "limits",
+      "losses",
+      "trade",
+      "truce",
+      "yuan"
+    ],
+    "ts": 1798158957.6289968
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
+    "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
+    "tokens": [
+      "assess",
+      "dollar",
+      "gold",
+      "inflation",
+      "investors",
+      "outlook",
+      "prices",
+      "retreats",
+      "rise"
+    ],
+    "ts": 1798158966.4656026
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
+    "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
+    "tokens": [
+      "alani",
+      "brand",
+      "celsius",
+      "citi",
+      "growth",
+      "price",
+      "raises",
+      "recovery",
+      "sees",
+      "target"
+    ],
+    "ts": 1798158975.0510886
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
+    "title": "Western Gold closes first tranche, raises CAD$1.56M",
+    "tokens": [
+      "56m",
+      "cad",
+      "closes",
+      "first",
+      "gold",
+      "raises",
+      "tranche",
+      "western"
+    ],
+    "ts": 1798158983.2461755
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+    "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
+    "tokens": [
+      "bill",
+      "china",
+      "chip",
+      "curbs",
+      "explainer",
+      "here",
+      "sign",
+      "trump",
+      "what"
+    ],
+    "ts": 1798158991.5804148
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+    "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+    "tokens": [
+      "christmas",
+      "ends",
+      "eve",
+      "gains",
+      "higher",
+      "megacap",
+      "optimism",
+      "street",
+      "trade",
+      "wall"
+    ],
+    "ts": 1798159001.2803397
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
+    "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
+    "tokens": [
+      "bmv",
+      "close",
+      "higher",
+      "ipc",
+      "mexico",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798159009.3972738
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-102-5104035",
+    "title": "Colombia stocks higher at close of trade; COLCAP up 1.02%",
+    "tokens": [
+      "close",
+      "colcap",
+      "colombia",
+      "higher",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798159018.0113618
   }
 ]

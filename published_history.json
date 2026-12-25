@@ -1,355 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/insider-trading-news/huntington-bancshares-executive-sells-290777-in-stock-93CH-5069244",
-    "title": "Huntington Bancshares executive sells $290,777 in stock",
-    "tokens": [
-      "290",
-      "777",
-      "bancshares",
-      "executive",
-      "huntington",
-      "sells",
-      "stock"
-    ],
-    "ts": 1796509810.3724587
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/sprout-social-executive-chair-justyn-howard-sells-120414-in-stock-93CH-5069243",
-    "title": "Sprout Social executive chair Justyn Howard sells $120,414 in stock",
-    "tokens": [
-      "120",
-      "414",
-      "chair",
-      "executive",
-      "howard",
-      "justyn",
-      "sells",
-      "social",
-      "sprout",
-      "stock"
-    ],
-    "ts": 1796509817.1158917
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/vivmark-residential-cfo-sells-963900-in-common-shares-93CH-5069233",
-    "title": "Vivmark residential CFO sells $963,900 in common shares",
-    "tokens": [
-      "900",
-      "963",
-      "cfo",
-      "common",
-      "residential",
-      "sells",
-      "shares",
-      "vivmark"
-    ],
-    "ts": 1796509824.3890467
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-goodrx-holdings-inc.-investors-to-inquire-about-securities-class-action-investigation-gdrx-1036827029",
-    "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages GoodRx Holdings, Inc. Investors to Inquire About Securities Class Action Investigation - GDRX",
-    "tokens": [
-      "about",
-      "action",
-      "class",
-      "counsel",
-      "encourages",
-      "gdrx",
-      "goodrx",
-      "holdings",
-      "inc",
-      "inquire",
-      "investigation",
-      "investor",
-      "investors",
-      "rosen",
-      "securities",
-      "skilled"
-    ],
-    "ts": 1796509832.4929512
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-leading-trial-attorneys-encourages-yiren-digital-ltd.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-yrd-1036793789",
-    "title": "ROSEN, LEADING TRIAL ATTORNEYS, Encourages Yiren Digital Ltd. Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - YRD",
-    "tokens": [
-      "action",
-      "attorneys",
-      "before",
-      "class",
-      "counsel",
-      "deadline",
-      "digital",
-      "encourages",
-      "filed",
-      "firm",
-      "first",
-      "important",
-      "investors",
-      "leading",
-      "ltd",
-      "rosen",
-      "secure",
-      "securities",
-      "trial",
-      "yiren",
-      "yrd"
-    ],
-    "ts": 1796509840.128223
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-national-trial-lawyers-encourages-up-fintech-holding-limited-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-tigr-1036827007",
-    "title": "ROSEN, NATIONAL TRIAL LAWYERS, Encourages UP Fintech Holding Limited Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - TIGR",
-    "tokens": [
-      "action",
-      "before",
-      "class",
-      "counsel",
-      "deadline",
-      "encourages",
-      "filed",
-      "fintech",
-      "firm",
-      "first",
-      "holding",
-      "important",
-      "investors",
-      "lawyers",
-      "limited",
-      "national",
-      "rosen",
-      "secure",
-      "securities",
-      "tigr",
-      "trial"
-    ],
-    "ts": 1796509847.1408315
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-trusted-investor-counsel-encourages-fervo-energy-company-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-frvo-1036827005",
-    "title": "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages Fervo Energy Company Investors to Secure Counsel Before Important Deadline in Securities Class Action - FRVO",
-    "tokens": [
-      "action",
-      "before",
-      "class",
-      "company",
-      "counsel",
-      "deadline",
-      "encourages",
-      "energy",
-      "fervo",
-      "frvo",
-      "important",
-      "investor",
-      "investors",
-      "rosen",
-      "secure",
-      "securities",
-      "trusted"
-    ],
-    "ts": 1796509854.5331628
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
-    "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
-    "tokens": [
-      "action",
-      "alphabet",
-      "class",
-      "counsel",
-      "encourages",
-      "goog",
-      "googl",
-      "googm",
-      "googn",
-      "inc",
-      "investor",
-      "investors",
-      "rosen",
-      "secure",
-      "securities",
-      "skilled"
-    ],
-    "ts": 1796509861.1600542
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/qbts-final-deadline-rosen-a-leading-national-firm-encourages-dwave-quantum-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-qbts-1036822293",
-    "title": "QBTS FINAL DEADLINE: ROSEN, A LEADING NATIONAL FIRM, Encourages D-Wave Quantum Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - QBTS",
-    "tokens": [
-      "action",
-      "before",
-      "class",
-      "counsel",
-      "deadline",
-      "encourages",
-      "final",
-      "firm",
-      "important",
-      "inc",
-      "investors",
-      "leading",
-      "national",
-      "qbts",
-      "quantum",
-      "rosen",
-      "secure",
-      "securities",
-      "wave"
-    ],
-    "ts": 1796509868.4277763
-  },
-  {
-    "id": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
-    "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats",
-    "tokens": [
-      "alert",
-      "anthropic",
-      "cryptographic",
-      "government",
-      "openai",
-      "say",
-      "they",
-      "threats",
-      "together",
-      "worked"
-    ],
-    "ts": 1796509875.7678175
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-innodata-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-inod-1036827002",
-    "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Innodata Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - INOD",
-    "tokens": [
-      "action",
-      "before",
-      "class",
-      "counsel",
-      "deadline",
-      "encourages",
-      "important",
-      "inc",
-      "innodata",
-      "inod",
-      "investor",
-      "investors",
-      "lawsuit",
-      "rosen",
-      "secure",
-      "securities",
-      "skilled"
-    ],
-    "ts": 1796509882.9066765
-  },
-  {
-    "id": "https://seekingalpha.com/news/4679772-anthropic-openai-ready-post-quantum-cryptography?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Anthropic, OpenAI to speed up migration to post-quantum cryptography",
-    "tokens": [
-      "anthropic",
-      "cryptography",
-      "migration",
-      "openai",
-      "post",
-      "quantum",
-      "speed"
-    ],
-    "ts": 1796509890.2756872
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-a-leading-law-firm-encourages-advanced-micro-devices-inc.-investors-to-inquire-about-securities-class-action-investigation-amd-1036826996",
-    "title": "ROSEN, A LEADING LAW FIRM, Encourages Advanced Micro Devices, Inc. Investors to Inquire About Securities Class Action Investigation - AMD",
-    "tokens": [
-      "about",
-      "action",
-      "advanced",
-      "amd",
-      "class",
-      "devices",
-      "encourages",
-      "firm",
-      "inc",
-      "inquire",
-      "investigation",
-      "investors",
-      "law",
-      "leading",
-      "micro",
-      "rosen",
-      "securities"
-    ],
-    "ts": 1796509897.1068935
-  },
-  {
-    "id": "oilprice-article-46257",
-    "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
-    "tokens": [
-      "bizarre",
-      "claim",
-      "could",
-      "deal",
-      "get",
-      "lukoil",
-      "officials",
-      "trump"
-    ],
-    "ts": 1796509904.6419747
-  },
-  {
-    "id": "oilprice-article-46251",
-    "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-    "tokens": [
-      "blackouts",
-      "braces",
-      "gas",
-      "iran",
-      "shortages",
-      "winter"
-    ],
-    "ts": 1796509911.7658668
-  },
-  {
-    "id": "oilprice-article-46262",
-    "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
-    "tokens": [
-      "can",
-      "commercially",
-      "finally",
-      "kite",
-      "make",
-      "power",
-      "tidal",
-      "underwater",
-      "viable"
-    ],
-    "ts": 1796509918.8866136
-  },
-  {
-    "id": "oilprice-article-46250",
-    "title": "Trump’s Solar Crackdown Sparks Growing Republican Opposition",
-    "tokens": [
-      "crackdown",
-      "growing",
-      "opposition",
-      "republican",
-      "solar",
-      "sparks",
-      "trump"
-    ],
-    "ts": 1796509926.1929946
-  },
-  {
-    "id": "a9754220-6517-452c-8a74-db15a9a0725e",
-    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-    "tokens": [
-      "600",
-      "anthropic",
-      "bitcoin",
-      "downplay",
-      "encryption",
-      "openai",
-      "rebounds",
-      "threat"
-    ],
-    "ts": 1796509933.5912147
-  },
-  {
     "id": "19734532-83b0-49f6-b606-d2609ea11ecd",
     "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
     "tokens": [
@@ -23829,5 +23479,280 @@
       "year"
     ],
     "ts": 1798182105.9873116
+  },
+  {
+    "id": "WP-MKTW-0005396130",
+    "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+    "tokens": [
+      "bahamas",
+      "depp",
+      "estate",
+      "french",
+      "johnny",
+      "portfolio",
+      "property"
+    ],
+    "ts": 1798209589.2009022
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
+    "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
+    "tokens": [
+      "about",
+      "banks",
+      "bln",
+      "deal",
+      "debt",
+      "restructuring",
+      "russia",
+      "samolet",
+      "secures"
+    ],
+    "ts": 1798209598.0790133
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+    "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+    "tokens": [
+      "accusations",
+      "ceasefire",
+      "christmas",
+      "russia",
+      "swap",
+      "ukraine"
+    ],
+    "ts": 1798209607.1707497
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
+    "title": "China’s central bank vows to maintain financial market stability",
+    "tokens": [
+      "bank",
+      "central",
+      "china",
+      "financial",
+      "maintain",
+      "market",
+      "stability",
+      "vows"
+    ],
+    "ts": 1798209615.3735662
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
+    "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+    "tokens": [
+      "2027",
+      "banking",
+      "ipos",
+      "president",
+      "privatisations",
+      "promises",
+      "uzbek"
+    ],
+    "ts": 1798209624.5972188
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
+    "title": "Fulgent Genetics surged 64% after InvestingPro flagged it as undervalued",
+    "tokens": [
+      "flagged",
+      "fulgent",
+      "genetics",
+      "investingpro",
+      "surged",
+      "undervalued"
+    ],
+    "ts": 1798209633.9505348
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
+    "title": "InvestingPro’s Fair Value flagged TOP Financial’s 56% plunge one month early",
+    "tokens": [
+      "early",
+      "fair",
+      "financial",
+      "flagged",
+      "investingpro",
+      "month",
+      "one",
+      "plunge",
+      "top",
+      "value"
+    ],
+    "ts": 1798209643.5640194
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
+    "title": "South Korea customs says suspected AI hack leaked personal data",
+    "tokens": [
+      "customs",
+      "data",
+      "hack",
+      "korea",
+      "leaked",
+      "personal",
+      "south",
+      "suspected"
+    ],
+    "ts": 1798209651.770753
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
+    "title": "China Merchants Bank says leaked data claim is fake- Caixin Global   Investing.com",
+    "tokens": [
+      "bank",
+      "caixin",
+      "china",
+      "claim",
+      "com",
+      "data",
+      "fake",
+      "global",
+      "investing",
+      "leaked",
+      "merchants"
+    ],
+    "ts": 1798209660.7457442
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
+    "title": "Japan agrees record $10 billion in US troop hosting payment",
+    "tokens": [
+      "agrees",
+      "billion",
+      "hosting",
+      "japan",
+      "payment",
+      "record",
+      "troop"
+    ],
+    "ts": 1798209670.0189106
+  },
+  {
+    "id": "15a01648-f872-4247-9396-ef36317bb95b",
+    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+    "tokens": [
+      "bug",
+      "coinbase",
+      "deposit",
+      "exploited",
+      "million",
+      "more",
+      "processing",
+      "through"
+    ],
+    "ts": 1798209680.697817
+  },
+  {
+    "id": "d91a2021-524b-4f63-af50-01fe98aa3b6f",
+    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+    "tokens": [
+      "barriers",
+      "between",
+      "breaking",
+      "crypto",
+      "sec",
+      "street",
+      "wall"
+    ],
+    "ts": 1798209688.7356927
+  },
+  {
+    "id": "d09554aa-07e1-444e-8bbf-5b0e39d16e8e",
+    "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+    "tokens": [
+      "all",
+      "banking",
+      "bitcoin",
+      "clients",
+      "giant",
+      "rolls",
+      "russian",
+      "sanctioned",
+      "sberbank",
+      "trading"
+    ],
+    "ts": 1798209696.922282
+  },
+  {
+    "id": "9d39ff60-7f9b-432c-a3c1-01cb0c2c9841",
+    "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+    "tokens": [
+      "2027",
+      "brings",
+      "forward",
+      "march",
+      "quantum",
+      "ripple",
+      "security",
+      "target",
+      "upgrade",
+      "vote",
+      "xrp"
+    ],
+    "ts": 1798209705.5398011
+  },
+  {
+    "id": "01f867c0-e187-421d-a090-773e5226bd39",
+    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+    "tokens": [
+      "ada",
+      "ahead",
+      "asks",
+      "cardano",
+      "constitution",
+      "major",
+      "update",
+      "upgrade",
+      "voters"
+    ],
+    "ts": 1798209714.0861945
+  },
+  {
+    "id": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "tokens": [
+      "christmas",
+      "coinbase",
+      "confirms",
+      "exploit",
+      "funds",
+      "safe",
+      "user"
+    ],
+    "ts": 1798209723.9954846
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+    "tokens": [
+      "50k",
+      "bitcoin",
+      "first",
+      "holds",
+      "rally",
+      "santa",
+      "taps",
+      "time",
+      "weeks"
+    ],
+    "ts": 1798209732.6598008
+  },
+  {
+    "id": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "tokens": [
+      "282m",
+      "bitcoin",
+      "christmas",
+      "draw",
+      "etfs",
+      "eve",
+      "outflows",
+      "reversing",
+      "weekly"
+    ],
+    "ts": 1798209741.0296564
   }
 ]

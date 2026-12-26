@@ -1,109 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608",
-    "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-    "tokens": [
-      "authentic",
-      "banks",
-      "brands",
-      "ipo",
-      "lines",
-      "news",
-      "reports",
-      "sky",
-      "york"
-    ],
-    "ts": 1796559897.6490796
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/dte-energy-executive-chairman-sells-138m-in-common-stock-93CH-5069602",
-    "title": "DTE Energy executive chairman sells $1.38M in common stock",
-    "tokens": [
-      "38m",
-      "chairman",
-      "common",
-      "dte",
-      "energy",
-      "executive",
-      "sells",
-      "stock"
-    ],
-    "ts": 1796559905.2025144
-  },
-  {
-    "id": "https://www.investing.com/news/investment-ideas/rimini-street-surges-63-after-investingpro-fair-value-signal-93CH-5069596",
-    "title": "Rimini Street surges 63% after InvestingPro Fair Value signal",
-    "tokens": [
-      "fair",
-      "investingpro",
-      "rimini",
-      "signal",
-      "street",
-      "surges",
-      "value"
-    ],
-    "ts": 1796559912.0238245
-  },
-  {
-    "id": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-cnl-overvalued-before-44-drop-93CH-5069595",
-    "title": "InvestingPro’s Fair Value called CNL overvalued before 44% drop",
-    "tokens": [
-      "before",
-      "called",
-      "cnl",
-      "drop",
-      "fair",
-      "investingpro",
-      "overvalued",
-      "value"
-    ],
-    "ts": 1796559918.5940661
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
-    "title": "Nvidia faces potential accounting restatement over Megaspeed transactions",
-    "tokens": [
-      "accounting",
-      "faces",
-      "megaspeed",
-      "nvidia",
-      "potential",
-      "restatement",
-      "transactions"
-    ],
-    "ts": 1796559925.9885142
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/lb-foster-senior-vp-gregory-lippard-sells-517829-in-stock-93CH-5069588",
-    "title": "L.B. Foster senior vp Gregory Lippard sells $517,829 in stock",
-    "tokens": [
-      "517",
-      "829",
-      "foster",
-      "gregory",
-      "lippard",
-      "sells",
-      "senior",
-      "stock"
-    ],
-    "ts": 1796559932.593641
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/viva-industries-buys-120000-in-rainmaker-worldwide-stock-93CH-5069583",
-    "title": "Viva Industries buys $120,000 in Rainmaker Worldwide stock",
-    "tokens": [
-      "000",
-      "120",
-      "buys",
-      "industries",
-      "rainmaker",
-      "stock",
-      "viva",
-      "worldwide"
-    ],
-    "ts": 1796559940.8883445
-  },
-  {
     "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
     "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
     "tokens": [
@@ -23741,5 +23637,109 @@
       "warns"
     ],
     "ts": 1798229575.0811946
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
+    "title": "Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack",
+    "tokens": [
+      "attack",
+      "base",
+      "claims",
+      "hezbollah",
+      "iraq",
+      "kataib",
+      "kuwait",
+      "strike"
+    ],
+    "ts": 1798243205.7505622
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+    "title": "Russia strikes Kyiv within hours of Christmas ceasefire end",
+    "tokens": [
+      "ceasefire",
+      "christmas",
+      "end",
+      "hours",
+      "kyiv",
+      "russia",
+      "strikes",
+      "within"
+    ],
+    "ts": 1798243217.7336128
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+    "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+    "tokens": [
+      "close",
+      "higher",
+      "index",
+      "moex",
+      "russia",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798243227.7210178
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+    "title": "Coinbase says bug led to theft of small amount of corporate cash",
+    "tokens": [
+      "amount",
+      "bug",
+      "cash",
+      "coinbase",
+      "corporate",
+      "led",
+      "small",
+      "theft"
+    ],
+    "ts": 1798243239.068818
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+    "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+    "tokens": [
+      "attacked",
+      "backed",
+      "base",
+      "iran",
+      "iraq",
+      "kuwait",
+      "militia"
+    ],
+    "ts": 1798243249.6138709
+  },
+  {
+    "id": "oilprice-article-46436",
+    "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+    "tokens": [
+      "begins",
+      "farm",
+      "largest",
+      "north",
+      "operations",
+      "sea",
+      "wind",
+      "world"
+    ],
+    "ts": 1798243262.2870293
+  },
+  {
+    "id": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "tokens": [
+      "breach",
+      "ethereum",
+      "exit",
+      "following",
+      "launchnodes",
+      "lido",
+      "operator",
+      "security",
+      "validators"
+    ],
+    "ts": 1798243272.6032639
   }
 ]

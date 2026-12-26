@@ -1,259 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-    "title": "ECB’s Moulin says December rate hike ’probably necessary’",
-    "tokens": [
-      "december",
-      "ecb",
-      "hike",
-      "moulin",
-      "necessary",
-      "probably",
-      "rate"
-    ],
-    "ts": 1796590203.5419686
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/teradyne-director-mercedes-johnson-sells-40313-in-common-stock-93CH-5069727",
-    "title": "Teradyne director Mercedes Johnson sells $40,313 in common stock",
-    "tokens": [
-      "313",
-      "common",
-      "director",
-      "johnson",
-      "mercedes",
-      "sells",
-      "stock",
-      "teradyne"
-    ],
-    "ts": 1796590210.6983924
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/citi-explains-what-fund-managers-are-buying-into-yearend-2026-5069725",
-    "title": "Citi explains what fund managers are buying into year-end 2026",
-    "tokens": [
-      "2026",
-      "buying",
-      "citi",
-      "end",
-      "explains",
-      "fund",
-      "managers",
-      "what",
-      "year"
-    ],
-    "ts": 1796590217.427651
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
-    "title": "Saudi envoy confronts Iran at Doha Forum as Houthi drone hits Riyadh tower",
-    "tokens": [
-      "confronts",
-      "doha",
-      "drone",
-      "envoy",
-      "forum",
-      "hits",
-      "houthi",
-      "iran",
-      "riyadh",
-      "saudi",
-      "tower"
-    ],
-    "ts": 1796590224.628859
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/qbts-deadline-alert-rosen-national-trial-lawyers-encourages-dwave-quantum-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-qbts-1036827225",
-    "title": "QBTS DEADLINE ALERT: ROSEN, NATIONAL TRIAL LAWYERS, Encourages D-Wave Quantum Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - QBTS",
-    "tokens": [
-      "action",
-      "alert",
-      "before",
-      "class",
-      "counsel",
-      "deadline",
-      "encourages",
-      "important",
-      "inc",
-      "investors",
-      "lawyers",
-      "national",
-      "qbts",
-      "quantum",
-      "rosen",
-      "secure",
-      "securities",
-      "trial",
-      "wave"
-    ],
-    "ts": 1796590228.85926
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-top-ranked-global-counsel-encourages-fervo-energy-company-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-frvo-1036822072",
-    "title": "ROSEN, TOP RANKED GLOBAL COUNSEL, Encourages Fervo Energy Company Investors to Secure Counsel Before Important Deadline in Securities Class Action - FRVO",
-    "tokens": [
-      "action",
-      "before",
-      "class",
-      "company",
-      "counsel",
-      "deadline",
-      "encourages",
-      "energy",
-      "fervo",
-      "frvo",
-      "global",
-      "important",
-      "investors",
-      "ranked",
-      "rosen",
-      "secure",
-      "securities",
-      "top"
-    ],
-    "ts": 1796590228.874489
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-leading-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036827211",
-    "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
-    "tokens": [
-      "action",
-      "alphabet",
-      "class",
-      "counsel",
-      "encourages",
-      "goog",
-      "googl",
-      "googm",
-      "googn",
-      "inc",
-      "investor",
-      "investors",
-      "leading",
-      "rosen",
-      "secure",
-      "securities"
-    ],
-    "ts": 1796590228.889323
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/rosen-nationally-regarded-investor-counsel-encourages-innodata-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-inod-1036827212",
-    "title": "ROSEN, NATIONALLY REGARDED INVESTOR COUNSEL, Encourages Innodata Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - INOD",
-    "tokens": [
-      "action",
-      "before",
-      "class",
-      "counsel",
-      "deadline",
-      "encourages",
-      "important",
-      "inc",
-      "innodata",
-      "inod",
-      "investor",
-      "investors",
-      "lawsuit",
-      "nationally",
-      "regarded",
-      "rosen",
-      "secure",
-      "securities"
-    ],
-    "ts": 1796590228.9043028
-  },
-  {
-    "id": "https://www.businessinsider.com/todd-blanche-doj-evidence-nvidia-jensen-huang-criminal-law-2026-12",
-    "title": "The US attorney general says he doesn't believe Nvidia or Jensen Huang broke the law: 'We don't have evidence'",
-    "tokens": [
-      "attorney",
-      "believe",
-      "broke",
-      "doesn",
-      "don",
-      "evidence",
-      "general",
-      "huang",
-      "jensen",
-      "law",
-      "nvidia"
-    ],
-    "ts": 1796590233.3058255
-  },
-  {
-    "id": "https://seekingalpha.com/news/4679769-consumer-discretionary-outperforms-market-during-holiday-season?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Consumer discretionary outperforms market during holiday season",
-    "tokens": [
-      "consumer",
-      "discretionary",
-      "during",
-      "holiday",
-      "market",
-      "outperforms",
-      "season"
-    ],
-    "ts": 1796590240.9529555
-  },
-  {
-    "id": "https://seekingalpha.com/news/4679794-saylor-says-bitcoins-existing-cryptography-remains-secure?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-    "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
-    "tokens": [
-      "bitcoin",
-      "cryptography",
-      "existing",
-      "remains",
-      "saylor",
-      "secure"
-    ],
-    "ts": 1796590247.7605844
-  },
-  {
-    "id": "https://www.businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12",
-    "title": "SpaceX's president says data center welders can now make more than entry-level engineers",
-    "tokens": [
-      "can",
-      "center",
-      "data",
-      "engineers",
-      "entry",
-      "level",
-      "make",
-      "more",
-      "now",
-      "president",
-      "spacex",
-      "welders"
-    ],
-    "ts": 1796590255.035854
-  },
-  {
-    "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-gildan-activewear-inc.-gil-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036644541",
-    "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Gildan Activewear Inc. (GIL) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-    "tokens": [
-      "action",
-      "activewear",
-      "against",
-      "alert",
-      "announces",
-      "bronstein",
-      "class",
-      "contact",
-      "encouraged",
-      "firm",
-      "gewirtz",
-      "gil",
-      "gildan",
-      "grossman",
-      "inc",
-      "investors",
-      "llc",
-      "losses",
-      "shareholder",
-      "suffered",
-      "who"
-    ],
-    "ts": 1796590262.7120843
-  },
-  {
     "id": "https://markets.businessinsider.com/news/stocks/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-nvidia-corporation-nvda-investors-who-suffered-losses-are-encouraged-to-contact-the-firm-1036756935",
     "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against NVIDIA Corporation (NVDA) - Investors Who Suffered Losses Are Encouraged to Contact the Firm",
     "tokens": [
@@ -23734,5 +23480,206 @@
       "usd"
     ],
     "ts": 1798286294.8439472
+  },
+  {
+    "id": "WP-MKTW-0005397464",
+    "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+    "tokens": [
+      "buy",
+      "great",
+      "insiders",
+      "love",
+      "reasons",
+      "stocks",
+      "time"
+    ],
+    "ts": 1798306230.5452118
+  },
+  {
+    "id": "WP-MKTW-0005398023",
+    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+    "tokens": [
+      "babysitting",
+      "become",
+      "grandma",
+      "most",
+      "our",
+      "popular",
+      "question",
+      "retire",
+      "retirement",
+      "should",
+      "year"
+    ],
+    "ts": 1798306239.4211805
+  },
+  {
+    "id": "WP-MKTW-0005397243",
+    "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+    "tokens": [
+      "500",
+      "earnings",
+      "growth",
+      "micron",
+      "now",
+      "nvidia",
+      "runs",
+      "through"
+    ],
+    "ts": 1798306248.8319197
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+    "title": "Iraq puts security forces on highest alert after militia threat",
+    "tokens": [
+      "alert",
+      "forces",
+      "highest",
+      "iraq",
+      "militia",
+      "puts",
+      "security",
+      "threat"
+    ],
+    "ts": 1798306257.845895
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+    "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
+    "tokens": [
+      "ahead",
+      "ban",
+      "bloomberg",
+      "jan",
+      "lng",
+      "ports",
+      "race",
+      "reach",
+      "reports",
+      "russian",
+      "tankers"
+    ],
+    "ts": 1798306266.5219607
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
+    "title": "Is Wall Street too bullish for 2027?",
+    "tokens": [
+      "2027",
+      "bullish",
+      "street",
+      "too",
+      "wall"
+    ],
+    "ts": 1798306276.1520014
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+    "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+    "tokens": [
+      "a390",
+      "alpine",
+      "driving",
+      "faulty",
+      "inverter",
+      "motor",
+      "owners",
+      "rear",
+      "renault",
+      "stop",
+      "warns"
+    ],
+    "ts": 1798306285.9788055
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
+    "title": "KPMG approves funding package for Australian business amid audit scandal",
+    "tokens": [
+      "approves",
+      "audit",
+      "australian",
+      "business",
+      "funding",
+      "kpmg",
+      "package",
+      "scandal"
+    ],
+    "ts": 1798306294.63962
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
+    "title": "Seven killed in strike on school in Yemen’s Taiz, medical sources say",
+    "tokens": [
+      "killed",
+      "medical",
+      "say",
+      "school",
+      "seven",
+      "sources",
+      "strike",
+      "taiz",
+      "yemen"
+    ],
+    "ts": 1798306303.7709663
+  },
+  {
+    "id": "oilprice-article-46425",
+    "title": "7 Commodities That Could Choke the Clean Energy Boom",
+    "tokens": [
+      "boom",
+      "choke",
+      "clean",
+      "commodities",
+      "could",
+      "energy"
+    ],
+    "ts": 1798306314.3519852
+  },
+  {
+    "id": "d73e21ff-86e3-46fa-91b9-7505c22c3125",
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "tokens": [
+      "bitcoin",
+      "finds",
+      "mostly",
+      "myth",
+      "rally",
+      "reputation",
+      "review",
+      "santa",
+      "year"
+    ],
+    "ts": 1798306326.2298572
+  },
+  {
+    "id": "575cf9c3-3337-433d-a370-48895f48625c",
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "tokens": [
+      "better",
+      "bitcoin",
+      "built",
+      "catch",
+      "criminals",
+      "far",
+      "look",
+      "models",
+      "paper",
+      "they"
+    ],
+    "ts": 1798306335.9056427
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "tokens": [
+      "cracks",
+      "crypto",
+      "mica",
+      "register",
+      "rollout",
+      "shows",
+      "years"
+    ],
+    "ts": 1798306345.0190809
   }
 ]

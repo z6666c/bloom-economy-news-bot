@@ -1,119 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
-    "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
-    "tokens": [
-      "44k",
-      "above",
-      "bitcoin",
-      "grip",
-      "hovers",
-      "losses",
-      "market",
-      "mounting",
-      "overhaul",
-      "security"
-    ],
-    "ts": 1796559947.9940865
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
-    "title": "Ukrainian drones strike Russian factory as cross-border attacks intensify",
-    "tokens": [
-      "attacks",
-      "border",
-      "cross",
-      "drones",
-      "factory",
-      "intensify",
-      "russian",
-      "strike",
-      "ukrainian"
-    ],
-    "ts": 1796559954.6577682
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/stephen-case-buys-56000-in-maui-land--pineapple-stock-93CH-5069579",
-    "title": "Stephen Case buys $56,000 in Maui Land & Pineapple stock",
-    "tokens": [
-      "000",
-      "buys",
-      "case",
-      "land",
-      "maui",
-      "pineapple",
-      "stephen",
-      "stock"
-    ],
-    "ts": 1796559961.3395333
-  },
-  {
-    "id": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
-    "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-    "tokens": [
-      "accounts",
-      "australia",
-      "ban",
-      "cut",
-      "following",
-      "media",
-      "meta",
-      "reuters",
-      "social",
-      "teen"
-    ],
-    "ts": 1796559969.464701
-  },
-  {
-    "id": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
-    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-    "tokens": [
-      "anthropic",
-      "cryptography",
-      "faces",
-      "immediate",
-      "openai",
-      "say",
-      "threat",
-      "weaknesses"
-    ],
-    "ts": 1796559976.2542088
-  },
-  {
-    "id": "WP-MKTW-0005383478",
-    "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-    "tokens": [
-      "breads",
-      "category",
-      "definition",
-      "first",
-      "foods",
-      "grain",
-      "most",
-      "proposed",
-      "puts",
-      "same",
-      "soda",
-      "ultraprocessed",
-      "whole"
-    ],
-    "ts": 1796590137.3695583
-  },
-  {
-    "id": "WP-MKTW-0005384343",
-    "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-    "tokens": [
-      "don",
-      "hours",
-      "market",
-      "sleep",
-      "stock",
-      "today",
-      "trading"
-    ],
-    "ts": 1796590144.268871
-  },
-  {
     "id": "WP-MKTW-0005384862",
     "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
     "tokens": [
@@ -23741,5 +23627,116 @@
       "validators"
     ],
     "ts": 1798243272.6032639
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132",
+    "title": "South Korea starts nuclear submarine design work",
+    "tokens": [
+      "design",
+      "korea",
+      "nuclear",
+      "south",
+      "starts",
+      "submarine",
+      "work"
+    ],
+    "ts": 1798263488.7303603
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/us-navy-warship-spotted-off-cuba-coast-amid-rising-tensions--report-5104131",
+    "title": "U.S. Navy warship spotted off Cuba coast amid rising tensions - report",
+    "tokens": [
+      "coast",
+      "cuba",
+      "navy",
+      "off",
+      "report",
+      "rising",
+      "spotted",
+      "tensions",
+      "warship"
+    ],
+    "ts": 1798263496.9893
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
+    "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+    "tokens": [
+      "begin",
+      "fuel",
+      "korea",
+      "nuclear",
+      "powered",
+      "seeks",
+      "south",
+      "submarine",
+      "work"
+    ],
+    "ts": 1798263505.5519104
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+    "title": "China to speed up AI data rules and build national data market",
+    "tokens": [
+      "build",
+      "china",
+      "data",
+      "market",
+      "national",
+      "rules",
+      "speed"
+    ],
+    "ts": 1798263514.657711
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+    "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+    "tokens": [
+      "boom",
+      "china",
+      "demand",
+      "diamond",
+      "fading",
+      "global",
+      "grown",
+      "industry",
+      "lab",
+      "squeeze"
+    ],
+    "ts": 1798263524.4078264
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+    "title": "Britain to ban unlicensed gambling sponsorships from August 2027",
+    "tokens": [
+      "2027",
+      "august",
+      "ban",
+      "britain",
+      "gambling",
+      "sponsorships",
+      "unlicensed"
+    ],
+    "ts": 1798263534.1899633
+  },
+  {
+    "id": "d8b1c4c3-3d6d-4744-8a28-02bd882f4926",
+    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+    "tokens": [
+      "biggest",
+      "bitcoin",
+      "business",
+      "company",
+      "give",
+      "japan",
+      "life",
+      "may",
+      "miner",
+      "onsen",
+      "power",
+      "second",
+      "sold"
+    ],
+    "ts": 1798263545.4541276
   }
 ]

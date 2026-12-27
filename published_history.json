@@ -1,122 +1,5 @@
 [
   {
-    "id": "066003ae-4ad9-47f9-b176-35854c89daa3",
-    "title": "Live news: bitcoin recovers from weekend rout as tech futures slip",
-    "tokens": [
-      "bitcoin",
-      "futures",
-      "live",
-      "news",
-      "recovers",
-      "rout",
-      "slip",
-      "tech",
-      "weekend"
-    ],
-    "ts": 1796644623.0606236
-  },
-  {
-    "id": "2dd139e8-e1e5-46e3-ae2b-83b06b0ac213",
-    "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
-    "tokens": [
-      "bitcoin",
-      "bounces",
-      "encryption",
-      "firms",
-      "hitting",
-      "low",
-      "play",
-      "threat",
-      "two",
-      "year"
-    ],
-    "ts": 1796644631.632092
-  },
-  {
-    "id": "99eea4df-5f93-4f8c-ab10-cd017585cfa5",
-    "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
-    "tokens": [
-      "2028",
-      "digital",
-      "gilt",
-      "mid",
-      "nears",
-      "regulators",
-      "rules",
-      "securities",
-      "set",
-      "target",
-      "tokenized"
-    ],
-    "ts": 1796644639.4899867
-  },
-  {
-    "id": "0bceb0ba-ad83-4c50-b1a1-9cf618828d33",
-    "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
-    "tokens": [
-      "ahead",
-      "bank",
-      "canada",
-      "crypto",
-      "data",
-      "decisions",
-      "fed",
-      "inflation",
-      "rate",
-      "week"
-    ],
-    "ts": 1796644646.924177
-  },
-  {
-    "id": "d849d701-3a04-4b50-a1ca-18b74fe6285a",
-    "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-    "tokens": [
-      "arrows",
-      "bitcoin",
-      "collapse",
-      "jumps",
-      "since",
-      "slide",
-      "steepest",
-      "three",
-      "weekly"
-    ],
-    "ts": 1796644655.1749785
-  },
-  {
-    "id": "041523d7-b42f-465d-9bd2-bb362899a5b3",
-    "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
-    "tokens": [
-      "asset",
-      "bank",
-      "crypto",
-      "fca",
-      "joins",
-      "largest",
-      "lender",
-      "lloyds",
-      "register",
-      "third"
-    ],
-    "ts": 1796644662.880783
-  },
-  {
-    "id": "7cb87aac-400f-4306-82e9-3cf9dbb77c8c",
-    "title": "XRP Ledger tests quantum-safe security without restarting its network",
-    "tokens": [
-      "ledger",
-      "network",
-      "quantum",
-      "restarting",
-      "safe",
-      "security",
-      "tests",
-      "without",
-      "xrp"
-    ],
-    "ts": 1796644670.41974
-  },
-  {
     "id": "6bbcc0af-c9db-45d4-9411-f6be57ec439a",
     "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
     "tokens": [
@@ -23667,5 +23550,109 @@
       "where"
     ],
     "ts": 1798397824.6935508
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/us-probed-susquehannas-copper-trades-closed-case-document-shows-5104215",
+    "title": "US probed Susquehanna’s copper trades, closed case, document shows",
+    "tokens": [
+      "case",
+      "closed",
+      "copper",
+      "document",
+      "probed",
+      "shows",
+      "susquehanna",
+      "trades"
+    ],
+    "ts": 1798411643.5943644
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+    "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+    "tokens": [
+      "encryption",
+      "fears",
+      "gemini",
+      "google",
+      "rattle",
+      "rolls",
+      "safeguards",
+      "street",
+      "wall"
+    ],
+    "ts": 1798411652.1599143
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+    "title": "Trump says he won’t sign China chip bill but will let it become law",
+    "tokens": [
+      "become",
+      "bill",
+      "china",
+      "chip",
+      "law",
+      "let",
+      "sign",
+      "trump",
+      "won"
+    ],
+    "ts": 1798411659.94596
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+    "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+    "tokens": [
+      "cryptography",
+      "curb",
+      "gemini",
+      "google",
+      "risks",
+      "rolls",
+      "safeguards"
+    ],
+    "ts": 1798411667.3584359
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
+    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+    "tokens": [
+      "close",
+      "index",
+      "lower",
+      "moex",
+      "russia",
+      "stocks",
+      "trade",
+      "unchanged"
+    ],
+    "ts": 1798411671.3703167
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+    "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+    "tokens": [
+      "companies",
+      "experiments",
+      "francisco",
+      "move",
+      "names",
+      "powering",
+      "production",
+      "san",
+      "tribune"
+    ],
+    "ts": 1798411675.4781048
+  },
+  {
+    "id": "a7741aab-032a-4ee5-a181-f7eb61605743",
+    "title": "How to talk to journalists: State of Crypto",
+    "tokens": [
+      "crypto",
+      "how",
+      "journalists",
+      "state",
+      "talk"
+    ],
+    "ts": 1798411685.062908
   }
 ]

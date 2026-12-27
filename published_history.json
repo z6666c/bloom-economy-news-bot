@@ -1,218 +1,5 @@
 [
   {
-    "id": "oilprice-article-46259",
-    "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
-    "tokens": [
-      "asia",
-      "buy",
-      "coal",
-      "europe",
-      "expensive",
-      "forced",
-      "lng",
-      "turns"
-    ],
-    "ts": 1796609880.0546808
-  },
-  {
-    "id": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
-    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-    "tokens": [
-      "cryptography",
-      "mulls",
-      "nsa",
-      "powered",
-      "research",
-      "restrictions",
-      "reuters"
-    ],
-    "ts": 1796609888.442393
-  },
-  {
-    "id": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
-    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-    "tokens": [
-      "behind",
-      "can",
-      "cash",
-      "cryptography",
-      "longer",
-      "tornado",
-      "trusted"
-    ],
-    "ts": 1796609896.606158
-  },
-  {
-    "id": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
-    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-    "tokens": [
-      "back",
-      "backdoor",
-      "crypto",
-      "did",
-      "digest",
-      "fights",
-      "find",
-      "hodler",
-      "nsa",
-      "secret"
-    ],
-    "ts": 1796609904.4517744
-  },
-  {
-    "id": "WP-MKTW-0005386182",
-    "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
-    "tokens": [
-      "big",
-      "goldman",
-      "instead",
-      "look",
-      "next",
-      "sachs",
-      "sectors",
-      "stocks",
-      "tech",
-      "these",
-      "winners",
-      "won"
-    ],
-    "ts": 1796644488.4764948
-  },
-  {
-    "id": "WP-MKTW-0005386008",
-    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. Were we cheated?",
-    "tokens": [
-      "cheated",
-      "cut",
-      "family",
-      "ghosted",
-      "grandmother",
-      "his",
-      "husband"
-    ],
-    "ts": 1796644496.1465344
-  },
-  {
-    "id": "WP-MKTW-0005386056",
-    "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-    "tokens": [
-      "advantage",
-      "bernstein",
-      "chip",
-      "could",
-      "fall",
-      "flip",
-      "memory",
-      "micron",
-      "set",
-      "stock",
-      "warns"
-    ],
-    "ts": 1796644504.1002107
-  },
-  {
-    "id": "WP-MKTW-0005383912",
-    "title": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million — in just 7 weeks",
-    "tokens": [
-      "berry",
-      "halle",
-      "her",
-      "hills",
-      "hollywood",
-      "just",
-      "longtime",
-      "mansion",
-      "million",
-      "sells",
-      "weeks"
-    ],
-    "ts": 1796644512.5456088
-  },
-  {
-    "id": "WP-MKTW-0005384091",
-    "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
-    "tokens": [
-      "calabasas",
-      "condo",
-      "foreclosure",
-      "kanye",
-      "lawsuit",
-      "lists",
-      "million",
-      "posh",
-      "west"
-    ],
-    "ts": 1796644520.2719676
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/comfort-systems-usa-stock-price-target-cut-to-1700-by-ubs-on-nearterm-uncertainty-93CH-5070502",
-    "title": "Comfort Systems USA stock price target cut to $1,700 by UBS on near-term uncertainty",
-    "tokens": [
-      "700",
-      "comfort",
-      "cut",
-      "near",
-      "price",
-      "stock",
-      "systems",
-      "target",
-      "term",
-      "ubs",
-      "uncertainty",
-      "usa"
-    ],
-    "ts": 1796644527.5639489
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/tower-semiconductor-stock-target-reiterated-at-235-by-mizuho-on-sipho-ramp-progress-93CH-5070499",
-    "title": "Tower Semiconductor stock target reiterated at $235 by Mizuho on SiPho ramp progress",
-    "tokens": [
-      "235",
-      "mizuho",
-      "progress",
-      "ramp",
-      "reiterated",
-      "semiconductor",
-      "sipho",
-      "stock",
-      "target",
-      "tower"
-    ],
-    "ts": 1796644534.90058
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/citi-upgrades-befesa-on-us-tax-credits-faster-debt-reduction-5070496",
-    "title": "Citi upgrades Befesa on U.S. tax credits, faster debt reduction",
-    "tokens": [
-      "befesa",
-      "citi",
-      "credits",
-      "debt",
-      "faster",
-      "reduction",
-      "tax",
-      "upgrades"
-    ],
-    "ts": 1796644542.7880425
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-cut-to-207-by-cantor-fitzgerald-on-valuation-reset-93CH-5070494",
-    "title": "Oracle stock price target cut to $207 by Cantor Fitzgerald on valuation reset",
-    "tokens": [
-      "207",
-      "cantor",
-      "cut",
-      "fitzgerald",
-      "oracle",
-      "price",
-      "reset",
-      "stock",
-      "target",
-      "valuation"
-    ],
-    "ts": 1796644550.3627443
-  },
-  {
     "id": "https://www.investing.com/news/analyst-ratings/navan-stock-price-target-raised-to-35-by-needham-ahead-of-earnings-93CH-5070495",
     "title": "Navan stock price target raised to $35 by Needham ahead of earnings",
     "tokens": [
@@ -23678,5 +23465,212 @@
       "two"
     ],
     "ts": 1798354400.799827
+  },
+  {
+    "id": "WP-MKTW-0005398890",
+    "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+    "tokens": [
+      "4th",
+      "big",
+      "end",
+      "row",
+      "santa",
+      "skip",
+      "street",
+      "town",
+      "wall",
+      "worry",
+      "year"
+    ],
+    "ts": 1798380907.9633665
+  },
+  {
+    "id": "WP-MKTW-0005398915",
+    "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+    "tokens": [
+      "about",
+      "another",
+      "broad",
+      "crash",
+      "don",
+      "hot",
+      "market",
+      "much",
+      "sectors",
+      "stock",
+      "story",
+      "these",
+      "too",
+      "two",
+      "worry"
+    ],
+    "ts": 1798380915.4780219
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+    "title": "Israel’s central bank governor Amir Yaron announces his resignation",
+    "tokens": [
+      "amir",
+      "announces",
+      "bank",
+      "central",
+      "governor",
+      "his",
+      "israel",
+      "resignation",
+      "yaron"
+    ],
+    "ts": 1798380923.3507771
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
+    "title": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
+    "tokens": [
+      "2026",
+      "actually",
+      "goldman",
+      "happened",
+      "predicted",
+      "questions",
+      "they",
+      "what"
+    ],
+    "ts": 1798380930.961592
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "tokens": [
+      "commander",
+      "eastern",
+      "hezbollah",
+      "israel",
+      "killing",
+      "launches",
+      "lebanon",
+      "military",
+      "strikes",
+      "wave"
+    ],
+    "ts": 1798380938.1776154
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
+    "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
+    "tokens": [
+      "all",
+      "arabia",
+      "close",
+      "lower",
+      "saudi",
+      "share",
+      "stocks",
+      "tadawul",
+      "trade"
+    ],
+    "ts": 1798380945.387111
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+    "title": "Iran prioritises military spending as war squeezes finances",
+    "tokens": [
+      "finances",
+      "iran",
+      "military",
+      "prioritises",
+      "spending",
+      "squeezes",
+      "war"
+    ],
+    "ts": 1798380952.9657803
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
+    "title": "China completes US trade barrier probes, holds back findings",
+    "tokens": [
+      "back",
+      "barrier",
+      "china",
+      "completes",
+      "findings",
+      "holds",
+      "probes",
+      "trade"
+    ],
+    "ts": 1798380960.7779443
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-call-on-epc-delivered-a-61-return-in-7-months-93CH-5104190",
+    "title": "InvestingPro’s Fair Value call on EPC delivered a 61% return in 7 months",
+    "tokens": [
+      "call",
+      "delivered",
+      "epc",
+      "fair",
+      "investingpro",
+      "months",
+      "return",
+      "value"
+    ],
+    "ts": 1798380967.5035453
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/investingpro-called-kards-47-fall-while-wall-street-said-buy-93CH-5104189",
+    "title": "InvestingPro called KARD’s 47% fall while Wall Street said buy",
+    "tokens": [
+      "buy",
+      "called",
+      "fall",
+      "investingpro",
+      "kard",
+      "street",
+      "wall",
+      "while"
+    ],
+    "ts": 1798380974.7739344
+  },
+  {
+    "id": "https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
+    "title": "Bohemiax AI Announces Framework for AI-Assisted Trading and Financial Market Analysis",
+    "tokens": [
+      "analysis",
+      "announces",
+      "assisted",
+      "bohemiax",
+      "financial",
+      "framework",
+      "market",
+      "trading"
+    ],
+    "ts": 1798380981.926962
+  },
+  {
+    "id": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+    "title": "The West is building walls. Build your plan B first",
+    "tokens": [
+      "build",
+      "building",
+      "first",
+      "plan",
+      "walls",
+      "west",
+      "your"
+    ],
+    "ts": 1798380990.4650908
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
+    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+    "tokens": [
+      "2026",
+      "adoption",
+      "bitcoin",
+      "came",
+      "government",
+      "hefty",
+      "price",
+      "tag"
+    ],
+    "ts": 1798380997.331554
   }
 ]

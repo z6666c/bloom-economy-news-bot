@@ -1,93 +1,5 @@
 [
   {
-    "id": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
-    "title": "Payward wins conditional OCC approval for US national trust bank",
-    "tokens": [
-      "approval",
-      "bank",
-      "conditional",
-      "national",
-      "occ",
-      "payward",
-      "trust",
-      "wins"
-    ],
-    "ts": 1796590306.4676852
-  },
-  {
-    "id": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
-    "title": "France’s DeFi liability proposal could leave platforms paying",
-    "tokens": [
-      "could",
-      "defi",
-      "france",
-      "leave",
-      "liability",
-      "paying",
-      "platforms",
-      "proposal"
-    ],
-    "ts": 1796590313.609405
-  },
-  {
-    "id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "tokens": [
-      "2026",
-      "committee",
-      "federal",
-      "market",
-      "minutes",
-      "october",
-      "open"
-    ],
-    "ts": 1796590320.7548647
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/proposed-us-curbs-force-rethink-of-chinabiotech-deals-5069848",
-    "title": "Proposed US curbs force rethink of China biotech deals",
-    "tokens": [
-      "biotech",
-      "china",
-      "curbs",
-      "deals",
-      "force",
-      "proposed",
-      "rethink"
-    ],
-    "ts": 1796609796.3259702
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/fbi-investigating-alice-huang-for-foreign-agent-violations-cbs-news-reports-5069847",
-    "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports",
-    "tokens": [
-      "agent",
-      "alice",
-      "cbs",
-      "fbi",
-      "foreign",
-      "huang",
-      "investigating",
-      "news",
-      "reports",
-      "violations"
-    ],
-    "ts": 1796609805.4520078
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plunging-today-93CH-5069845",
-    "title": "Why is Ingenia Communities stock plunging today?",
-    "tokens": [
-      "communities",
-      "ingenia",
-      "plunging",
-      "stock",
-      "today",
-      "why"
-    ],
-    "ts": 1796609813.3408768
-  },
-  {
     "id": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843",
     "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
     "tokens": [
@@ -23675,5 +23587,95 @@
       "year"
     ],
     "ts": 1798319046.1859453
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+    "title": "SK Hynix begins mass production of next-generation HBM4E chips",
+    "tokens": [
+      "begins",
+      "chips",
+      "generation",
+      "hbm4e",
+      "hynix",
+      "mass",
+      "next",
+      "production"
+    ],
+    "ts": 1798332481.9534547
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+    "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+    "tokens": [
+      "chip",
+      "hbm4e",
+      "hynix",
+      "intensifies",
+      "production",
+      "rivalry",
+      "samsung",
+      "starts"
+    ],
+    "ts": 1798332492.82807
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+    "title": "Coinbase says hackers exploited bug to steal corporate cash",
+    "tokens": [
+      "bug",
+      "cash",
+      "coinbase",
+      "corporate",
+      "exploited",
+      "hackers",
+      "steal"
+    ],
+    "ts": 1798332502.999596
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+    "title": "Coinbase hit by Christmas Day hack via deposit bug",
+    "tokens": [
+      "bug",
+      "christmas",
+      "coinbase",
+      "day",
+      "deposit",
+      "hack",
+      "hit",
+      "via"
+    ],
+    "ts": 1798332512.1509302
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+    "tokens": [
+      "close",
+      "index",
+      "lower",
+      "moex",
+      "russia",
+      "stocks",
+      "trade",
+      "unchanged"
+    ],
+    "ts": 1798332516.1651115
+  },
+  {
+    "id": "oilprice-article-46427",
+    "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+    "tokens": [
+      "bpd",
+      "inside",
+      "iraq",
+      "megafield",
+      "million",
+      "oil",
+      "play",
+      "reset",
+      "unlocking"
+    ],
+    "ts": 1798332524.3317566
   }
 ]

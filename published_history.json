@@ -1,113 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843",
-    "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
-    "tokens": [
-      "almost",
-      "bitcoin",
-      "encryption",
-      "hovers",
-      "hurt",
-      "lowest",
-      "threat",
-      "years"
-    ],
-    "ts": 1796609822.4213393
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ames-national-subsidiary-bank-president-buys-6630-in-company-stock-93CH-5069842",
-    "title": "Ames National subsidiary bank president buys $6,630 in company stock",
-    "tokens": [
-      "630",
-      "ames",
-      "bank",
-      "buys",
-      "company",
-      "national",
-      "president",
-      "stock",
-      "subsidiary"
-    ],
-    "ts": 1796609831.4598532
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/64-and-a-fresh-high-the-aipicked-stock-that-ignored-fridays-jobs-shock-5069838",
-    "title": "+64% and a fresh high: the AI-picked stock that ignored Friday’s jobs shock",
-    "tokens": [
-      "fresh",
-      "friday",
-      "high",
-      "ignored",
-      "jobs",
-      "picked",
-      "shock",
-      "stock"
-    ],
-    "ts": 1796609838.9204688
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/australias-ingenia-says-warburg-pincus-drops-takeover-bid-shares-slide-5069837",
-    "title": "Australia’s Ingenia says Warburg Pincus drops takeover bid, shares slide",
-    "tokens": [
-      "australia",
-      "bid",
-      "drops",
-      "ingenia",
-      "pincus",
-      "shares",
-      "slide",
-      "takeover",
-      "warburg"
-    ],
-    "ts": 1796609847.1420841
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/honda-shares-rise-29-after-report-shikama-to-become-president-5069836",
-    "title": "Honda shares rise 2.9% after report Shikama to become president",
-    "tokens": [
-      "become",
-      "honda",
-      "president",
-      "report",
-      "rise",
-      "shares",
-      "shikama"
-    ],
-    "ts": 1796609855.524433
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/jpmorgan-backs-five-european-business-services-stocks-for-2027-5069835",
-    "title": "JPMorgan backs five European business services stocks for 2027",
-    "tokens": [
-      "2027",
-      "backs",
-      "business",
-      "european",
-      "five",
-      "jpmorgan",
-      "services",
-      "stocks"
-    ],
-    "ts": 1796609863.2293506
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
-    "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
-    "tokens": [
-      "attack",
-      "bomb",
-      "car",
-      "gold",
-      "huge",
-      "mine",
-      "minister",
-      "pakistan",
-      "regional",
-      "used"
-    ],
-    "ts": 1796609870.7617252
-  },
-  {
     "id": "oilprice-article-46259",
     "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
     "tokens": [
@@ -23677,5 +23569,114 @@
       "unlocking"
     ],
     "ts": 1798332524.3317566
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+    "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+    "tokens": [
+      "caixin",
+      "chinese",
+      "firms",
+      "hack",
+      "hits",
+      "payment",
+      "powered",
+      "reports"
+    ],
+    "ts": 1798354354.6011388
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+    "title": "Israel kills Hezbollah military commander near Beirut",
+    "tokens": [
+      "beirut",
+      "commander",
+      "hezbollah",
+      "israel",
+      "kills",
+      "military",
+      "near"
+    ],
+    "ts": 1798354363.2816
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+    "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
+    "tokens": [
+      "accounts",
+      "assisted",
+      "caixin",
+      "china",
+      "cyberattacks",
+      "hit",
+      "payment",
+      "reports"
+    ],
+    "ts": 1798354371.6683087
+  },
+  {
+    "id": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+    "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+    "tokens": [
+      "000",
+      "bitcoin",
+      "concerns",
+      "holds",
+      "liquidity",
+      "near",
+      "outlook",
+      "rate",
+      "weigh"
+    ],
+    "ts": 1798354379.9500256
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+    "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
+    "tokens": [
+      "accounts",
+      "child",
+      "claimed",
+      "give",
+      "musk",
+      "newly",
+      "shares",
+      "spacex",
+      "two"
+    ],
+    "ts": 1798354388.0703592
+  },
+  {
+    "id": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+    "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+    "tokens": [
+      "china",
+      "demand",
+      "growth",
+      "industrial",
+      "low",
+      "month",
+      "november",
+      "profit",
+      "slows",
+      "stays",
+      "weak"
+    ],
+    "ts": 1798354396.7879736
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+    "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+    "tokens": [
+      "accounts",
+      "child",
+      "claimed",
+      "musk",
+      "shares",
+      "spacex",
+      "transfer",
+      "two"
+    ],
+    "ts": 1798354400.799827
   }
 ]

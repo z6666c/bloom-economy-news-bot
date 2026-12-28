@@ -1,112 +1,5 @@
 [
   {
-    "id": "6bbcc0af-c9db-45d4-9411-f6be57ec439a",
-    "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
-    "tokens": [
-      "anthropic",
-      "encryption",
-      "froze",
-      "google",
-      "nsa",
-      "openai",
-      "reportedly",
-      "request",
-      "research"
-    ],
-    "ts": 1796644678.0495903
-  },
-  {
-    "id": "0529d265-bcf3-4957-9e54-b2f3662df153",
-    "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-    "tokens": [
-      "248",
-      "600",
-      "billion",
-      "binance",
-      "bitcoin",
-      "moves",
-      "wallets",
-      "warnings",
-      "worth"
-    ],
-    "ts": 1796644686.236073
-  },
-  {
-    "id": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy",
-    "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-    "tokens": [
-      "714m",
-      "bitcoin",
-      "early",
-      "exposed",
-      "falls",
-      "miner",
-      "moves",
-      "quantum",
-      "supply"
-    ],
-    "ts": 1796644694.38769
-  },
-  {
-    "id": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week",
-    "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-    "tokens": [
-      "bitcoin",
-      "btc",
-      "know",
-      "low",
-      "price",
-      "rebounds",
-      "things",
-      "three",
-      "week"
-    ],
-    "ts": 1796644701.91827
-  },
-  {
-    "id": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
-    "title": "UK targets near-final tokenized securities framework by mid-2028",
-    "tokens": [
-      "2028",
-      "final",
-      "framework",
-      "mid",
-      "near",
-      "securities",
-      "targets",
-      "tokenized"
-    ],
-    "ts": 1796644709.386779
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
-    "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-    "tokens": [
-      "assets",
-      "bitcoin",
-      "etf",
-      "plunge",
-      "quantum",
-      "scare",
-      "week"
-    ],
-    "ts": 1796644716.8686912
-  },
-  {
-    "id": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
-    "title": "BN254 explained: What Ethereum’s warning means for crypto",
-    "tokens": [
-      "bn254",
-      "crypto",
-      "ethereum",
-      "explained",
-      "means",
-      "warning",
-      "what"
-    ],
-    "ts": 1796644724.53521
-  },
-  {
     "id": "WP-MKTW-0005387272",
     "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
     "tokens": [
@@ -23654,5 +23547,113 @@
       "talk"
     ],
     "ts": 1798411685.062908
+  },
+  {
+    "id": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+    "title": "Yen briefly hits 5-month low after BOJ policy signals",
+    "tokens": [
+      "boj",
+      "briefly",
+      "hits",
+      "low",
+      "month",
+      "policy",
+      "signals",
+      "yen"
+    ],
+    "ts": 1798425651.9101954
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
+    "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+    "tokens": [
+      "bank",
+      "debated",
+      "december",
+      "impact",
+      "inflationary",
+      "japan",
+      "shows",
+      "summary",
+      "weak",
+      "yen"
+    ],
+    "ts": 1798425659.608928
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
+    "title": "Euro set for worst year since 2015; yen on intervention watch",
+    "tokens": [
+      "2015",
+      "euro",
+      "intervention",
+      "set",
+      "since",
+      "watch",
+      "worst",
+      "year",
+      "yen"
+    ],
+    "ts": 1798425667.592483
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
+    "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+    "tokens": [
+      "bets",
+      "dollar",
+      "fed",
+      "firm",
+      "gold",
+      "hike",
+      "prices",
+      "rate",
+      "slip",
+      "weigh"
+    ],
+    "ts": 1798425675.491096
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
+    "title": "Japanese education minister resigns over fundraising scandal",
+    "tokens": [
+      "education",
+      "fundraising",
+      "japanese",
+      "minister",
+      "resigns",
+      "scandal"
+    ],
+    "ts": 1798425682.7643027
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5104228",
+    "title": "Investors eye Fed minutes to close out volatile US stocks year",
+    "tokens": [
+      "close",
+      "eye",
+      "fed",
+      "investors",
+      "minutes",
+      "stocks",
+      "volatile",
+      "year"
+    ],
+    "ts": 1798425690.8073623
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "tokens": [
+      "bitcoin",
+      "christmas",
+      "coinbase",
+      "digest",
+      "exploit",
+      "hodler",
+      "rally",
+      "santa"
+    ],
+    "ts": 1798425700.318168
   }
 ]

@@ -1,599 +1,5 @@
 [
   {
-    "id": "WP-MKTW-0005389280",
-    "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-    "tokens": [
-      "500",
-      "actually",
-      "fine",
-      "looks",
-      "nvidia",
-      "quarter",
-      "stocks",
-      "strip",
-      "struggling",
-      "tech"
-    ],
-    "ts": 1796772828.4435532
-  },
-  {
-    "id": "WP-MKTW-0005389302",
-    "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-    "tokens": [
-      "ahead",
-      "anxious",
-      "charts",
-      "decision",
-      "federal",
-      "interest",
-      "investors",
-      "rate",
-      "reserve",
-      "show",
-      "these",
-      "why"
-    ],
-    "ts": 1796772837.4512866
-  },
-  {
-    "id": "WP-MKTW-0005389287",
-    "title": "Lululemon has gotten off to a tough start this holiday season",
-    "tokens": [
-      "gotten",
-      "holiday",
-      "lululemon",
-      "off",
-      "season",
-      "start",
-      "tough"
-    ],
-    "ts": 1796772844.565032
-  },
-  {
-    "id": "WP-MKTW-0005388849",
-    "title": "Has inflation peaked? This bond giant says yes.",
-    "tokens": [
-      "bond",
-      "giant",
-      "inflation",
-      "peaked"
-    ],
-    "ts": 1796772852.2122793
-  },
-  {
-    "id": "WP-MKTW-0005389185",
-    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "tokens": [
-      "000",
-      "300",
-      "850",
-      "house",
-      "inherited",
-      "ira",
-      "mortgage",
-      "off",
-      "owe",
-      "pay",
-      "should"
-    ],
-    "ts": 1796772860.1739857
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/park-dental-partners-cfo-sells-18469-in-common-stock-93CH-5075021",
-    "title": "Park Dental Partners CFO sells $18,469 in common stock",
-    "tokens": [
-      "469",
-      "cfo",
-      "common",
-      "dental",
-      "park",
-      "partners",
-      "sells",
-      "stock"
-    ],
-    "ts": 1796772867.1382723
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/workday-president-robert-enslin-sells-29m-in-company-stock-93CH-5075020",
-    "title": "Workday president Robert Enslin sells $2.9M in company stock",
-    "tokens": [
-      "company",
-      "enslin",
-      "president",
-      "robert",
-      "sells",
-      "stock",
-      "workday"
-    ],
-    "ts": 1796772874.2105992
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/zeff-capital-sells-139132-of-butler-national-stock-93CH-5075019",
-    "title": "Zeff Capital sells $139,132 of Butler National stock",
-    "tokens": [
-      "132",
-      "139",
-      "butler",
-      "capital",
-      "national",
-      "sells",
-      "stock",
-      "zeff"
-    ],
-    "ts": 1796772881.8006775
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-navan-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5075009",
-    "title": "Earnings call transcript: Navan tops Q3 2026 estimates, shares jump after hours",
-    "tokens": [
-      "2026",
-      "call",
-      "earnings",
-      "estimates",
-      "hours",
-      "jump",
-      "navan",
-      "shares",
-      "tops",
-      "transcript"
-    ],
-    "ts": 1796772889.6287289
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-synopsys-tops-q4-2026-forecasts-shares-jump-after-hours-93CH-5075008",
-    "title": "Earnings call transcript: Synopsys tops Q4 2026 forecasts, shares jump after hours",
-    "tokens": [
-      "2026",
-      "call",
-      "earnings",
-      "forecasts",
-      "hours",
-      "jump",
-      "shares",
-      "synopsys",
-      "tops",
-      "transcript"
-    ],
-    "ts": 1796772893.6419551
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/earnings-call-transcript-veru-narrows-loss-in-q4-2026-as-obesity-trial-advances-93CH-5075006",
-    "title": "Earnings call transcript: Veru narrows loss in Q4 2026 as obesity trial advances",
-    "tokens": [
-      "2026",
-      "advances",
-      "call",
-      "earnings",
-      "loss",
-      "narrows",
-      "obesity",
-      "transcript",
-      "trial",
-      "veru"
-    ],
-    "ts": 1796772897.726434
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ryan-specialty-general-counsel-sells-448-million-in-stock-93CH-5075000",
-    "title": "Ryan Specialty general counsel sells $4.48 million in stock",
-    "tokens": [
-      "counsel",
-      "general",
-      "million",
-      "ryan",
-      "sells",
-      "specialty",
-      "stock"
-    ],
-    "ts": 1796772905.426978
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/nordicus-outlines-2030-strategy-to-expand-nordic-biotech-pipeline-93CH-5074999",
-    "title": "Nordicus outlines 2030 strategy to expand Nordic biotech pipeline",
-    "tokens": [
-      "2030",
-      "biotech",
-      "expand",
-      "nordic",
-      "nordicus",
-      "outlines",
-      "pipeline",
-      "strategy"
-    ],
-    "ts": 1796772913.8173
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/dexcom-launches-g7-15-day-in-japan-expands-to-philippines-93CH-5074998",
-    "title": "Dexcom launches G7 15 Day in Japan, expands to Philippines",
-    "tokens": [
-      "day",
-      "dexcom",
-      "expands",
-      "japan",
-      "launches",
-      "philippines"
-    ],
-    "ts": 1796772922.1314924
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/workday-president-gerrit-s-kazmaier-sells-598800-in-stock-93CH-5074996",
-    "title": "Workday president Gerrit S. Kazmaier sells $598,800 in stock",
-    "tokens": [
-      "598",
-      "800",
-      "gerrit",
-      "kazmaier",
-      "president",
-      "sells",
-      "stock",
-      "workday"
-    ],
-    "ts": 1796772930.3627121
-  },
-  {
-    "id": "oilprice-article-46288",
-    "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
-    "tokens": [
-      "europe",
-      "exposed",
-      "gas",
-      "leaves",
-      "lng",
-      "prices",
-      "retreat",
-      "storage"
-    ],
-    "ts": 1796772939.5455751
-  },
-  {
-    "id": "oilprice-article-46282",
-    "title": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter",
-    "tokens": [
-      "energy",
-      "record",
-      "stocks",
-      "warms",
-      "watch",
-      "winter"
-    ],
-    "ts": 1796772948.5601478
-  },
-  {
-    "id": "oilprice-article-46281",
-    "title": "Electrified Homes Could Cut Energy Bills by up to 76%, Study Finds",
-    "tokens": [
-      "bills",
-      "could",
-      "cut",
-      "electrified",
-      "energy",
-      "finds",
-      "homes",
-      "study"
-    ],
-    "ts": 1796772956.3651924
-  },
-  {
-    "id": "oilprice-article-46285",
-    "title": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity",
-    "tokens": [
-      "about",
-      "arabia",
-      "deal",
-      "electricity",
-      "just",
-      "more",
-      "saudi",
-      "siemens"
-    ],
-    "ts": 1796772964.5166907
-  },
-  {
-    "id": "oilprice-article-46279",
-    "title": "Central Asia’s Trade and Energy Dreams Collide With Afghan Instability",
-    "tokens": [
-      "afghan",
-      "asia",
-      "central",
-      "collide",
-      "dreams",
-      "energy",
-      "instability",
-      "trade"
-    ],
-    "ts": 1796772972.4585085
-  },
-  {
-    "id": "oilprice-news-46288",
-    "title": "India Eases Chinese Tanker Ban as Shipping Costs Soar",
-    "tokens": [
-      "ban",
-      "chinese",
-      "costs",
-      "eases",
-      "india",
-      "shipping",
-      "soar",
-      "tanker"
-    ],
-    "ts": 1796772980.5446975
-  },
-  {
-    "id": "oilprice-article-46283",
-    "title": "Equinor Expects to Pay Norway Over $60,000 a Minute in Taxes in 2026",
-    "tokens": [
-      "000",
-      "2026",
-      "equinor",
-      "expects",
-      "minute",
-      "norway",
-      "pay",
-      "taxes"
-    ],
-    "ts": 1796772989.3147354
-  },
-  {
-    "id": "oilprice-news-46285",
-    "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
-    "tokens": [
-      "network",
-      "oil",
-      "russian",
-      "sanctions",
-      "smuggling",
-      "ties"
-    ],
-    "ts": 1796772997.4996836
-  },
-  {
-    "id": "oilprice-article-46278",
-    "title": "The Iran War Is Reshaping China’s Eurasian Trade Routes",
-    "tokens": [
-      "china",
-      "eurasian",
-      "iran",
-      "reshaping",
-      "routes",
-      "trade",
-      "war"
-    ],
-    "ts": 1796773006.3503783
-  },
-  {
-    "id": "oilprice-article-46284",
-    "title": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
-    "tokens": [
-      "2027",
-      "below",
-      "breaks",
-      "brent",
-      "darkens",
-      "demand",
-      "outlook"
-    ],
-    "ts": 1796773014.4981701
-  },
-  {
-    "id": "https://www.eia.gov/pressroom/releases/press595.php",
-    "title": "EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade",
-    "tokens": [
-      "amidst",
-      "dynamics",
-      "eia",
-      "global",
-      "increasing",
-      "oil",
-      "sees",
-      "shifting",
-      "stocks",
-      "trade"
-    ],
-    "ts": 1796773022.9996047
-  },
-  {
-    "id": "97e17c9c-871b-4a12-9352-9b4446e643c6",
-    "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
-    "tokens": [
-      "below",
-      "bitcoin",
-      "entire",
-      "exits",
-      "gamestop",
-      "nearly",
-      "position",
-      "price",
-      "purchase"
-    ],
-    "ts": 1796773030.720085
-  },
-  {
-    "id": "62959fdd-576f-41de-b445-50bfbdb6bfd8",
-    "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
-    "tokens": [
-      "2027",
-      "crypto",
-      "ending",
-      "era",
-      "lending",
-      "managers",
-      "risk",
-      "street",
-      "style",
-      "take",
-      "wall",
-      "west",
-      "wild"
-    ],
-    "ts": 1796773038.6166432
-  },
-  {
-    "id": "d8469ef9-950b-4e9d-9e25-9331a686ecc9",
-    "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-    "tokens": [
-      "401",
-      "allowing",
-      "crypto",
-      "even",
-      "finalizes",
-      "market",
-      "plans",
-      "retirement",
-      "rule",
-      "slides"
-    ],
-    "ts": 1796773046.2826018
-  },
-  {
-    "id": "4a90a77e-028f-4c1b-91d7-e6cce3425a53",
-    "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-    "tokens": [
-      "ahead",
-      "computers",
-      "could",
-      "crack",
-      "encryption",
-      "laws",
-      "microsoft",
-      "quantum",
-      "seeks",
-      "warns"
-    ],
-    "ts": 1796773054.799211
-  },
-  {
-    "id": "09a296fc-c61d-462b-95ef-1bf106fd55d9",
-    "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-    "tokens": [
-      "assets",
-      "broker",
-      "crypto",
-      "dealers",
-      "framework",
-      "handling",
-      "non",
-      "pushes",
-      "sec",
-      "security",
-      "tokenized"
-    ],
-    "ts": 1796773062.4945588
-  },
-  {
-    "id": "9e88c5c6-0c2b-4ffe-8918-e7723839171b",
-    "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-    "tokens": [
-      "2027",
-      "beyond",
-      "biggest",
-      "bitcoin",
-      "crypto",
-      "firms",
-      "how",
-      "plans",
-      "shaping",
-      "street",
-      "their",
-      "wall"
-    ],
-    "ts": 1796773070.4751089
-  },
-  {
-    "id": "c24feff7-576d-4e1e-a5de-7465358c8490",
-    "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-    "tokens": [
-      "2027",
-      "congress",
-      "crypto",
-      "honeymoon",
-      "next",
-      "scrutiny"
-    ],
-    "ts": 1796773078.8519888
-  },
-  {
-    "id": "a17ef707-798a-40a5-8923-12e3b2e539b6",
-    "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-    "tokens": [
-      "bring",
-      "deeper",
-      "defi",
-      "ethena",
-      "gold",
-      "investment",
-      "plans",
-      "stablecoins",
-      "tether",
-      "tokenized"
-    ],
-    "ts": 1796773086.5030038
-  },
-  {
-    "id": "9794443e-e3cd-4b58-b35b-cfd96d3d4f7e",
-    "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-    "tokens": [
-      "ban",
-      "crypto",
-      "exchange",
-      "kucoin",
-      "latest",
-      "makers",
-      "policy",
-      "propose",
-      "russia",
-      "sanctions"
-    ],
-    "ts": 1796773093.789836
-  },
-  {
-    "id": "7da65062-1418-4941-be45-d1f5bb580009",
-    "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-    "tokens": [
-      "bitcoin",
-      "broken",
-      "btc",
-      "developers",
-      "inside",
-      "plan",
-      "protect",
-      "signatures"
-    ],
-    "ts": 1796773101.0797684
-  },
-  {
-    "id": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
-    "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-    "tokens": [
-      "before",
-      "crypto",
-      "deals",
-      "end",
-      "exchange",
-      "eyes",
-      "funding",
-      "nexo",
-      "tightens",
-      "two",
-      "year"
-    ],
-    "ts": 1796773108.906149
-  },
-  {
-    "id": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
-    "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-    "tokens": [
-      "defi",
-      "ethena",
-      "labs",
-      "plans",
-      "reach",
-      "stake",
-      "tether",
-      "widen"
-    ],
-    "ts": 1796773116.9997232
-  },
-  {
     "id": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
     "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
     "tokens": [
@@ -23565,5 +22971,589 @@
       "prepping"
     ],
     "ts": 1798544902.7911482
+  },
+  {
+    "id": "WP-MKTW-0005400561",
+    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+    "tokens": [
+      "2026",
+      "could",
+      "don",
+      "economy",
+      "end",
+      "fooled",
+      "gdp",
+      "growth",
+      "net",
+      "show",
+      "zero"
+    ],
+    "ts": 1798571515.75295
+  },
+  {
+    "id": "WP-MKTW-0005400638",
+    "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+    "tokens": [
+      "2027",
+      "about",
+      "again",
+      "claus",
+      "investors",
+      "panic",
+      "rally",
+      "santa",
+      "shouldn",
+      "there",
+      "what",
+      "why",
+      "year"
+    ],
+    "ts": 1798571526.576555
+  },
+  {
+    "id": "WP-MKTW-0005400596",
+    "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+    "tokens": [
+      "here",
+      "how",
+      "less",
+      "make",
+      "ready",
+      "retire",
+      "shift",
+      "want",
+      "work"
+    ],
+    "ts": 1798571537.37502
+  },
+  {
+    "id": "WP-MKTW-0005400595",
+    "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+    "tokens": [
+      "aptiv",
+      "bad",
+      "can",
+      "get",
+      "investors",
+      "more",
+      "news",
+      "off",
+      "still",
+      "stock",
+      "street",
+      "take",
+      "thinks",
+      "wall"
+    ],
+    "ts": 1798571547.3754933
+  },
+  {
+    "id": "WP-MKTW-0005376272",
+    "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+    "tokens": [
+      "adviser",
+      "dec",
+      "financial",
+      "funds",
+      "harvesting",
+      "loss",
+      "mutual",
+      "sell",
+      "should",
+      "start",
+      "tax"
+    ],
+    "ts": 1798571557.8865995
+  },
+  {
+    "id": "WP-MKTW-0005398882",
+    "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+    "tokens": [
+      "deadline",
+      "dec",
+      "millions",
+      "missing",
+      "move",
+      "past",
+      "retirement",
+      "risk",
+      "spiked",
+      "still",
+      "tax",
+      "year"
+    ],
+    "ts": 1798571569.2166393
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-uber-stock-sliding-today-93CH-5106389",
+    "title": "Why is Uber stock sliding today?",
+    "tokens": [
+      "sliding",
+      "stock",
+      "today",
+      "uber",
+      "why"
+    ],
+    "ts": 1798571581.102619
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387",
+    "title": "Why is Under Armour stock gaining today?",
+    "tokens": [
+      "armour",
+      "gaining",
+      "stock",
+      "today",
+      "under",
+      "why"
+    ],
+    "ts": 1798571591.6364357
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/darden-restaurants-executive-sells-83m-in-common-stock-93CH-5106386",
+    "title": "Darden Restaurants executive sells $8.3M in common stock",
+    "tokens": [
+      "common",
+      "darden",
+      "executive",
+      "restaurants",
+      "sells",
+      "stock"
+    ],
+    "ts": 1798571601.03045
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-5372-93CH-5106385",
+    "title": "RH stock hits 52-week low at $53.72",
+    "tokens": [
+      "hits",
+      "low",
+      "stock",
+      "week"
+    ],
+    "ts": 1798571605.0423892
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/nw-europe-gasoline-margins-hit-twoweek-high-at-656bbl-93CH-5106384",
+    "title": "NW Europe gasoline margins hit two-week high at $6.56/bbl",
+    "tokens": [
+      "bbl",
+      "europe",
+      "gasoline",
+      "high",
+      "hit",
+      "margins",
+      "two",
+      "week"
+    ],
+    "ts": 1798571610.5368261
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/for-most-cubans-daytoday-survival-remains-the-priority-5106348",
+    "title": "For most Cubans, day-to-day survival remains the priority",
+    "tokens": [
+      "cubans",
+      "day",
+      "most",
+      "priority",
+      "remains",
+      "survival"
+    ],
+    "ts": 1798571618.9390564
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-cdc-reports-23rd-measlesrelated-death-in-2026-5106357",
+    "title": "US CDC reports 23rd measles-related death in 2026",
+    "tokens": [
+      "2026",
+      "23rd",
+      "cdc",
+      "death",
+      "measles",
+      "related",
+      "reports"
+    ],
+    "ts": 1798571628.421091
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-shipping-risks-persist-iran-talks-remain-stalled-5105627",
+    "title": "Oil prices fall as Hormuz risks clash with 2027 supply surplus outlook",
+    "tokens": [
+      "2027",
+      "clash",
+      "fall",
+      "hormuz",
+      "oil",
+      "outlook",
+      "prices",
+      "risks",
+      "supply",
+      "surplus"
+    ],
+    "ts": 1798571639.134035
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/goldman-sachs-nielsen-data-shows-mixed-carbonates-results-in-europe-93CH-5106375",
+    "title": "Goldman Sachs Nielsen data shows mixed carbonates results in Europe",
+    "tokens": [
+      "carbonates",
+      "data",
+      "europe",
+      "goldman",
+      "mixed",
+      "nielsen",
+      "results",
+      "sachs",
+      "shows"
+    ],
+    "ts": 1798571648.5146143
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
+    "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+    "tokens": [
+      "altman",
+      "among",
+      "bosses",
+      "congress",
+      "democratic",
+      "face",
+      "heightened",
+      "musk",
+      "scrutiny",
+      "under"
+    ],
+    "ts": 1798571658.3714206
+  },
+  {
+    "id": "oilprice-article-46451",
+    "title": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
+    "tokens": [
+      "comes",
+      "cuba",
+      "havana",
+      "next",
+      "strikes",
+      "what"
+    ],
+    "ts": 1798571669.1158664
+  },
+  {
+    "id": "oilprice-article-46450",
+    "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+    "tokens": [
+      "dollar",
+      "fix",
+      "grids",
+      "power",
+      "race",
+      "trillion",
+      "world"
+    ],
+    "ts": 1798571678.5504503
+  },
+  {
+    "id": "oilprice-news-46454",
+    "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+    "tokens": [
+      "below",
+      "brent",
+      "discounts",
+      "hit",
+      "near",
+      "oil",
+      "records",
+      "russian"
+    ],
+    "ts": 1798571688.5600827
+  },
+  {
+    "id": "oilprice-article-46449",
+    "title": "How Long Could Cuba Hold Out Against a US Invasion?",
+    "tokens": [
+      "against",
+      "could",
+      "cuba",
+      "hold",
+      "how",
+      "invasion",
+      "long"
+    ],
+    "ts": 1798571698.2854393
+  },
+  {
+    "id": "oilprice-news-46451",
+    "title": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
+    "tokens": [
+      "crude",
+      "dangote",
+      "domestic",
+      "increasingly",
+      "nigerian",
+      "refinery",
+      "relies"
+    ],
+    "ts": 1798571708.719085
+  },
+  {
+    "id": "oilprice-article-46454",
+    "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+    "tokens": [
+      "above",
+      "brent",
+      "end",
+      "hormuz",
+      "keep",
+      "tensions",
+      "year"
+    ],
+    "ts": 1798571720.309054
+  },
+  {
+    "id": "oilprice-news-46450",
+    "title": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+    "tokens": [
+      "2027",
+      "economy",
+      "jumps",
+      "oil",
+      "output",
+      "surge",
+      "uae"
+    ],
+    "ts": 1798571730.0917964
+  },
+  {
+    "id": "oilprice-article-46448",
+    "title": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal",
+    "tokens": [
+      "aim",
+      "arsenal",
+      "cuba",
+      "drone",
+      "taking",
+      "trump",
+      "why"
+    ],
+    "ts": 1798571740.0208123
+  },
+  {
+    "id": "oilprice-news-46449",
+    "title": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
+    "tokens": [
+      "battery",
+      "boost",
+      "critical",
+      "minerals",
+      "recycling",
+      "source",
+      "urged"
+    ],
+    "ts": 1798571749.97646
+  },
+  {
+    "id": "oilprice-news-46448",
+    "title": "Australia Braces for Power Cuts Amid Extreme Heat and Winds",
+    "tokens": [
+      "australia",
+      "braces",
+      "cuts",
+      "extreme",
+      "heat",
+      "power",
+      "winds"
+    ],
+    "ts": 1798571760.1877809
+  },
+  {
+    "id": "https://www.eia.gov/pressroom/releases/press595.php",
+    "title": "EIA sees global oil stocks increasing amidst shifting dynamics for global oil trade",
+    "tokens": [
+      "amidst",
+      "dynamics",
+      "eia",
+      "global",
+      "increasing",
+      "oil",
+      "sees",
+      "shifting",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798571770.5866284
+  },
+  {
+    "id": "6df7682a-e078-4745-8b1d-4e340afb8e2e",
+    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+    "tokens": [
+      "approval",
+      "bets",
+      "bitnomial",
+      "blocks",
+      "coinbase",
+      "judge",
+      "kalshi",
+      "single",
+      "stock"
+    ],
+    "ts": 1798571780.6882834
+  },
+  {
+    "id": "c56fe2ea-8e7e-48a0-81c3-fc73fe26f54e",
+    "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+    "tokens": [
+      "computers",
+      "further",
+      "hinoki",
+      "payments",
+      "private",
+      "protect",
+      "quantum",
+      "unveils",
+      "upgrade",
+      "zcash"
+    ],
+    "ts": 1798571790.6472025
+  },
+  {
+    "id": "5db42e41-e5d0-493b-86e8-16ad86067d4f",
+    "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+    "tokens": [
+      "adding",
+      "bitcoin",
+      "crypto",
+      "kazakhstan",
+      "locally",
+      "mined",
+      "reserve",
+      "starts",
+      "state"
+    ],
+    "ts": 1798571800.2601235
+  },
+  {
+    "id": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
+    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+    "tokens": [
+      "argentina",
+      "citizenship",
+      "crypto",
+      "economic",
+      "payments",
+      "recession",
+      "rules"
+    ],
+    "ts": 1798571811.056667
+  },
+  {
+    "id": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "tokens": [
+      "bitcoin",
+      "brasil",
+      "crypto",
+      "exchange",
+      "hack",
+      "halts",
+      "operations",
+      "suspected"
+    ],
+    "ts": 1798571821.6844118
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+    "tokens": [
+      "45k",
+      "bitcoin",
+      "climb",
+      "downside",
+      "faces",
+      "risk",
+      "treasury",
+      "yields"
+    ],
+    "ts": 1798571830.9105644
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+    "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+    "tokens": [
+      "blockchains",
+      "ceo",
+      "changing",
+      "kraken",
+      "stablecoins",
+      "street",
+      "thinking",
+      "wall"
+    ],
+    "ts": 1798571839.6467047
+  },
+  {
+    "id": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+    "tokens": [
+      "bitcoin",
+      "card",
+      "fintech",
+      "invests",
+      "japanese",
+      "metaplanet",
+      "nudge",
+      "plans",
+      "rewards"
+    ],
+    "ts": 1798571849.9373395
+  },
+  {
+    "id": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers",
+    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+    "tokens": [
+      "backs",
+      "crypto",
+      "exchanges",
+      "ftc",
+      "hire",
+      "korea",
+      "let",
+      "makers",
+      "market",
+      "plan",
+      "south"
+    ],
+    "ts": 1798571859.0089512
+  },
+  {
+    "id": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve",
+    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+    "tokens": [
+      "adds",
+      "bitcoin",
+      "crypto",
+      "kazakhstan",
+      "mined",
+      "minister",
+      "reserve"
+    ],
+    "ts": 1798571869.0007627
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+    "tokens": [
+      "act",
+      "agencies",
+      "annual",
+      "asset",
+      "community",
+      "regulations",
+      "reinvestment",
+      "release",
+      "size",
+      "thresholds",
+      "under"
+    ],
+    "ts": 1798571879.4774964
   }
 ]

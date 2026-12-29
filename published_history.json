@@ -1,400 +1,5 @@
 [
   {
-    "id": "oilprice-news-46274",
-    "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
-    "tokens": [
-      "ablaze",
-      "hormuz",
-      "lng",
-      "qatari",
-      "strait",
-      "strike",
-      "tanker"
-    ],
-    "ts": 1796731873.4918075
-  },
-  {
-    "id": "oilprice-news-46273",
-    "title": "China’s Oil Imports Surge Above Pre-War Levels",
-    "tokens": [
-      "above",
-      "china",
-      "imports",
-      "levels",
-      "oil",
-      "pre",
-      "surge",
-      "war"
-    ],
-    "ts": 1796731881.8696654
-  },
-  {
-    "id": "oilprice-news-46272",
-    "title": "Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
-    "tokens": [
-      "attacks",
-      "below",
-      "brent",
-      "crude",
-      "off",
-      "shrug",
-      "slips",
-      "tanker",
-      "traders"
-    ],
-    "ts": 1796731890.3277373
-  },
-  {
-    "id": "9b8c555f-1f5b-4129-8335-46baf45b7355",
-    "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
-    "tokens": [
-      "days",
-      "five",
-      "ledger",
-      "push",
-      "quantum",
-      "reaches",
-      "security",
-      "signature",
-      "system",
-      "third",
-      "xrp"
-    ],
-    "ts": 1796731898.3600578
-  },
-  {
-    "id": "4d1c49b0-be9f-4ce9-917b-6f01035db2d6",
-    "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-    "tokens": [
-      "before",
-      "bitcoin",
-      "changed",
-      "decision",
-      "etf",
-      "fear",
-      "fed",
-      "inflows",
-      "lingers",
-      "little",
-      "options",
-      "return"
-    ],
-    "ts": 1796731906.8578496
-  },
-  {
-    "id": "7ab2fd35-a79c-4d46-bbae-49564608f2b0",
-    "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
-    "tokens": [
-      "address",
-      "banks",
-      "bitcoin",
-      "european",
-      "motion",
-      "only",
-      "plan",
-      "quantum",
-      "races",
-      "risk",
-      "while"
-    ],
-    "ts": 1796731915.4406202
-  },
-  {
-    "id": "a540299b-82a3-4141-988f-753710ed1f1a",
-    "title": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
-    "tokens": [
-      "above",
-      "bond",
-      "buying",
-      "notes",
-      "prefer",
-      "pros",
-      "treasury",
-      "year",
-      "yield"
-    ],
-    "ts": 1796731923.8859456
-  },
-  {
-    "id": "84c19ebd-9184-483d-952d-af7c11f9c67a",
-    "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
-    "tokens": [
-      "aptos",
-      "crypto",
-      "encryption",
-      "end",
-      "fears",
-      "grapples",
-      "quantum",
-      "resistant",
-      "targets",
-      "wallets",
-      "year"
-    ],
-    "ts": 1796731931.9588683
-  },
-  {
-    "id": "673ceb53-db24-4a2b-b878-d3a2d783017d",
-    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-    "tokens": [
-      "2027",
-      "december",
-      "fed",
-      "hike",
-      "priced",
-      "projections",
-      "rate",
-      "real",
-      "test"
-    ],
-    "ts": 1796731939.6937618
-  },
-  {
-    "id": "36704465-f9a1-445a-b7b7-ff8dd1c1cc83",
-    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-    "tokens": [
-      "100",
-      "bitcoin",
-      "btc",
-      "crash",
-      "firms",
-      "four",
-      "hand",
-      "loans",
-      "prompted",
-      "repay",
-      "sell"
-    ],
-    "ts": 1796731947.634089
-  },
-  {
-    "id": "f1d743cb-74f6-4430-9954-3771f6db8dca",
-    "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-    "tokens": [
-      "400",
-      "cash",
-      "ethereum",
-      "foundation",
-      "funds",
-      "million",
-      "remains",
-      "tornado",
-      "users",
-      "warns",
-      "withdraw"
-    ],
-    "ts": 1796731955.8445842
-  },
-  {
-    "id": "29f030b9-9498-4b18-9c23-31e9f89d9025",
-    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-    "tokens": [
-      "bitcoin",
-      "cryptography",
-      "developers",
-      "fears",
-      "markets",
-      "propose",
-      "rock",
-      "security",
-      "upgrade"
-    ],
-    "ts": 1796731964.3017447
-  },
-  {
-    "id": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
-    "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-    "tokens": [
-      "apechain",
-      "checks",
-      "exploit",
-      "openai",
-      "plans",
-      "restart",
-      "security"
-    ],
-    "ts": 1796731972.5452418
-  },
-  {
-    "id": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
-    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-    "tokens": [
-      "bank",
-      "gold",
-      "gram",
-      "largest",
-      "opens",
-      "retail",
-      "singapore",
-      "tokens",
-      "vault"
-    ],
-    "ts": 1796731980.0784361
-  },
-  {
-    "id": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin",
-    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-    "tokens": [
-      "bitcoin",
-      "bittorrent",
-      "creator",
-      "post",
-      "proposes",
-      "quantum",
-      "signatures",
-      "smaller"
-    ],
-    "ts": 1796731988.4257243
-  },
-  {
-    "id": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
-    "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-    "tokens": [
-      "340m",
-      "bitcoin",
-      "drags",
-      "etfs",
-      "fidelity",
-      "haul",
-      "slump"
-    ],
-    "ts": 1796731996.78435
-  },
-  {
-    "id": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push",
-    "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-    "tokens": [
-      "175m",
-      "bitcoin",
-      "center",
-      "data",
-      "digital",
-      "fund",
-      "ionic",
-      "push",
-      "remaining",
-      "sells"
-    ],
-    "ts": 1796732004.7295873
-  },
-  {
-    "id": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
-    "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-    "tokens": [
-      "bitcoin",
-      "can",
-      "during",
-      "etfs",
-      "meet",
-      "quantum",
-      "redemptions",
-      "upgrade"
-    ],
-    "ts": 1796732012.6984973
-  },
-  {
-    "id": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
-    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-    "tokens": [
-      "bitcoin",
-      "cryptography",
-      "design",
-      "devs",
-      "high",
-      "level",
-      "pitch",
-      "upgrading"
-    ],
-    "ts": 1796732020.0299778
-  },
-  {
-    "id": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
-    "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-    "tokens": [
-      "alliance",
-      "coinbase",
-      "forms",
-      "post",
-      "quantum",
-      "stripe",
-      "tempo",
-      "uniswap"
-    ],
-    "ts": 1796732028.6782796
-  },
-  {
-    "id": "WP-MKTW-0005389375",
-    "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-    "tokens": [
-      "analyst",
-      "another",
-      "could",
-      "fall",
-      "merger",
-      "now",
-      "off",
-      "spacex",
-      "stock",
-      "table",
-      "tesla"
-    ],
-    "ts": 1796772795.3854146
-  },
-  {
-    "id": "WP-MKTW-0005388838",
-    "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-    "tokens": [
-      "analyst",
-      "believes",
-      "buyback",
-      "gearing",
-      "historic",
-      "micron",
-      "nobody",
-      "push",
-      "stock"
-    ],
-    "ts": 1796772803.445381
-  },
-  {
-    "id": "WP-MKTW-0005388940",
-    "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-    "tokens": [
-      "about",
-      "batch",
-      "expiration",
-      "here",
-      "hit",
-      "know",
-      "lockup",
-      "market",
-      "next",
-      "shares",
-      "soon",
-      "spacex",
-      "what"
-    ],
-    "ts": 1796772811.4206681
-  },
-  {
-    "id": "WP-MKTW-0005389109",
-    "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-    "tokens": [
-      "charges",
-      "china",
-      "chips",
-      "company",
-      "doj",
-      "none",
-      "nvidia",
-      "people",
-      "smuggling",
-      "them",
-      "work"
-    ],
-    "ts": 1796772820.506295
-  },
-  {
     "id": "WP-MKTW-0005389280",
     "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
     "tokens": [
@@ -23577,5 +23182,388 @@
       "wallet"
     ],
     "ts": 1798515433.4251463
+  },
+  {
+    "id": "WP-MKTW-0005400355",
+    "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+    "tokens": [
+      "beneficiary",
+      "brother",
+      "can",
+      "challenge",
+      "charities",
+      "designations",
+      "estate",
+      "his",
+      "left",
+      "these"
+    ],
+    "ts": 1798544540.5918758
+  },
+  {
+    "id": "WP-MKTW-0005399871",
+    "title": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
+    "tokens": [
+      "1989",
+      "beverly",
+      "estate",
+      "former",
+      "hills",
+      "million",
+      "sells",
+      "she",
+      "swift",
+      "taylor",
+      "where",
+      "wrote"
+    ],
+    "ts": 1798544548.8230157
+  },
+  {
+    "id": "WP-MKTW-0005399834",
+    "title": "Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it",
+    "tokens": [
+      "bungalow",
+      "buying",
+      "charming",
+      "just",
+      "million",
+      "rns",
+      "sells",
+      "singer",
+      "years"
+    ],
+    "ts": 1798544557.1488862
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-wells-fargo-says-a-santa-claus-rally-is-no-crystal-ball-5105884",
+    "title": "Why Wells Fargo says \"a Santa Claus rally is no crystal ball\"",
+    "tokens": [
+      "ball",
+      "claus",
+      "crystal",
+      "fargo",
+      "rally",
+      "santa",
+      "wells",
+      "why"
+    ],
+    "ts": 1798544565.055716
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/tofutti-brands-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5105883",
+    "title": "Tofutti Brands shareholders elect directors and approve auditor at annual meeting",
+    "tokens": [
+      "annual",
+      "approve",
+      "auditor",
+      "brands",
+      "directors",
+      "elect",
+      "meeting",
+      "shareholders",
+      "tofutti"
+    ],
+    "ts": 1798544572.458945
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/special-reportinside-the-trump-circles-scramble-for-the-spoils-of-venezuela-5105871",
+    "title": "Special Report-Inside the Trump circle’s scramble for the spoils of Venezuela",
+    "tokens": [
+      "circle",
+      "inside",
+      "report",
+      "scramble",
+      "special",
+      "spoils",
+      "trump",
+      "venezuela"
+    ],
+    "ts": 1798544581.6042364
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place-5105874",
+    "title": "Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place",
+    "tokens": [
+      "forces",
+      "keeping",
+      "maduro",
+      "muzzled",
+      "place",
+      "security",
+      "terrorized",
+      "them",
+      "venezuela"
+    ],
+    "ts": 1798544589.4770353
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/analysisai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027-5105855",
+    "title": "Analysis-AI trade faces tougher test as investors seek winners beyond tech in 2027",
+    "tokens": [
+      "2027",
+      "analysis",
+      "beyond",
+      "faces",
+      "investors",
+      "seek",
+      "tech",
+      "test",
+      "tougher",
+      "trade",
+      "winners"
+    ],
+    "ts": 1798544597.040053
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/soteria-battery-innovation-group-files-for-ipo-on-nyse-american-432SI-5105858",
+    "title": "Soteria Battery Innovation Group files for IPO on NYSE American",
+    "tokens": [
+      "american",
+      "battery",
+      "files",
+      "group",
+      "innovation",
+      "ipo",
+      "nyse",
+      "soteria"
+    ],
+    "ts": 1798544605.1794991
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/kiora-pharmaceuticals-director-aron-shapiro-to-resign-at-yearend-93CH-5105880",
+    "title": "Kiora Pharmaceuticals director Aron Shapiro to resign at year-end",
+    "tokens": [
+      "aron",
+      "director",
+      "end",
+      "kiora",
+      "pharmaceuticals",
+      "resign",
+      "shapiro",
+      "year"
+    ],
+    "ts": 1798544612.9246953
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/airsculpt-technologies-settles-with-former-cfo-dennis-dean-grants-rsus-valued-at-146-million-93CH-5105873",
+    "title": "Airsculpt Technologies settles with former CFO Dennis Dean, grants RSUs valued at $1.46 million",
+    "tokens": [
+      "airsculpt",
+      "cfo",
+      "dean",
+      "dennis",
+      "former",
+      "grants",
+      "million",
+      "rsus",
+      "settles",
+      "technologies",
+      "valued"
+    ],
+    "ts": 1798544620.560436
+  },
+  {
+    "id": "https://www.investing.com/news/investment-ideas/ardmore-shipping-soars-61-after-investingpro-fair-value-call-93CH-5105860",
+    "title": "Ardmore Shipping soars 61% after InvestingPro Fair Value call",
+    "tokens": [
+      "ardmore",
+      "call",
+      "fair",
+      "investingpro",
+      "shipping",
+      "soars",
+      "value"
+    ],
+    "ts": 1798544805.3563068
+  },
+  {
+    "id": "oilprice-news-46443",
+    "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+    "tokens": [
+      "attacks",
+      "fresh",
+      "hormuz",
+      "oil",
+      "prices",
+      "rise",
+      "rock",
+      "strait",
+      "tanker"
+    ],
+    "ts": 1798544815.6220765
+  },
+  {
+    "id": "ae1fd548-8117-46d9-abfe-5d7426fc29cf",
+    "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+    "tokens": [
+      "bad",
+      "bitcoin",
+      "crypto",
+      "hits",
+      "market",
+      "record",
+      "share",
+      "sign",
+      "streak",
+      "usdt"
+    ],
+    "ts": 1798544823.445194
+  },
+  {
+    "id": "6625aa54-2c20-4ff3-b5be-87493c980c0f",
+    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+    "tokens": [
+      "campaign",
+      "chatgpt",
+      "claude",
+      "code",
+      "crypto",
+      "cursor",
+      "fooled",
+      "logins",
+      "mining",
+      "now",
+      "targets"
+    ],
+    "ts": 1798544830.8867137
+  },
+  {
+    "id": "81b40ce9-3d4f-4b4a-8f1b-3882a1fd0066",
+    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+    "tokens": [
+      "2001",
+      "above",
+      "could",
+      "end",
+      "first",
+      "log",
+      "since",
+      "year",
+      "yield"
+    ],
+    "ts": 1798544838.9511008
+  },
+  {
+    "id": "2201d976-84cb-40f1-98d4-ee1f01228158",
+    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+    "tokens": [
+      "asian",
+      "bitcoin",
+      "chip",
+      "climb",
+      "ether",
+      "jumps",
+      "sol",
+      "stocks",
+      "zcash"
+    ],
+    "ts": 1798544846.9033053
+  },
+  {
+    "id": "727e7325-223c-467d-a8dd-a68d4d4b9f25",
+    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "tokens": [
+      "bitcoin",
+      "draft",
+      "needs",
+      "now",
+      "quantum",
+      "rules",
+      "upgrade",
+      "wallet"
+    ],
+    "ts": 1798544854.526936
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
+    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+    "tokens": [
+      "bitcoin",
+      "cap",
+      "capital",
+      "falls",
+      "hit",
+      "outflows",
+      "pace",
+      "realized",
+      "record"
+    ],
+    "ts": 1798544862.374415
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026",
+    "title": "Crypto’s biggest market winners and losers of 2026",
+    "tokens": [
+      "2026",
+      "biggest",
+      "crypto",
+      "losers",
+      "market",
+      "winners"
+    ],
+    "ts": 1798544870.7298832
+  },
+  {
+    "id": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
+    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+    "tokens": [
+      "crypto",
+      "exchanges",
+      "investor",
+      "law",
+      "putin",
+      "requiring",
+      "signs",
+      "taxes",
+      "withhold"
+    ],
+    "ts": 1798544878.502817
+  },
+  {
+    "id": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
+    "title": "Lido plans January governance vote for post-quantum staking transition",
+    "tokens": [
+      "governance",
+      "january",
+      "lido",
+      "plans",
+      "post",
+      "quantum",
+      "staking",
+      "transition",
+      "vote"
+    ],
+    "ts": 1798544887.1594384
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+    "tokens": [
+      "449m",
+      "bitcoin",
+      "christmas",
+      "day",
+      "etfs",
+      "extend",
+      "inflows",
+      "recovery"
+    ],
+    "ts": 1798544894.9513588
+  },
+  {
+    "id": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
+    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+    "tokens": [
+      "attack",
+      "before",
+      "began",
+      "bitok",
+      "coinbase",
+      "hacker",
+      "months",
+      "prepping"
+    ],
+    "ts": 1798544902.7911482
   }
 ]

@@ -1,629 +1,5 @@
 [
   {
-    "id": "acc1b97f-b7d8-49e8-8f53-4770d01e8270",
-    "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-    "tokens": [
-      "attack",
-      "bitcoin",
-      "computer",
-      "don",
-      "exist",
-      "google",
-      "keys",
-      "machines",
-      "model",
-      "quantum",
-      "researchers",
-      "second"
-    ],
-    "ts": 1796858504.4644225
-  },
-  {
-    "id": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
-    "title": "Broadridge pilots stock tokenization for employee shareholders",
-    "tokens": [
-      "broadridge",
-      "employee",
-      "pilots",
-      "shareholders",
-      "stock",
-      "tokenization"
-    ],
-    "ts": 1796858512.5146654
-  },
-  {
-    "id": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
-    "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-    "tokens": [
-      "fed",
-      "hawkish",
-      "holds",
-      "inflation",
-      "line",
-      "outlook",
-      "relief",
-      "shows",
-      "signs",
-      "warsh"
-    ],
-    "ts": 1796858520.1898723
-  },
-  {
-    "id": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq",
-    "title": "Cypherpunk moves to shore up share price with reverse stock split",
-    "tokens": [
-      "cypherpunk",
-      "moves",
-      "price",
-      "reverse",
-      "share",
-      "shore",
-      "split",
-      "stock"
-    ],
-    "ts": 1796858527.7803066
-  },
-  {
-    "id": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint",
-    "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-    "tokens": [
-      "act",
-      "blueprint",
-      "clarity",
-      "could",
-      "lummis",
-      "regulators",
-      "regulatory",
-      "stalled",
-      "use"
-    ],
-    "ts": 1796858535.9519336
-  },
-  {
-    "id": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
-    "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-    "tokens": [
-      "2027",
-      "basis",
-      "fed",
-      "further",
-      "hikes",
-      "points",
-      "projects",
-      "raises",
-      "rates"
-    ],
-    "ts": 1796858543.956637
-  },
-  {
-    "id": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
-    "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-    "tokens": [
-      "advance",
-      "better",
-      "calls",
-      "digital",
-      "euro",
-      "lagarde",
-      "much",
-      "stablecoins",
-      "talks"
-    ],
-    "ts": 1796858551.4870381
-  },
-  {
-    "id": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
-    "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-    "tokens": [
-      "bill",
-      "curbs",
-      "defense",
-      "digital",
-      "dollar",
-      "face",
-      "markets",
-      "prediction",
-      "senate"
-    ],
-    "ts": 1796858560.2464602
-  },
-  {
-    "id": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
-    "title": "Wall Street already has the customers crypto wants",
-    "tokens": [
-      "already",
-      "crypto",
-      "customers",
-      "street",
-      "wall",
-      "wants"
-    ],
-    "ts": 1796858567.7862167
-  },
-  {
-    "id": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
-    "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-    "tokens": [
-      "50k",
-      "await",
-      "bitcoin",
-      "decision",
-      "fed",
-      "markets",
-      "rate",
-      "reclaims"
-    ],
-    "ts": 1796858575.7338395
-  },
-  {
-    "id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "title": "Federal Reserve issues FOMC statement",
-    "tokens": [
-      "federal",
-      "fomc",
-      "issues",
-      "reserve",
-      "statement"
-    ],
-    "ts": 1796858583.1343431
-  },
-  {
-    "id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-    "tokens": [
-      "board",
-      "committee",
-      "december",
-      "economic",
-      "federal",
-      "fomc",
-      "market",
-      "meeting",
-      "open",
-      "projections",
-      "release",
-      "reserve"
-    ],
-    "ts": 1796858591.136523
-  },
-  {
-    "id": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-    "title": "Federal Reserve announces College Fed Challenge winners",
-    "tokens": [
-      "announces",
-      "challenge",
-      "college",
-      "fed",
-      "federal",
-      "reserve",
-      "winners"
-    ],
-    "ts": 1796858598.9834185
-  },
-  {
-    "id": "WP-MKTW-0005390507",
-    "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-    "tokens": [
-      "anthropic",
-      "backed",
-      "billion",
-      "center",
-      "construction",
-      "data",
-      "deal",
-      "line",
-      "nscale",
-      "nvidia",
-      "pauses"
-    ],
-    "ts": 1796901898.3128107
-  },
-  {
-    "id": "WP-MKTW-0005390516",
-    "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-    "tokens": [
-      "council",
-      "gold",
-      "high",
-      "morgan",
-      "plunged",
-      "potential",
-      "rebound",
-      "record",
-      "see",
-      "stanley",
-      "still",
-      "third",
-      "why",
-      "world"
-    ],
-    "ts": 1796901906.2384164
-  },
-  {
-    "id": "WP-MKTW-0005389928",
-    "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-    "tokens": [
-      "000",
-      "146",
-      "debt",
-      "full",
-      "how",
-      "income",
-      "month",
-      "recover",
-      "time",
-      "work"
-    ],
-    "ts": 1796901914.3434196
-  },
-  {
-    "id": "WP-MKTW-0005390509",
-    "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-    "tokens": [
-      "conference",
-      "economists",
-      "fed",
-      "hike",
-      "kevin",
-      "more",
-      "one",
-      "press",
-      "rate",
-      "split",
-      "street",
-      "three",
-      "two",
-      "wall",
-      "warsh"
-    ],
-    "ts": 1796901922.1971788
-  },
-  {
-    "id": "WP-MKTW-0005384357",
-    "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
-    "tokens": [
-      "age",
-      "cartier",
-      "east",
-      "gilded",
-      "historic",
-      "mansion",
-      "market",
-      "million",
-      "once",
-      "owned",
-      "pierre",
-      "side",
-      "upper"
-    ],
-    "ts": 1796901932.319272
-  },
-  {
-    "id": "WP-MKTW-0005381186",
-    "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-    "tokens": [
-      "000",
-      "400",
-      "kill",
-      "live",
-      "lump",
-      "retired",
-      "settlement",
-      "sum",
-      "taxes",
-      "would",
-      "year"
-    ],
-    "ts": 1796901941.7963932
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/explainerwhat-are-basel-capital-rules-and-what-do-they-mean-for-banks-5078786",
-    "title": "Explainer-What are ’Basel’ capital rules and what do they mean for banks?",
-    "tokens": [
-      "banks",
-      "basel",
-      "capital",
-      "explainer",
-      "mean",
-      "rules",
-      "they",
-      "what"
-    ],
-    "ts": 1796901949.7781067
-  },
-  {
-    "id": "https://www.investing.com/news/press-releases/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange-5078814",
-    "title": "Quidax Becomes Nigeria’s First Fully Registered Digital Assets Exchange",
-    "tokens": [
-      "assets",
-      "becomes",
-      "digital",
-      "exchange",
-      "first",
-      "fully",
-      "nigeria",
-      "quidax",
-      "registered"
-    ],
-    "ts": 1796901957.9624057
-  },
-  {
-    "id": "https://www.investing.com/news/press-releases/spyker-now-available-for-purchase-with-crypto-first-c8-preliator-xxv-coupe-sold-for-digital-assets-5078815",
-    "title": "Spyker Now Available for Purchase with Crypto: First C8 Preliator XXV Coupé Sold for Digital Assets",
-    "tokens": [
-      "assets",
-      "available",
-      "coup",
-      "crypto",
-      "digital",
-      "first",
-      "now",
-      "preliator",
-      "purchase",
-      "sold",
-      "spyker",
-      "xxv"
-    ],
-    "ts": 1796901968.2175553
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/heating-bills-top-americans-holiday-spending-worry-list-reutersipsos-poll-finds-5078811",
-    "title": "Heating bills top Americans’ holiday spending worry list, Reuters/Ipsos poll finds",
-    "tokens": [
-      "americans",
-      "bills",
-      "finds",
-      "heating",
-      "holiday",
-      "ipsos",
-      "list",
-      "poll",
-      "reuters",
-      "spending",
-      "top",
-      "worry"
-    ],
-    "ts": 1796901975.945429
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
-    "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
-    "tokens": [
-      "briefing",
-      "ceo",
-      "classified",
-      "grill",
-      "intelligence",
-      "lawmakers",
-      "nvidia"
-    ],
-    "ts": 1796901984.6672242
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/wall-street-banks-set-to-win-capital-relief-as-fed-finalizes-overhaul-5078810",
-    "title": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
-    "tokens": [
-      "banks",
-      "capital",
-      "fed",
-      "finalizes",
-      "overhaul",
-      "relief",
-      "set",
-      "street",
-      "wall",
-      "win"
-    ],
-    "ts": 1796901991.9425979
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/clorox-stock-rating-upgraded-by-goldman-sachs-on-improved-riskreward-93CH-5078809",
-    "title": "Clorox stock rating upgraded by Goldman Sachs on improved risk/reward",
-    "tokens": [
-      "clorox",
-      "goldman",
-      "improved",
-      "rating",
-      "reward",
-      "risk",
-      "sachs",
-      "stock",
-      "upgraded"
-    ],
-    "ts": 1796901999.5855358
-  },
-  {
-    "id": "https://www.investing.com/news/analyst-ratings/coty-stock-rating-cut-to-sell-by-goldman-sachs-on-gucci-license-exit-93CH-5078808",
-    "title": "Coty stock rating cut to Sell by Goldman Sachs on Gucci license exit",
-    "tokens": [
-      "coty",
-      "cut",
-      "exit",
-      "goldman",
-      "gucci",
-      "license",
-      "rating",
-      "sachs",
-      "sell",
-      "stock"
-    ],
-    "ts": 1796902007.4106855
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/a-divided-us-congress-lurches-toward-a-weekend-government-shutdown-5078807",
-    "title": "A divided US Congress lurches toward a weekend government shutdown",
-    "tokens": [
-      "congress",
-      "divided",
-      "government",
-      "lurches",
-      "shutdown",
-      "toward",
-      "weekend"
-    ],
-    "ts": 1796902015.9367244
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/douglas-fy-20252026-slides-sales-edge-up-margins-under-pressure-93CH-5078806",
-    "title": "Douglas FY 2025/2026 slides: sales edge up, margins under pressure",
-    "tokens": [
-      "2025",
-      "2026",
-      "douglas",
-      "edge",
-      "margins",
-      "pressure",
-      "sales",
-      "slides",
-      "under"
-    ],
-    "ts": 1796902024.2539175
-  },
-  {
-    "id": "oilprice-news-46299",
-    "title": "India Seeks to Become a Safe Haven for Gulf Oil Transfers",
-    "tokens": [
-      "become",
-      "gulf",
-      "haven",
-      "india",
-      "oil",
-      "safe",
-      "seeks",
-      "transfers"
-    ],
-    "ts": 1796902033.322427
-  },
-  {
-    "id": "oilprice-news-46298",
-    "title": "China Faces Its Biggest Oil Demand Slump on Record",
-    "tokens": [
-      "biggest",
-      "china",
-      "demand",
-      "faces",
-      "oil",
-      "record",
-      "slump"
-    ],
-    "ts": 1796902042.6479979
-  },
-  {
-    "id": "oilprice-article-46298",
-    "title": "China’s Crude Buying Spree May Be Short-Lived",
-    "tokens": [
-      "buying",
-      "china",
-      "crude",
-      "lived",
-      "may",
-      "short",
-      "spree"
-    ],
-    "ts": 1796902050.3753867
-  },
-  {
-    "id": "oilprice-article-46299",
-    "title": "Chevron Plans to Hold Its Permian Output Flat Through the 2030s",
-    "tokens": [
-      "2030s",
-      "chevron",
-      "flat",
-      "hold",
-      "output",
-      "permian",
-      "plans",
-      "through"
-    ],
-    "ts": 1796902058.5322096
-  },
-  {
-    "id": "cd8e026d-a266-4ba2-ba76-2c8cca1dda36",
-    "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
-    "tokens": [
-      "control",
-      "cuts",
-      "export",
-      "fines",
-      "huang",
-      "jensen",
-      "material",
-      "nvidia",
-      "salary",
-      "warns"
-    ],
-    "ts": 1796902066.6358206
-  },
-  {
-    "id": "1a9a7bf7-9e33-4151-9067-50e770d3b126",
-    "title": "Coinbase, PayPal among crypto firms pledging to publish quantum security roadmaps",
-    "tokens": [
-      "among",
-      "coinbase",
-      "crypto",
-      "firms",
-      "paypal",
-      "pledging",
-      "publish",
-      "quantum",
-      "roadmaps",
-      "security"
-    ],
-    "ts": 1796902073.971994
-  },
-  {
-    "id": "afdf94e4-e5d8-41d9-815f-a0f6a10bf597",
-    "title": "Live updates: Bitcoin trades around $48,000 as markets brace for CPI after Fed hike",
-    "tokens": [
-      "000",
-      "around",
-      "bitcoin",
-      "brace",
-      "cpi",
-      "fed",
-      "hike",
-      "live",
-      "markets",
-      "trades",
-      "updates"
-    ],
-    "ts": 1796902081.8665514
-  },
-  {
-    "id": "e980c8c8-65be-4af1-af39-854792a37fa1",
-    "title": "EU announces digital euro deal, lays groundwork for future offline payments",
-    "tokens": [
-      "announces",
-      "deal",
-      "digital",
-      "euro",
-      "future",
-      "groundwork",
-      "lays",
-      "offline",
-      "payments"
-    ],
-    "ts": 1796902089.9295232
-  },
-  {
-    "id": "46053bc7-ceac-409e-a803-58f50e3bf64a",
-    "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-    "tokens": [
-      "000",
-      "137",
-      "150",
-      "400",
-      "annual",
-      "bitcoin",
-      "desktop",
-      "miner",
-      "offers",
-      "one",
-      "shot"
-    ],
-    "ts": 1796902097.2144508
-  },
-  {
     "id": "f2962959-f4bc-40f6-a896-80a813b1ac86",
     "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
     "tokens": [
@@ -23504,5 +22880,601 @@
       "upbit"
     ],
     "ts": 1798644619.842787
+  },
+  {
+    "id": "WP-MKTW-0005401232",
+    "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+    "tokens": [
+      "2026",
+      "cheaper",
+      "don",
+      "excited",
+      "falling",
+      "get",
+      "got",
+      "stocks",
+      "too",
+      "without",
+      "yet"
+    ],
+    "ts": 1798666493.286781
+  },
+  {
+    "id": "WP-MKTW-0005327209",
+    "title": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+    "tokens": [
+      "500",
+      "financial",
+      "hope",
+      "just",
+      "net",
+      "rely",
+      "safety",
+      "savings",
+      "security",
+      "social",
+      "what"
+    ],
+    "ts": 1798666502.370793
+  },
+  {
+    "id": "WP-MKTW-0005401031",
+    "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+    "tokens": [
+      "2027",
+      "analyst",
+      "deepens",
+      "defense",
+      "double",
+      "palantir",
+      "pentagon",
+      "revenue",
+      "set",
+      "ties"
+    ],
+    "ts": 1798666512.7216828
+  },
+  {
+    "id": "WP-MKTW-0005400817",
+    "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+    "tokens": [
+      "ask",
+      "found",
+      "him",
+      "husband",
+      "japan",
+      "researching",
+      "retire",
+      "selfish",
+      "trip",
+      "wait",
+      "wants"
+    ],
+    "ts": 1798666521.8920205
+  },
+  {
+    "id": "WP-MKTW-0005400658",
+    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+    "tokens": [
+      "2027",
+      "aggressive",
+      "backed",
+      "fed",
+      "fight",
+      "hikes",
+      "inflation",
+      "more",
+      "officials",
+      "rate",
+      "stalled"
+    ],
+    "ts": 1798666531.0458002
+  },
+  {
+    "id": "WP-MKTW-0005401059",
+    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+    "tokens": [
+      "2001",
+      "above",
+      "finish",
+      "first",
+      "here",
+      "how",
+      "performed",
+      "since",
+      "stocks",
+      "time",
+      "track",
+      "treasury",
+      "typically",
+      "year",
+      "yield"
+    ],
+    "ts": 1798666539.571472
+  },
+  {
+    "id": "WP-MKTW-0005401095",
+    "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+    "tokens": [
+      "2026",
+      "buy",
+      "can",
+      "columns",
+      "dollar",
+      "elevator",
+      "fixing",
+      "home",
+      "landlord",
+      "mobile",
+      "most",
+      "old",
+      "our",
+      "read",
+      "should",
+      "signs",
+      "sue",
+      "these",
+      "year",
+      "you",
+      "your"
+    ],
+    "ts": 1798666547.8941844
+  },
+  {
+    "id": "WP-MKTW-0005401088",
+    "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+    "tokens": [
+      "could",
+      "level",
+      "lowest",
+      "october",
+      "since",
+      "spell",
+      "stocks",
+      "trouble",
+      "vix",
+      "year"
+    ],
+    "ts": 1798666556.5207903
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-098-5107985",
+    "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.98%",
+    "tokens": [
+      "average",
+      "close",
+      "dow",
+      "industrial",
+      "jones",
+      "lower",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798666565.2149746
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/universal-insurance-ceo-sells-224m-in-shares-93CH-5107984",
+    "title": "Universal Insurance CEO sells $2.24M in shares",
+    "tokens": [
+      "24m",
+      "ceo",
+      "insurance",
+      "sells",
+      "shares",
+      "universal"
+    ],
+    "ts": 1798666573.3957698
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/blend-labs-head-nima-ghamsari-sells-23271-in-company-stock-93CH-5107983",
+    "title": "Blend Labs head Nima Ghamsari sells $23,271 in company stock",
+    "tokens": [
+      "271",
+      "blend",
+      "company",
+      "ghamsari",
+      "head",
+      "labs",
+      "nima",
+      "sells",
+      "stock"
+    ],
+    "ts": 1798666582.317715
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/dexcom-officer-sadie-stern-sells-209355-in-stock-93CH-5107980",
+    "title": "DexCom officer Sadie Stern sells $209,355 in stock",
+    "tokens": [
+      "209",
+      "355",
+      "dexcom",
+      "officer",
+      "sadie",
+      "sells",
+      "stern",
+      "stock"
+    ],
+    "ts": 1798666591.1389837
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5107979",
+    "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+    "tokens": [
+      "bmv",
+      "close",
+      "ipc",
+      "lower",
+      "mexico",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798666599.3011346
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/vitesse-energy-cfo-buys-131700-in-common-stock-93CH-5107977",
+    "title": "Vitesse Energy CFO buys $131,700 in common stock",
+    "tokens": [
+      "131",
+      "700",
+      "buys",
+      "cfo",
+      "common",
+      "energy",
+      "stock",
+      "vitesse"
+    ],
+    "ts": 1798666608.6026747
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/core-scientific-officer-sells-114600-in-company-stock-93CH-5107976",
+    "title": "Core Scientific officer sells $114,600 in company stock",
+    "tokens": [
+      "114",
+      "600",
+      "company",
+      "core",
+      "officer",
+      "scientific",
+      "sells",
+      "stock"
+    ],
+    "ts": 1798666616.5042434
+  },
+  {
+    "id": "https://www.investing.com/news/sec-filings/apnimed-adopts-excise-tax-grossup-plan-and-updates-code-of-ethics-93CH-5107970",
+    "title": "Apnimed adopts excise tax gross-up plan and updates code of ethics",
+    "tokens": [
+      "adopts",
+      "apnimed",
+      "code",
+      "ethics",
+      "excise",
+      "gross",
+      "plan",
+      "tax",
+      "updates"
+    ],
+    "ts": 1798666625.1920464
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-060-5107968",
+    "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.60%",
+    "tokens": [
+      "canada",
+      "close",
+      "composite",
+      "lower",
+      "stocks",
+      "trade",
+      "tsx"
+    ],
+    "ts": 1798666633.663795
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-007-5107942",
+    "title": "Brazil stocks lower at close of trade; Bovespa down 0.07%",
+    "tokens": [
+      "bovespa",
+      "brazil",
+      "close",
+      "lower",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798666642.3700316
+  },
+  {
+    "id": "oilprice-article-46468",
+    "title": "China’s Diesel Exports Set for 40% Jump in January",
+    "tokens": [
+      "china",
+      "diesel",
+      "exports",
+      "january",
+      "jump",
+      "set"
+    ],
+    "ts": 1798666652.0494049
+  },
+  {
+    "id": "oilprice-article-46459",
+    "title": "China Challenges U.S. AI Dominance With New Global Organization",
+    "tokens": [
+      "challenges",
+      "china",
+      "dominance",
+      "global",
+      "organization"
+    ],
+    "ts": 1798666661.5415566
+  },
+  {
+    "id": "oilprice-article-46465",
+    "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+    "tokens": [
+      "arctic",
+      "ban",
+      "before",
+      "biggest",
+      "lng",
+      "plant",
+      "russia",
+      "slows"
+    ],
+    "ts": 1798666672.5749032
+  },
+  {
+    "id": "oilprice-news-46470",
+    "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+    "tokens": [
+      "000",
+      "800",
+      "barrels",
+      "brazil",
+      "day",
+      "mero",
+      "oilfield",
+      "pre",
+      "salt",
+      "tops"
+    ],
+    "ts": 1798666681.0696752
+  },
+  {
+    "id": "oilprice-article-46460",
+    "title": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
+    "tokens": [
+      "british",
+      "devouring",
+      "giant",
+      "jobs",
+      "recruitment",
+      "warns"
+    ],
+    "ts": 1798666689.6289086
+  },
+  {
+    "id": "oilprice-news-46468",
+    "title": "Germany Faces Daily Attacks on Its Grids",
+    "tokens": [
+      "attacks",
+      "daily",
+      "faces",
+      "germany",
+      "grids"
+    ],
+    "ts": 1798666697.9681385
+  },
+  {
+    "id": "oilprice-article-46470",
+    "title": "US Petroleum Inventories See Major Growth As Year Ends",
+    "tokens": [
+      "ends",
+      "growth",
+      "inventories",
+      "major",
+      "petroleum",
+      "see",
+      "year"
+    ],
+    "ts": 1798666707.5262165
+  },
+  {
+    "id": "oilprice-news-46465",
+    "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+    "tokens": [
+      "boosts",
+      "bpd",
+      "million",
+      "next",
+      "nigeria",
+      "oil",
+      "production",
+      "targets",
+      "year"
+    ],
+    "ts": 1798666717.6531405
+  },
+  {
+    "id": "ba976831-45e0-43c5-af0c-c3a8d4b01621",
+    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+    "tokens": [
+      "fed",
+      "fomc",
+      "full",
+      "going",
+      "hawk",
+      "low",
+      "minutes",
+      "nasdaq",
+      "session",
+      "show",
+      "sinks"
+    ],
+    "ts": 1798666726.6701329
+  },
+  {
+    "id": "8be80e03-4824-496d-9611-0eb790205ed9",
+    "title": "New York says new stablecoin regime meets GENIUS Act standards",
+    "tokens": [
+      "act",
+      "genius",
+      "meets",
+      "regime",
+      "stablecoin",
+      "standards",
+      "york"
+    ],
+    "ts": 1798666734.9276977
+  },
+  {
+    "id": "a5eafb04-fb1d-4fb2-85db-467398316feb",
+    "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+    "tokens": [
+      "2026",
+      "2027",
+      "card",
+      "crypto",
+      "long",
+      "predictions",
+      "report",
+      "short"
+    ],
+    "ts": 1798666744.1172774
+  },
+  {
+    "id": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
+    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+    "tokens": [
+      "annual",
+      "back",
+      "crypto",
+      "despite",
+      "downturn",
+      "gains",
+      "heads",
+      "nears",
+      "zcash"
+    ],
+    "ts": 1798666753.2086878
+  },
+  {
+    "id": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
+    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+    "tokens": [
+      "act",
+      "ahead",
+      "genius",
+      "overhauls",
+      "rollout",
+      "rules",
+      "stablecoin",
+      "york"
+    ],
+    "ts": 1798666762.2820036
+  },
+  {
+    "id": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
+    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+    "tokens": [
+      "advance",
+      "claims",
+      "could",
+      "crypto",
+      "ethereum",
+      "researcher",
+      "security",
+      "wallet",
+      "weaken"
+    ],
+    "ts": 1798666771.041675
+  },
+  {
+    "id": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+    "title": "Bittensor co-founder pledges to repay users after $39M hack",
+    "tokens": [
+      "39m",
+      "bittensor",
+      "founder",
+      "hack",
+      "pledges",
+      "repay",
+      "users"
+    ],
+    "ts": 1798666775.058928
+  },
+  {
+    "id": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
+    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+    "tokens": [
+      "bitcoin",
+      "clearinghouse",
+      "coinbase",
+      "may",
+      "need",
+      "perpetuals",
+      "why"
+    ],
+    "ts": 1798666779.7717762
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+    "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+    "tokens": [
+      "49k",
+      "bitcoin",
+      "brace",
+      "fed",
+      "markets",
+      "minutes",
+      "price",
+      "tests"
+    ],
+    "ts": 1798666789.3145237
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "tokens": [
+      "2026",
+      "committee",
+      "december",
+      "federal",
+      "market",
+      "minutes",
+      "open"
+    ],
+    "ts": 1798666798.013251
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "title": "Federal Reserve issues FOMC statement",
+    "tokens": [
+      "federal",
+      "fomc",
+      "issues",
+      "reserve",
+      "statement"
+    ],
+    "ts": 1798666806.9942677
+  },
+  {
+    "id": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "tokens": [
+      "board",
+      "committee",
+      "december",
+      "economic",
+      "federal",
+      "fomc",
+      "market",
+      "meeting",
+      "open",
+      "projections",
+      "release",
+      "reserve"
+    ],
+    "ts": 1798666815.7619789
   }
 ]

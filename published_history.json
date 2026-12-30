@@ -1,531 +1,5 @@
 [
   {
-    "id": "WP-MKTW-0005390318",
-    "title": "Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy",
-    "tokens": [
-      "day",
-      "kill",
-      "market",
-      "most",
-      "profitable",
-      "stock",
-      "strategy",
-      "trading",
-      "why",
-      "won"
-    ],
-    "ts": 1796858235.7101865
-  },
-  {
-    "id": "WP-MKTW-0005389798",
-    "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-    "tokens": [
-      "comeback",
-      "even",
-      "fed",
-      "hikes",
-      "late",
-      "more",
-      "rate",
-      "staged",
-      "stocks",
-      "warned",
-      "why"
-    ],
-    "ts": 1796858243.8612752
-  },
-  {
-    "id": "WP-MKTW-0005390197",
-    "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-    "tokens": [
-      "adds",
-      "adobe",
-      "falls",
-      "gloom",
-      "outlook",
-      "sector",
-      "software",
-      "stock",
-      "weak"
-    ],
-    "ts": 1796858251.4942567
-  },
-  {
-    "id": "WP-MKTW-0005389697",
-    "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-    "tokens": [
-      "broadcom",
-      "chip",
-      "double",
-      "expects",
-      "maker",
-      "revenue",
-      "rises",
-      "stock"
-    ],
-    "ts": 1796858259.3693619
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/chinese-brands-take-aim-at-australias-beloved-ute-trucks-5077660",
-    "title": "Chinese brands take aim at Australia’s beloved ’ute’ trucks",
-    "tokens": [
-      "aim",
-      "australia",
-      "beloved",
-      "brands",
-      "chinese",
-      "take",
-      "trucks",
-      "ute"
-    ],
-    "ts": 1796858267.5153751
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/globale-at-nasdaq-london-conference-growth-stays-strong-risks-remain-93CH-5077759",
-    "title": "Global-e at Nasdaq London conference: growth stays strong, risks remain",
-    "tokens": [
-      "conference",
-      "global",
-      "growth",
-      "london",
-      "nasdaq",
-      "remain",
-      "risks",
-      "stays",
-      "strong"
-    ],
-    "ts": 1796858275.0049653
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/authid-updates-executive-bonus-structure-following-recent-financing-93CH-5077758",
-    "title": "authID updates executive bonus structure following recent financing",
-    "tokens": [
-      "authid",
-      "bonus",
-      "executive",
-      "financing",
-      "following",
-      "recent",
-      "structure",
-      "updates"
-    ],
-    "ts": 1796858283.1837633
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/star-equity-holdings-ceo-sells-30000-of-preferred-stock-93CH-5077757",
-    "title": "Star Equity Holdings CEO sells $30,000 of preferred stock",
-    "tokens": [
-      "000",
-      "ceo",
-      "equity",
-      "holdings",
-      "preferred",
-      "sells",
-      "star",
-      "stock"
-    ],
-    "ts": 1796858290.9014218
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/verisign-ceo-james-bidzos-sells-109-million-in-common-stock-93CH-5077756",
-    "title": "Verisign CEO James Bidzos sells $1.09 million in common stock",
-    "tokens": [
-      "bidzos",
-      "ceo",
-      "common",
-      "james",
-      "million",
-      "sells",
-      "stock",
-      "verisign"
-    ],
-    "ts": 1796858298.4048195
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/piermont-valley-acquisition-shareholders-approve-merger-with-tigerless-health-93CH-5077749",
-    "title": "Piermont Valley Acquisition shareholders approve merger with Tigerless Health",
-    "tokens": [
-      "acquisition",
-      "approve",
-      "health",
-      "merger",
-      "piermont",
-      "shareholders",
-      "tigerless",
-      "valley"
-    ],
-    "ts": 1796858306.990876
-  },
-  {
-    "id": "https://www.investing.com/news/sec-filings/nth-cycle-holdings-completes-business-combination-and-nyse-debut-93CH-5077748",
-    "title": "Nth Cycle Holdings completes business combination and NYSE debut",
-    "tokens": [
-      "business",
-      "combination",
-      "completes",
-      "cycle",
-      "debut",
-      "holdings",
-      "nth",
-      "nyse"
-    ],
-    "ts": 1796858314.8693135
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/mag-mile-capital-posts-1375-revenue-growth-swings-to-profit-93CH-5077747",
-    "title": "Mag Mile Capital posts 137.5% revenue growth, swings to profit",
-    "tokens": [
-      "137",
-      "capital",
-      "growth",
-      "mag",
-      "mile",
-      "posts",
-      "profit",
-      "revenue",
-      "swings"
-    ],
-    "ts": 1796858323.7953534
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/astera-labs-at-barclays-conference-ai-demand-stays-strong-93CH-5077746",
-    "title": "Astera Labs at Barclays conference: AI demand stays strong",
-    "tokens": [
-      "astera",
-      "barclays",
-      "conference",
-      "demand",
-      "labs",
-      "stays",
-      "strong"
-    ],
-    "ts": 1796858332.6638796
-  },
-  {
-    "id": "https://www.investing.com/news/transcripts/jack-henry-at-barclays-tech-conference-cyber-spend-growth-intact-93CH-5077744",
-    "title": "Jack Henry at Barclays tech conference: cyber spend, growth intact",
-    "tokens": [
-      "barclays",
-      "conference",
-      "cyber",
-      "growth",
-      "henry",
-      "intact",
-      "jack",
-      "spend",
-      "tech"
-    ],
-    "ts": 1796858340.5382485
-  },
-  {
-    "id": "oilprice-article-46297",
-    "title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
-    "tokens": [
-      "crude",
-      "east",
-      "flowing",
-      "keep",
-      "middle",
-      "oil",
-      "traders",
-      "turns"
-    ],
-    "ts": 1796858349.9085913
-  },
-  {
-    "id": "oilprice-article-46293",
-    "title": "China Fires Up Molten Salt Storage at a Hebei Coal Plant",
-    "tokens": [
-      "china",
-      "coal",
-      "fires",
-      "hebei",
-      "molten",
-      "plant",
-      "salt",
-      "storage"
-    ],
-    "ts": 1796858358.1163297
-  },
-  {
-    "id": "oilprice-article-46296",
-    "title": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
-    "tokens": [
-      "could",
-      "eastern",
-      "egypt",
-      "energy",
-      "flows",
-      "iraq",
-      "middle",
-      "pivot",
-      "reshape",
-      "toward"
-    ],
-    "ts": 1796858366.0542498
-  },
-  {
-    "id": "oilprice-article-46295",
-    "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
-    "tokens": [
-      "battery",
-      "coal",
-      "plants",
-      "power",
-      "repurposing",
-      "storage",
-      "third"
-    ],
-    "ts": 1796858374.4597797
-  },
-  {
-    "id": "oilprice-article-46291",
-    "title": "China Expands Its AI and Energy Footprint Across Central Asia",
-    "tokens": [
-      "across",
-      "asia",
-      "central",
-      "china",
-      "energy",
-      "expands",
-      "footprint"
-    ],
-    "ts": 1796858382.1225986
-  },
-  {
-    "id": "oilprice-news-46297",
-    "title": "Kingdom Tower Hit as Houthis Take Aim at Saudi Arabia's Skyline",
-    "tokens": [
-      "aim",
-      "arabia",
-      "hit",
-      "houthis",
-      "kingdom",
-      "saudi",
-      "skyline",
-      "take",
-      "tower"
-    ],
-    "ts": 1796858390.6848717
-  },
-  {
-    "id": "oilprice-article-46294",
-    "title": "Washington’s G20 Guest List Reveals Its Growing Interest in Eurasia",
-    "tokens": [
-      "eurasia",
-      "g20",
-      "growing",
-      "guest",
-      "interest",
-      "list",
-      "reveals",
-      "washington"
-    ],
-    "ts": 1796858398.714945
-  },
-  {
-    "id": "oilprice-news-46296",
-    "title": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
-    "tokens": [
-      "220",
-      "architect",
-      "back",
-      "billion",
-      "business",
-      "iran",
-      "network",
-      "oil",
-      "shadow"
-    ],
-    "ts": 1796858407.5842903
-  },
-  {
-    "id": "oilprice-article-46290",
-    "title": "Petrobras Unveils Its Biggest Investment Plan in More Than a Decade",
-    "tokens": [
-      "biggest",
-      "decade",
-      "investment",
-      "more",
-      "petrobras",
-      "plan",
-      "unveils"
-    ],
-    "ts": 1796858416.238892
-  },
-  {
-    "id": "oilprice-news-46295",
-    "title": "Quality Problems Cut U.S. Demand for Venezuelan Oil",
-    "tokens": [
-      "cut",
-      "demand",
-      "oil",
-      "problems",
-      "quality",
-      "venezuelan"
-    ],
-    "ts": 1796858425.6064146
-  },
-  {
-    "id": "16673313-6f88-4f85-8e8d-72b7075b46eb",
-    "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
-    "tokens": [
-      "cisa",
-      "companies",
-      "compliance",
-      "immediate",
-      "isn",
-      "moving",
-      "networks",
-      "official",
-      "pqc",
-      "should",
-      "threat"
-    ],
-    "ts": 1796858434.4761007
-  },
-  {
-    "id": "e3eb8691-d87a-4758-ae15-8a8316d6204e",
-    "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-    "tokens": [
-      "basis",
-      "expects",
-      "fed",
-      "hikes",
-      "interest",
-      "least",
-      "more",
-      "next",
-      "points",
-      "raises",
-      "rates",
-      "two",
-      "year"
-    ],
-    "ts": 1796858442.441707
-  },
-  {
-    "id": "1a5efa0e-37a7-41e6-ad15-f7e1e47e6643",
-    "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
-    "tokens": [
-      "2027",
-      "bitcoin",
-      "ethereum",
-      "expect",
-      "heat",
-      "here",
-      "insiders",
-      "quantum",
-      "race",
-      "what"
-    ],
-    "ts": 1796858450.1731284
-  },
-  {
-    "id": "91820a38-aa45-4842-aa1a-dd02f0b56fbd",
-    "title": "Crypto exchanges want to replace your bank. They’re building competing ‘super apps’ in 2027",
-    "tokens": [
-      "2027",
-      "apps",
-      "bank",
-      "building",
-      "competing",
-      "crypto",
-      "exchanges",
-      "replace",
-      "super",
-      "they",
-      "want",
-      "your"
-    ],
-    "ts": 1796858458.5905645
-  },
-  {
-    "id": "dab7e809-592c-40d3-8e00-8a0161399530",
-    "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
-    "tokens": [
-      "ahead",
-      "aims",
-      "board",
-      "coinbase",
-      "get",
-      "mastercard",
-      "quantum",
-      "solana",
-      "stripe",
-      "threats"
-    ],
-    "ts": 1796858466.4214525
-  },
-  {
-    "id": "b45ef6a7-c38b-4575-8c16-173ef1eb88f8",
-    "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-    "tokens": [
-      "2026",
-      "agents",
-      "could",
-      "drive",
-      "growth",
-      "next",
-      "rough",
-      "stablecoins",
-      "street",
-      "their",
-      "wall",
-      "wave"
-    ],
-    "ts": 1796858474.5013812
-  },
-  {
-    "id": "edb2be53-c9c1-4ca3-8a38-a9ca7f55d55b",
-    "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-    "tokens": [
-      "breach",
-      "ceo",
-      "cloudflare",
-      "how",
-      "parody",
-      "security",
-      "speculation",
-      "spiraled",
-      "tweets"
-    ],
-    "ts": 1796858481.8714836
-  },
-  {
-    "id": "80c73a9b-852b-4a4b-8df6-093fa1e98c37",
-    "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-    "tokens": [
-      "act",
-      "controls",
-      "finance",
-      "finishing",
-      "genius",
-      "illicit",
-      "occ",
-      "rules",
-      "stablecoin",
-      "treasury"
-    ],
-    "ts": 1796858489.261857
-  },
-  {
-    "id": "1e012e04-7ca9-4868-8d2b-0555cd3f945f",
-    "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-    "tokens": [
-      "crypto",
-      "head",
-      "last",
-      "long",
-      "scare",
-      "security",
-      "short",
-      "start",
-      "week"
-    ],
-    "ts": 1796858496.8523817
-  },
-  {
     "id": "acc1b97f-b7d8-49e8-8f53-4770d01e8270",
     "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
     "tokens": [
@@ -23508,5 +22982,527 @@
       "sustaining"
     ],
     "ts": 1798615316.8799267
+  },
+  {
+    "id": "WP-MKTW-0005400678",
+    "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+    "tokens": [
+      "401",
+      "card",
+      "credit",
+      "debt",
+      "dip",
+      "happens",
+      "job",
+      "lose",
+      "pay",
+      "should",
+      "what"
+    ],
+    "ts": 1798644374.345307
+  },
+  {
+    "id": "WP-MKTW-0005400805",
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "tokens": [
+      "attractive",
+      "beaten",
+      "because",
+      "look",
+      "loss",
+      "selling",
+      "stocks",
+      "tax",
+      "they"
+    ],
+    "ts": 1798644383.3771527
+  },
+  {
+    "id": "WP-MKTW-0005400691",
+    "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+    "tokens": [
+      "can",
+      "claus",
+      "crosses",
+      "death",
+      "deliver",
+      "faces",
+      "rally",
+      "santa",
+      "still",
+      "street",
+      "two",
+      "wall"
+    ],
+    "ts": 1798644391.8337245
+  },
+  {
+    "id": "WP-MKTW-0005397431",
+    "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+    "tokens": [
+      "gone",
+      "hype",
+      "net",
+      "now",
+      "reality",
+      "safety",
+      "spacex",
+      "tesla",
+      "turn"
+    ],
+    "ts": 1798644400.5818422
+  },
+  {
+    "id": "WP-MKTW-0005400898",
+    "title": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+    "tokens": [
+      "coming",
+      "dovish",
+      "fed",
+      "finished",
+      "hiking",
+      "markets",
+      "may",
+      "pivot",
+      "rates",
+      "sees",
+      "sooner",
+      "strategist",
+      "think",
+      "why"
+    ],
+    "ts": 1798644409.609453
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
+    "title": "Explainer-What we know about the hack that hit Google’s AI models",
+    "tokens": [
+      "about",
+      "explainer",
+      "google",
+      "hack",
+      "hit",
+      "know",
+      "models",
+      "what"
+    ],
+    "ts": 1798644419.1022959
+  },
+  {
+    "id": "https://www.investing.com/news/press-releases/pharos-launches-postquantum-devnet-spanning-transactions-consensus-and-networking-5107521",
+    "title": "Pharos Launches Post-Quantum Devnet Spanning Transactions, Consensus and Networking",
+    "tokens": [
+      "consensus",
+      "devnet",
+      "launches",
+      "networking",
+      "pharos",
+      "post",
+      "quantum",
+      "spanning",
+      "transactions"
+    ],
+    "ts": 1798644427.4162648
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
+    "title": "Why is Cloudflare stock surging today?",
+    "tokens": [
+      "cloudflare",
+      "stock",
+      "surging",
+      "today",
+      "why"
+    ],
+    "ts": 1798644435.848921
+  },
+  {
+    "id": "https://www.investing.com/news/analyst-ratings/evercore-isi-keeps-fermi-stock-rating-11-target-on-texas-deal-93CH-5107518",
+    "title": "Evercore ISI keeps Fermi stock rating, $11 target on Texas deal",
+    "tokens": [
+      "deal",
+      "evercore",
+      "fermi",
+      "isi",
+      "keeps",
+      "rating",
+      "stock",
+      "target",
+      "texas"
+    ],
+    "ts": 1798644444.7966166
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
+    "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.30%",
+    "tokens": [
+      "all",
+      "close",
+      "higher",
+      "moroccan",
+      "morocco",
+      "shares",
+      "stocks",
+      "trade"
+    ],
+    "ts": 1798644452.8528218
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515",
+    "title": "Why is Akamai Technologies stock rallying today?",
+    "tokens": [
+      "akamai",
+      "rallying",
+      "stock",
+      "technologies",
+      "today",
+      "why"
+    ],
+    "ts": 1798644461.525895
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/swiss-bank-julius-baer-settles-madofflinked-legal-dispute-5107497",
+    "title": "Swiss bank Julius Baer settles Madoff-linked legal dispute",
+    "tokens": [
+      "baer",
+      "bank",
+      "dispute",
+      "julius",
+      "legal",
+      "linked",
+      "madoff",
+      "settles",
+      "swiss"
+    ],
+    "ts": 1798644470.1503294
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+    "title": "Kering shares hit after Gucci owner’s CEO calls clients ’crazies’ to ’milk like cows’",
+    "tokens": [
+      "calls",
+      "ceo",
+      "clients",
+      "cows",
+      "crazies",
+      "gucci",
+      "hit",
+      "kering",
+      "like",
+      "milk",
+      "owner",
+      "shares"
+    ],
+    "ts": 1798644478.4022865
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
+    "title": "Banks tighten cyber defences amid wave of year-end attacks",
+    "tokens": [
+      "attacks",
+      "banks",
+      "cyber",
+      "defences",
+      "end",
+      "tighten",
+      "wave",
+      "year"
+    ],
+    "ts": 1798644486.3892796
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5107514",
+    "title": "Why is SentinelOne stock surging today?",
+    "tokens": [
+      "sentinelone",
+      "stock",
+      "surging",
+      "today",
+      "why"
+    ],
+    "ts": 1798644490.401356
+  },
+  {
+    "id": "oilprice-article-46464",
+    "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+    "tokens": [
+      "before",
+      "cease",
+      "fire",
+      "grid",
+      "hours",
+      "pounds",
+      "power",
+      "russia",
+      "ukraine",
+      "year"
+    ],
+    "ts": 1798644496.5158215
+  },
+  {
+    "id": "oilprice-news-46464",
+    "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+    "tokens": [
+      "august",
+      "europe",
+      "gas",
+      "level",
+      "lowest",
+      "prices",
+      "since",
+      "sink",
+      "their"
+    ],
+    "ts": 1798644504.9314775
+  },
+  {
+    "id": "oilprice-news-46452",
+    "title": "API Sees US Crude Inventories Surging",
+    "tokens": [
+      "api",
+      "crude",
+      "inventories",
+      "sees",
+      "surging"
+    ],
+    "ts": 1798644508.9445975
+  },
+  {
+    "id": "bfd9fcbb-522e-4535-8264-90945f6dde78",
+    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+    "tokens": [
+      "behind",
+      "bug",
+      "coinbase",
+      "corporate",
+      "deposit",
+      "funds",
+      "hack",
+      "million",
+      "solana"
+    ],
+    "ts": 1798644514.2522526
+  },
+  {
+    "id": "2d1591dc-c575-48af-9c3d-93d681cadb30",
+    "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+    "tokens": [
+      "bittensor",
+      "founder",
+      "hack",
+      "million",
+      "pledges",
+      "repay",
+      "reported",
+      "tao",
+      "users"
+    ],
+    "ts": 1798644522.200428
+  },
+  {
+    "id": "bb9cf5d0-fdf4-4a21-b967-15e1a929e3e2",
+    "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+    "tokens": [
+      "crypto",
+      "deadline",
+      "european",
+      "exchanges",
+      "looms",
+      "restrictions",
+      "tax",
+      "trading",
+      "users",
+      "warn",
+      "withdrawal"
+    ],
+    "ts": 1798644530.1139493
+  },
+  {
+    "id": "d54e648b-6b80-4d17-92e2-143c267a2348",
+    "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+    "tokens": [
+      "billion",
+      "blocks",
+      "crypto",
+      "exchange",
+      "korea",
+      "naver",
+      "parent",
+      "south",
+      "takeover",
+      "upbit"
+    ],
+    "ts": 1798644534.1260781
+  },
+  {
+    "id": "0f6626fa-8fc5-4158-b34d-bc12e2c30445",
+    "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+    "tokens": [
+      "buybacks",
+      "december",
+      "extends",
+      "fund",
+      "gains",
+      "nearly",
+      "sales",
+      "token",
+      "venice",
+      "vvv"
+    ],
+    "ts": 1798644539.0474925
+  },
+  {
+    "id": "5a2b7b5d-7680-495e-a89c-5c0bf67d768c",
+    "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+    "tokens": [
+      "asks",
+      "clarify",
+      "foundation",
+      "github",
+      "ledger",
+      "rules",
+      "trusted",
+      "user",
+      "validators",
+      "xrp"
+    ],
+    "ts": 1798644547.117793
+  },
+  {
+    "id": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
+    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+    "tokens": [
+      "aims",
+      "founder",
+      "make",
+      "privacy",
+      "proofs",
+      "quantum",
+      "resistant",
+      "weeks",
+      "within",
+      "zcash"
+    ],
+    "ts": 1798644555.523559
+  },
+  {
+    "id": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
+    "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+    "tokens": [
+      "approvals",
+      "coinbase",
+      "freezes",
+      "judge",
+      "kalshi",
+      "perps",
+      "stock"
+    ],
+    "ts": 1798644562.9896948
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
+    "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+    "tokens": [
+      "apocalypse",
+      "big",
+      "bitcoin",
+      "questions",
+      "survive",
+      "would",
+      "zombie"
+    ],
+    "ts": 1798644570.7786326
+  },
+  {
+    "id": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+    "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+    "tokens": [
+      "another",
+      "bitcoin",
+      "coinbase",
+      "exec",
+      "links",
+      "nakamoto",
+      "satoshi"
+    ],
+    "ts": 1798644579.0257409
+  },
+  {
+    "id": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+    "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+    "tokens": [
+      "2027",
+      "could",
+      "crypto",
+      "deepen",
+      "street",
+      "three",
+      "ties",
+      "wall",
+      "ways"
+    ],
+    "ts": 1798644587.3085284
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
+    "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+    "tokens": [
+      "50k",
+      "binance",
+      "bitcoin",
+      "breakout",
+      "buyers",
+      "coinbase",
+      "focus",
+      "play",
+      "stays"
+    ],
+    "ts": 1798644595.539808
+  },
+  {
+    "id": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+    "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+    "tokens": [
+      "bittensor",
+      "blocks",
+      "crypto",
+      "exploit",
+      "producing",
+      "stops",
+      "suspected"
+    ],
+    "ts": 1798644603.2749212
+  },
+  {
+    "id": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
+    "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+    "tokens": [
+      "about",
+      "crypto",
+      "deadline",
+      "jan",
+      "know",
+      "need",
+      "tax",
+      "users",
+      "what"
+    ],
+    "ts": 1798644611.648383
+  },
+  {
+    "id": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+    "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+    "tokens": [
+      "bid",
+      "blocks",
+      "dunamu",
+      "financial",
+      "korea",
+      "naver",
+      "operator",
+      "south",
+      "upbit"
+    ],
+    "ts": 1798644619.842787
   }
 ]

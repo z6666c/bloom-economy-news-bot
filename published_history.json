@@ -1,277 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/stock-market-news/gold-vs-silver-outlook-which-metal-has-the-better-2027-setup-93CH-5081010",
-    "title": "Gold vs silver outlook: which metal has the better 2027 setup",
-    "tokens": [
-      "2027",
-      "better",
-      "gold",
-      "metal",
-      "outlook",
-      "setup",
-      "silver",
-      "which"
-    ],
-    "ts": 1796963829.7540677
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/stellantis-reverses-sale-of-idled-brampton-plant-in-canada-globe-and-mail-93CH-5081009",
-    "title": "Stellantis reverses sale of idled Brampton plant in Canada- Globe and Mail",
-    "tokens": [
-      "brampton",
-      "canada",
-      "globe",
-      "idled",
-      "mail",
-      "plant",
-      "reverses",
-      "sale",
-      "stellantis"
-    ],
-    "ts": 1796963836.9869692
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/why-is-geely-automobile-stock-rallying-today-93CH-5081008",
-    "title": "Why is Geely Automobile stock rallying today?",
-    "tokens": [
-      "automobile",
-      "geely",
-      "rallying",
-      "stock",
-      "today",
-      "why"
-    ],
-    "ts": 1796963844.421765
-  },
-  {
-    "id": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-    "tokens": [
-      "curb",
-      "falls",
-      "house",
-      "iran",
-      "netanyahu",
-      "oil",
-      "ouster",
-      "vote",
-      "war"
-    ],
-    "ts": 1796963853.1225436
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/clear-secure-ceo-caryn-seidman-becker-sells-252m-in-stock-93CH-5081005",
-    "title": "Clear Secure CEO Caryn Seidman Becker sells $25.2M in stock",
-    "tokens": [
-      "becker",
-      "caryn",
-      "ceo",
-      "clear",
-      "secure",
-      "seidman",
-      "sells",
-      "stock"
-    ],
-    "ts": 1796963860.4196064
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/carvana-officer-thomas-taira-sells-428623-in-company-stock-93CH-5081004",
-    "title": "Carvana officer Thomas Taira sells $428,623 in company stock",
-    "tokens": [
-      "428",
-      "623",
-      "carvana",
-      "company",
-      "officer",
-      "sells",
-      "stock",
-      "taira",
-      "thomas"
-    ],
-    "ts": 1796963867.405604
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/50-23-15-ais-energy-picks-stay-steady-while-tech-drags-stocks-lower-5080998",
-    "title": "+50%, +23%, +15%: AI’s energy picks stay steady while tech drags stocks lower",
-    "tokens": [
-      "drags",
-      "energy",
-      "lower",
-      "picks",
-      "stay",
-      "steady",
-      "stocks",
-      "tech",
-      "while"
-    ],
-    "ts": 1796963874.5571973
-  },
-  {
-    "id": "oilprice-article-46307",
-    "title": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
-    "tokens": [
-      "2027",
-      "chartered",
-      "floor",
-      "oil",
-      "putting",
-      "standard",
-      "stockpiling",
-      "strategic",
-      "under"
-    ],
-    "ts": 1796963882.9513216
-  },
-  {
-    "id": "oilprice-article-46309",
-    "title": "U.S. Gas Pipeline Boom Fuels Billions in New Investment",
-    "tokens": [
-      "billions",
-      "boom",
-      "fuels",
-      "gas",
-      "investment",
-      "pipeline"
-    ],
-    "ts": 1796963890.1825495
-  },
-  {
-    "id": "oilprice-article-46305",
-    "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
-    "tokens": [
-      "2027",
-      "five",
-      "forecasts",
-      "glut",
-      "oil",
-      "pile",
-      "stocks",
-      "watch"
-    ],
-    "ts": 1796963898.637676
-  },
-  {
-    "id": "oilprice-article-46304",
-    "title": "Can Macron's Nuclear Push Keep France Ahead of China?",
-    "tokens": [
-      "ahead",
-      "can",
-      "china",
-      "france",
-      "keep",
-      "macron",
-      "nuclear",
-      "push"
-    ],
-    "ts": 1796963906.477711
-  },
-  {
-    "id": "oilprice-article-46308",
-    "title": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
-    "tokens": [
-      "costs",
-      "could",
-      "derail",
-      "expansion",
-      "higher",
-      "lng",
-      "next",
-      "wave"
-    ],
-    "ts": 1796963914.0640852
-  },
-  {
-    "id": "oilprice-news-46309",
-    "title": "JPMorgan Sees Bigger AI Opportunity in Power Than Data Centers",
-    "tokens": [
-      "bigger",
-      "centers",
-      "data",
-      "jpmorgan",
-      "opportunity",
-      "power",
-      "sees"
-    ],
-    "ts": 1796963921.841158
-  },
-  {
-    "id": "oilprice-article-46302",
-    "title": "Azerbaijan Looks Beyond Oil in Its Bid to Become a Eurasian Middle Power",
-    "tokens": [
-      "azerbaijan",
-      "become",
-      "beyond",
-      "bid",
-      "eurasian",
-      "looks",
-      "middle",
-      "oil",
-      "power"
-    ],
-    "ts": 1796963929.715129
-  },
-  {
-    "id": "oilprice-news-46308",
-    "title": "U.S. Claims Iran Has Lost $35 Billion in Oil Revenue",
-    "tokens": [
-      "billion",
-      "claims",
-      "iran",
-      "lost",
-      "oil",
-      "revenue"
-    ],
-    "ts": 1796963937.451021
-  },
-  {
-    "id": "oilprice-article-46306",
-    "title": "Germany Needs Backup Power. It Does Not Need 15 Years of Gas Lock-In",
-    "tokens": [
-      "backup",
-      "does",
-      "gas",
-      "germany",
-      "lock",
-      "need",
-      "needs",
-      "power",
-      "years"
-    ],
-    "ts": 1796963945.1155422
-  },
-  {
-    "id": "oilprice-news-46307",
-    "title": "Venezuela Nears Deal to Hand Major Oilfield to Foreign Operators",
-    "tokens": [
-      "deal",
-      "foreign",
-      "hand",
-      "major",
-      "nears",
-      "oilfield",
-      "operators",
-      "venezuela"
-    ],
-    "ts": 1796963952.8219233
-  },
-  {
-    "id": "0a0311d4-a6c3-4ce4-bf9c-2c7798d968df",
-    "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
-    "tokens": [
-      "bessent",
-      "boosts",
-      "council",
-      "financial",
-      "government",
-      "itself",
-      "sees",
-      "stability",
-      "threat",
-      "top"
-    ],
-    "ts": 1796963960.3050811
-  },
-  {
     "id": "8c7c5add-d3cc-4e80-a64c-2fe59b609c78",
     "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
     "tokens": [
@@ -23468,5 +23196,270 @@
       "stalls"
     ],
     "ts": 1798682462.6074274
+  },
+  {
+    "id": "WP-MKTW-0005400966",
+    "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+    "tokens": [
+      "day",
+      "eve",
+      "market",
+      "open",
+      "stock",
+      "year"
+    ],
+    "ts": 1798708119.9293501
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/fed-hawkishness-iran-tensions-and-copper-tariffs--whats-moving-markets-5108496",
+    "title": "Fed hawkishness, Iran tensions and copper tariffs - What’s moving markets",
+    "tokens": [
+      "copper",
+      "fed",
+      "hawkishness",
+      "iran",
+      "markets",
+      "moving",
+      "tariffs",
+      "tensions",
+      "what"
+    ],
+    "ts": 1798708128.4589858
+  },
+  {
+    "id": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+    "title": "Trump imposes 15% import duty on refined copper from January 1",
+    "tokens": [
+      "copper",
+      "duty",
+      "import",
+      "imposes",
+      "january",
+      "refined",
+      "trump"
+    ],
+    "ts": 1798708137.7830143
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/brunello-cucinelli-hit-by-ransom-demand-after-cyberattack-5108531",
+    "title": "Brunello Cucinelli hit by ransom demand after cyberattack",
+    "tokens": [
+      "brunello",
+      "cucinelli",
+      "cyberattack",
+      "demand",
+      "hit",
+      "ransom"
+    ],
+    "ts": 1798708146.3072734
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/china-passes-financial-law-to-boost-investor-protections-curb-illegal-activity-5108529",
+    "title": "China passes financial law to boost investor protections, curb illegal activity",
+    "tokens": [
+      "activity",
+      "boost",
+      "china",
+      "curb",
+      "financial",
+      "illegal",
+      "investor",
+      "law",
+      "passes",
+      "protections"
+    ],
+    "ts": 1798708154.306851
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-glencore-stock-surging-today-93CH-5108528",
+    "title": "Why is Glencore stock surging today?",
+    "tokens": [
+      "glencore",
+      "stock",
+      "surging",
+      "today",
+      "why"
+    ],
+    "ts": 1798708158.3180478
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-anglo-american-stock-rallying-today-93CH-5108527",
+    "title": "Why is Anglo American stock rallying today?",
+    "tokens": [
+      "american",
+      "anglo",
+      "rallying",
+      "stock",
+      "today",
+      "why"
+    ],
+    "ts": 1798708163.459659
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-fresnillo-stock-gaining-today-93CH-5108526",
+    "title": "Why is Fresnillo stock gaining today?",
+    "tokens": [
+      "fresnillo",
+      "gaining",
+      "stock",
+      "today",
+      "why"
+    ],
+    "ts": 1798708172.0949287
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-rio-tinto-stock-rallying-today-93CH-5108525",
+    "title": "Why is Rio Tinto stock rallying today?",
+    "tokens": [
+      "rallying",
+      "rio",
+      "stock",
+      "tinto",
+      "today",
+      "why"
+    ],
+    "ts": 1798708181.3722415
+  },
+  {
+    "id": "https://www.investing.com/news/stock-market-news/why-is-antofagasta-stock-surging-today-93CH-5108524",
+    "title": "Why is Antofagasta stock surging today?",
+    "tokens": [
+      "antofagasta",
+      "stock",
+      "surging",
+      "today",
+      "why"
+    ],
+    "ts": 1798708185.3832464
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/outflows-iran-war-end-indian-shares-11year-winning-streak-earnings-brighten-2027-outlook-5108507",
+    "title": "Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook",
+    "tokens": [
+      "2027",
+      "brighten",
+      "earnings",
+      "end",
+      "indian",
+      "iran",
+      "outflows",
+      "outlook",
+      "shares",
+      "streak",
+      "war",
+      "winning",
+      "year"
+    ],
+    "ts": 1798708189.9694273
+  },
+  {
+    "id": "oilprice-article-46479",
+    "title": "U.S. Rig Count Posts First Annual Gain Since 2022",
+    "tokens": [
+      "2022",
+      "annual",
+      "count",
+      "first",
+      "gain",
+      "posts",
+      "rig",
+      "since"
+    ],
+    "ts": 1798708199.4570472
+  },
+  {
+    "id": "oilprice-news-46479",
+    "title": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes",
+    "tokens": [
+      "iran",
+      "jump",
+      "oil",
+      "prices",
+      "strikes",
+      "trump",
+      "weighs"
+    ],
+    "ts": 1798708208.7514734
+  },
+  {
+    "id": "57f4e8d3-f93a-4d27-a9dc-b4fe2d7a2b0e",
+    "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "tokens": [
+      "agencies",
+      "call",
+      "encryption",
+      "faces",
+      "faster",
+      "led",
+      "nsa",
+      "older",
+      "phase",
+      "post",
+      "quantum",
+      "upgrade",
+      "urgent"
+    ],
+    "ts": 1798708218.7018855
+  },
+  {
+    "id": "cc29134b-99f8-495a-a47a-386308e67cf8",
+    "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+    "tokens": [
+      "000",
+      "above",
+      "bitcoin",
+      "dash",
+      "jumps",
+      "show",
+      "steal",
+      "zec"
+    ],
+    "ts": 1798708226.8389919
+  },
+  {
+    "id": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "tokens": [
+      "2026",
+      "53m",
+      "bitcoin",
+      "day",
+      "draw",
+      "etfs",
+      "inflows",
+      "penultimate",
+      "trading"
+    ],
+    "ts": 1798708236.4001048
+  },
+  {
+    "id": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
+    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "tokens": [
+      "bitcoin",
+      "compromise",
+      "despite",
+      "dev",
+      "nsa",
+      "stands",
+      "warning",
+      "waystone"
+    ],
+    "ts": 1798708244.5414665
+  },
+  {
+    "id": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "tokens": [
+      "350m",
+      "51k",
+      "bitcoin",
+      "briefly",
+      "btc",
+      "liquidated",
+      "shorts",
+      "tops"
+    ],
+    "ts": 1798708253.335237
   }
 ]

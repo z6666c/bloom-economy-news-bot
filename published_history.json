@@ -1,63 +1,5 @@
 [
   {
-    "id": "https://www.investing.com/news/stock-market-news/5-urgent-governance-challenges-ai-must-answer-5083781",
-    "title": "5 urgent governance challenges AI must answer",
-    "tokens": [
-      "answer",
-      "challenges",
-      "governance",
-      "must",
-      "urgent"
-    ],
-    "ts": 1797131352.2711015
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778",
-    "title": "Britain’s Burnham to push for global AI safety agreement at G20 summit",
-    "tokens": [
-      "agreement",
-      "britain",
-      "burnham",
-      "g20",
-      "global",
-      "push",
-      "safety",
-      "summit"
-    ],
-    "ts": 1797131360.4647026
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/citi-trends-director-buys-36200-in-company-stock-93CH-5083773",
-    "title": "Citi Trends director buys $36,200 in company stock",
-    "tokens": [
-      "200",
-      "buys",
-      "citi",
-      "company",
-      "director",
-      "stock",
-      "trends"
-    ],
-    "ts": 1797131367.3471036
-  },
-  {
-    "id": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
-    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-    "tokens": [
-      "canada",
-      "clinches",
-      "concessions",
-      "deal",
-      "farm",
-      "india",
-      "investment",
-      "pledges",
-      "tariff",
-      "trade"
-    ],
-    "ts": 1797131375.2909603
-  },
-  {
     "id": "https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
     "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
     "tokens": [
@@ -23426,5 +23368,68 @@
       "trump"
     ],
     "ts": 1798850650.465697
+  },
+  {
+    "id": "WP-MKTW-0005401999",
+    "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "tokens": [
+      "bitcoin",
+      "iran",
+      "israel",
+      "jumps",
+      "launch",
+      "offshore",
+      "oil",
+      "slides",
+      "strikes",
+      "trading"
+    ],
+    "ts": 1798874066.6034837
+  },
+  {
+    "id": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+    "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+    "tokens": [
+      "attacks",
+      "fresh",
+      "iran",
+      "oil",
+      "pressure",
+      "prices",
+      "put",
+      "renewed",
+      "upward"
+    ],
+    "ts": 1798874075.5127158
+  },
+  {
+    "id": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+    "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+    "tokens": [
+      "china",
+      "economy",
+      "gains",
+      "korean",
+      "north",
+      "russia",
+      "supported",
+      "ties",
+      "uneven"
+    ],
+    "ts": 1798874083.561053
+  },
+  {
+    "id": "feded0de-f5f6-4dc7-8f54-f71dad592a03",
+    "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+    "tokens": [
+      "000",
+      "attacks",
+      "bitcoin",
+      "fresh",
+      "iran",
+      "sinks",
+      "unleashes"
+    ],
+    "ts": 1798874092.4892037
   }
 ]
